@@ -1,0 +1,7 @@
+{
+  "adapter": "analytic-v1; parametric-conventional-wing-v1",
+  "installed_new_dependencies": false,
+  "python_development": "3.12.14",
+  "reproduction_minimum_python": "3.11",
+  "runtime_dependencies": []
+}

@@ -1,0 +1,26 @@
+{
+  "analysis": "Paired complete cases plus complete failure denominators. Correlated 3-corner sensitivity. No tuning on main outcomes.",
+  "durations_s": [
+    1800,
+    3600
+  ],
+  "evidence": "T2 hypothetical software pilot; no empirical inference",
+  "hypotheses": {
+    "H1": "Joint minus sequential mass < -0.05 kg at equal feasibility",
+    "H2": "Gated energy per accepted km2 at least 1% lower, coverage not lower"
+  },
+  "independent_unit": "synthetic whole-layout world; nested wind/duration repeats are not independent",
+  "max_rows": 2000,
+  "protocol_id": "ae01-pilot-v1",
+  "stage": "pilot",
+  "stopping": "Exhaust all scheduled rows; retain unattempted/infeasible/indeterminate cases; no retries or paid calls.",
+  "winds_m_s": [
+    2,
+    7
+  ],
+  "world_ids": [
+    0,
+    1,
+    2
+  ]
+}

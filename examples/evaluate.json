@@ -1,0 +1,425 @@
+{
+  "catalog": {
+    "fixed_geometry": {
+      "aspect_ratio": 7,
+      "battery_mass_kg": 2.2,
+      "wing_area_m2": 0.85
+    },
+    "grid": {
+      "aspect_ratio": [
+        7,
+        10
+      ],
+      "battery_mass_kg": [
+        1,
+        1.6,
+        2.2,
+        2.8
+      ],
+      "wing_area_m2": [
+        0.55,
+        0.85,
+        1.15
+      ]
+    },
+    "parameters": {
+      "avionics_mass": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "kg",
+        "value": 0.25
+      },
+      "avionics_power": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "W",
+        "value": 12
+      },
+      "cd0": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "1",
+        "value": 0.028
+      },
+      "cl_max": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "1",
+        "value": 1.3
+      },
+      "compute_power": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "W",
+        "value": 9
+      },
+      "density": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "kg/m3",
+        "value": 1.225
+      },
+      "fuselage_mass": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "kg",
+        "value": 0.65
+      },
+      "gravity": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "m/s2",
+        "value": 9.80665
+      },
+      "margin_fraction": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "1",
+        "value": 0.12
+      },
+      "max_power": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "W",
+        "value": 1100
+      },
+      "max_takeoff_mass": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "kg",
+        "value": 9
+      },
+      "oswald": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "1",
+        "value": 0.78
+      },
+      "pack_specific_energy": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "Wh/kg",
+        "value": 185
+      },
+      "power_ripple": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "1",
+        "value": 0.08
+      },
+      "propulsion_mass": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "kg",
+        "value": 0.4
+      },
+      "propulsive_efficiency": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "1",
+        "value": 0.65
+      },
+      "soc_window": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "1",
+        "value": 0.8
+      },
+      "span_mass_factor": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "kg/m2",
+        "value": 0.07
+      },
+      "stall_margin": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "1",
+        "value": 1.25
+      },
+      "structure_areal_mass": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "kg/m2",
+        "value": 1.3
+      },
+      "thermal_mass": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "kg",
+        "value": 0.08
+      },
+      "turn_radius": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "m",
+        "value": 35
+      },
+      "wind_domain": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "m/s",
+        "value": 10
+      },
+      "wiring_mass": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "kg",
+        "value": 0.12
+      }
+    },
+    "rights": "Original synthetic fixtures; no measured or personal data",
+    "sensors": [
+      {
+        "calibration": "none; geometric/blur proxies only",
+        "frame": "body_nadir",
+        "kind": "hypothetical-RGB",
+        "parameters": {
+          "exposure": {
+            "evidence": "modeled_assumption",
+            "source": "urn:ae01:authored:hypothetical-cards-v1",
+            "unit": "s",
+            "value": 0.0004
+          },
+          "fov": {
+            "evidence": "modeled_assumption",
+            "source": "urn:ae01:authored:hypothetical-cards-v1",
+            "unit": "rad",
+            "value": 0.9
+          },
+          "georegistration_error": {
+            "evidence": "modeled_assumption",
+            "source": "urn:ae01:authored:hypothetical-cards-v1",
+            "unit": "m",
+            "value": 0.4
+          },
+          "idle_power": {
+            "evidence": "modeled_assumption",
+            "source": "urn:ae01:authored:hypothetical-cards-v1",
+            "unit": "W",
+            "value": 1
+          },
+          "mass": {
+            "evidence": "modeled_assumption",
+            "source": "urn:ae01:authored:hypothetical-cards-v1",
+            "unit": "kg",
+            "value": 0.3
+          },
+          "pixels_along": {
+            "evidence": "modeled_assumption",
+            "source": "urn:ae01:authored:hypothetical-cards-v1",
+            "unit": "pixel",
+            "value": 2250.0
+          },
+          "pixels_cross": {
+            "evidence": "modeled_assumption",
+            "source": "urn:ae01:authored:hypothetical-cards-v1",
+            "unit": "pixel",
+            "value": 3000
+          },
+          "power": {
+            "evidence": "modeled_assumption",
+            "source": "urn:ae01:authored:hypothetical-cards-v1",
+            "unit": "W",
+            "value": 8
+          },
+          "sample_rate": {
+            "evidence": "modeled_assumption",
+            "source": "urn:ae01:authored:hypothetical-cards-v1",
+            "unit": "Hz",
+            "value": 2
+          },
+          "warmup_energy": {
+            "evidence": "modeled_assumption",
+            "source": "urn:ae01:authored:hypothetical-cards-v1",
+            "unit": "Wh",
+            "value": 0.5
+          }
+        },
+        "sensor_id": "hypothetical-RGB",
+        "version": "1"
+      },
+      {
+        "calibration": "none; geometric/blur proxies only",
+        "frame": "body_nadir",
+        "kind": "hypothetical-multispectral",
+        "parameters": {
+          "exposure": {
+            "evidence": "modeled_assumption",
+            "source": "urn:ae01:authored:hypothetical-cards-v1",
+            "unit": "s",
+            "value": 0.0004
+          },
+          "fov": {
+            "evidence": "modeled_assumption",
+            "source": "urn:ae01:authored:hypothetical-cards-v1",
+            "unit": "rad",
+            "value": 1.3
+          },
+          "georegistration_error": {
+            "evidence": "modeled_assumption",
+            "source": "urn:ae01:authored:hypothetical-cards-v1",
+            "unit": "m",
+            "value": 0.4
+          },
+          "idle_power": {
+            "evidence": "modeled_assumption",
+            "source": "urn:ae01:authored:hypothetical-cards-v1",
+            "unit": "W",
+            "value": 1
+          },
+          "mass": {
+            "evidence": "modeled_assumption",
+            "source": "urn:ae01:authored:hypothetical-cards-v1",
+            "unit": "kg",
+            "value": 0.75
+          },
+          "pixels_along": {
+            "evidence": "modeled_assumption",
+            "source": "urn:ae01:authored:hypothetical-cards-v1",
+            "unit": "pixel",
+            "value": 3750.0
+          },
+          "pixels_cross": {
+            "evidence": "modeled_assumption",
+            "source": "urn:ae01:authored:hypothetical-cards-v1",
+            "unit": "pixel",
+            "value": 5000
+          },
+          "power": {
+            "evidence": "modeled_assumption",
+            "source": "urn:ae01:authored:hypothetical-cards-v1",
+            "unit": "W",
+            "value": 35
+          },
+          "sample_rate": {
+            "evidence": "modeled_assumption",
+            "source": "urn:ae01:authored:hypothetical-cards-v1",
+            "unit": "Hz",
+            "value": 3
+          },
+          "warmup_energy": {
+            "evidence": "modeled_assumption",
+            "source": "urn:ae01:authored:hypothetical-cards-v1",
+            "unit": "Wh",
+            "value": 0.5
+          }
+        },
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1"
+      }
+    ],
+    "version": "1"
+  },
+  "design": {
+    "aspect_ratio": 7,
+    "battery_mass_kg": 2.2,
+    "sensor_id": "hypothetical-RGB",
+    "version": "1",
+    "wing_area_m2": 0.85
+  },
+  "mission": {
+    "altitude_datum": "AGL flat ground; no terrain",
+    "crs": "local tangent plane, synthetic origin",
+    "family": "square",
+    "frame": "local_ENU_m",
+    "launch_recovery": "idealized runway, same origin",
+    "mission_id": "square-0-w2-t3600",
+    "parameters": {
+      "airspeed": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "m/s",
+        "value": 18
+      },
+      "altitude": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "m",
+        "value": 100
+      },
+      "area": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "m2",
+        "value": 1053137.748040081
+      },
+      "blur_limit": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "pixel",
+        "value": 1
+      },
+      "coverage_min": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "1",
+        "value": 0.99
+      },
+      "duration": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "s",
+        "value": 3600
+      },
+      "georegistration_limit": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "m",
+        "value": 1
+      },
+      "gsd_limit": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "m/pixel",
+        "value": 0.04
+      },
+      "length": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "m",
+        "value": 1026.224998740569
+      },
+      "overlap": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "1",
+        "value": 0.3
+      },
+      "patch_transfer": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "m",
+        "value": 0
+      },
+      "reserve_fraction": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "1",
+        "value": 0.15
+      },
+      "transit_distance": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "m",
+        "value": 1584.9113560871108
+      },
+      "width": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "m",
+        "value": 1026.2249987405692
+      },
+      "wind": {
+        "evidence": "modeled_assumption",
+        "source": "urn:ae01:authored:hypothetical-cards-v1",
+        "unit": "m/s",
+        "value": 2
+      }
+    },
+    "sensor_requirement": "spatial quality proxy; no spectral claim",
+    "weather_id": "steady-x-wind-2",
+    "world_id": 0
+  },
+  "trace": true
+}
