@@ -1,0 +1,493 @@
+{
+  "analysis_class": "secondary descriptive analysis added after outcomes; no new primary or confirmatory claims",
+  "denominator": "162 scheduled slots/arm/corner; completion and end-to-end coverage assign zero to no feasible design. Mass/energy conditional on feasible designs, counts shown.",
+  "distributions": {
+    "fixed/adverse": {
+      "conditional_energy_Wh_per_accepted_km2": {
+        "interval_97_5": [
+          133.58220287305517,
+          146.83456667763758
+        ],
+        "maximum": 163.22493266768547,
+        "mean": 140.35828296889633,
+        "median": 141.9958917655462,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 117.79040893115851,
+        "pairs": 54,
+        "worlds": 18
+      },
+      "conditional_mass_kg": {
+        "interval_97_5": [
+          6.427288000000001,
+          6.473954666666668
+        ],
+        "maximum": 6.931288,
+        "mean": 6.445954666666667,
+        "median": 6.427288000000001,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 6.427288000000001,
+        "pairs": 54,
+        "worlds": 18
+      },
+      "end_to_end_accepted_coverage_fraction": {
+        "interval_97_5": [
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "maximum": 1,
+        "mean": 0.3333333333333333,
+        "median": 0.0,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 0,
+        "pairs": 162,
+        "worlds": 18
+      },
+      "end_to_end_completion_fraction": {
+        "interval_97_5": [
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "maximum": 1,
+        "mean": 0.3333333333333333,
+        "median": 0.0,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 0,
+        "pairs": 162,
+        "worlds": 18
+      }
+    },
+    "fixed/favorable": {
+      "conditional_energy_Wh_per_accepted_km2": {
+        "interval_97_5": [
+          143.28151805654107,
+          157.54282966472192
+        ],
+        "maximum": 234.1108285413657,
+        "mean": 150.47096526885642,
+        "median": 143.6328455493674,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 83.27832556493988,
+        "pairs": 108,
+        "worlds": 18
+      },
+      "conditional_mass_kg": {
+        "interval_97_5": [
+          6.062476,
+          6.085809333333334
+        ],
+        "maximum": 6.566476,
+        "mean": 6.071809333333333,
+        "median": 6.062476,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 6.062476,
+        "pairs": 108,
+        "worlds": 18
+      },
+      "end_to_end_accepted_coverage_fraction": {
+        "interval_97_5": [
+          0.6666666666666666,
+          0.6666666666666666
+        ],
+        "maximum": 1,
+        "mean": 0.6666666666666666,
+        "median": 1.0,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 0,
+        "pairs": 162,
+        "worlds": 18
+      },
+      "end_to_end_completion_fraction": {
+        "interval_97_5": [
+          0.6666666666666666,
+          0.6666666666666666
+        ],
+        "maximum": 1,
+        "mean": 0.6666666666666666,
+        "median": 1.0,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 0,
+        "pairs": 162,
+        "worlds": 18
+      }
+    },
+    "fixed/nominal": {
+      "conditional_energy_Wh_per_accepted_km2": {
+        "interval_97_5": [
+          161.30971822106198,
+          177.4342001326193
+        ],
+        "maximum": 263.8501276989168,
+        "mean": 169.4361704259557,
+        "median": 161.73570202584713,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 93.61914951325834,
+        "pairs": 108,
+        "worlds": 18
+      },
+      "conditional_mass_kg": {
+        "interval_97_5": [
+          6.18408,
+          6.207413333333333
+        ],
+        "maximum": 6.68808,
+        "mean": 6.193413333333333,
+        "median": 6.18408,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 6.18408,
+        "pairs": 108,
+        "worlds": 18
+      },
+      "end_to_end_accepted_coverage_fraction": {
+        "interval_97_5": [
+          0.6666666666666666,
+          0.6666666666666666
+        ],
+        "maximum": 1,
+        "mean": 0.6666666666666666,
+        "median": 1.0,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 0,
+        "pairs": 162,
+        "worlds": 18
+      },
+      "end_to_end_completion_fraction": {
+        "interval_97_5": [
+          0.6666666666666666,
+          0.6666666666666666
+        ],
+        "maximum": 1,
+        "mean": 0.6666666666666666,
+        "median": 1.0,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 0,
+        "pairs": 162,
+        "worlds": 18
+      }
+    },
+    "joint/adverse": {
+      "conditional_energy_Wh_per_accepted_km2": {
+        "interval_97_5": [
+          93.12853552923181,
+          102.64402161666158
+        ],
+        "maximum": 114.29340977652511,
+        "mean": 97.92566077786327,
+        "median": 99.57976469946047,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 82.6847703382304,
+        "pairs": 52,
+        "worlds": 18
+      },
+      "conditional_mass_kg": {
+        "interval_97_5": [
+          4.421704,
+          4.421704
+        ],
+        "maximum": 4.421704,
+        "mean": 4.421704,
+        "median": 4.421704,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 4.421704,
+        "pairs": 52,
+        "worlds": 18
+      },
+      "end_to_end_accepted_coverage_fraction": {
+        "interval_97_5": [
+          0.2962962962962963,
+          0.3333333333333333
+        ],
+        "maximum": 1,
+        "mean": 0.32098765432098764,
+        "median": 0.0,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 0,
+        "pairs": 162,
+        "worlds": 18
+      },
+      "end_to_end_completion_fraction": {
+        "interval_97_5": [
+          0.2962962962962963,
+          0.3333333333333333
+        ],
+        "maximum": 1,
+        "mean": 0.32098765432098764,
+        "median": 0.0,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 0,
+        "pairs": 162,
+        "worlds": 18
+      }
+    },
+    "joint/favorable": {
+      "conditional_energy_Wh_per_accepted_km2": {
+        "interval_97_5": [
+          150.7110050587435,
+          165.6082388066041
+        ],
+        "maximum": 288.80507486191266,
+        "mean": 158.21027394100412,
+        "median": 154.51535011557127,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 59.80119526558153,
+        "pairs": 162,
+        "worlds": 18
+      },
+      "conditional_mass_kg": {
+        "interval_97_5": [
+          4.819108,
+          4.834663555555555
+        ],
+        "maximum": 5.4911080000000005,
+        "mean": 4.825330222222222,
+        "median": 4.819108,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 4.147108,
+        "pairs": 162,
+        "worlds": 18
+      },
+      "end_to_end_accepted_coverage_fraction": {
+        "interval_97_5": [
+          1,
+          1
+        ],
+        "maximum": 1,
+        "mean": 1,
+        "median": 1.0,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 1,
+        "pairs": 162,
+        "worlds": 18
+      },
+      "end_to_end_completion_fraction": {
+        "interval_97_5": [
+          1,
+          1
+        ],
+        "maximum": 1,
+        "mean": 1,
+        "median": 1.0,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 1,
+        "pairs": 162,
+        "worlds": 18
+      }
+    },
+    "joint/nominal": {
+      "conditional_energy_Wh_per_accepted_km2": {
+        "interval_97_5": [
+          167.7924620748809,
+          184.3802459566433
+        ],
+        "maximum": 321.2229200464176,
+        "mean": 176.1465374225337,
+        "median": 172.2308534611774,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 66.65505916070308,
+        "pairs": 162,
+        "worlds": 18
+      },
+      "conditional_mass_kg": {
+        "interval_97_5": [
+          4.91064,
+          4.926195555555555
+        ],
+        "maximum": 5.5826400000000005,
+        "mean": 4.916862222222222,
+        "median": 4.91064,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 4.23864,
+        "pairs": 162,
+        "worlds": 18
+      },
+      "end_to_end_accepted_coverage_fraction": {
+        "interval_97_5": [
+          1,
+          1
+        ],
+        "maximum": 1,
+        "mean": 1,
+        "median": 1.0,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 1,
+        "pairs": 162,
+        "worlds": 18
+      },
+      "end_to_end_completion_fraction": {
+        "interval_97_5": [
+          1,
+          1
+        ],
+        "maximum": 1,
+        "mean": 1,
+        "median": 1.0,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 1,
+        "pairs": 162,
+        "worlds": 18
+      }
+    },
+    "sequential/adverse": {
+      "conditional_energy_Wh_per_accepted_km2": {
+        "interval_97_5": [
+          93.12853552923181,
+          102.64402161666158
+        ],
+        "maximum": 114.29340977652511,
+        "mean": 97.92566077786327,
+        "median": 99.57976469946047,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 82.6847703382304,
+        "pairs": 52,
+        "worlds": 18
+      },
+      "conditional_mass_kg": {
+        "interval_97_5": [
+          4.421704,
+          4.421704
+        ],
+        "maximum": 4.421704,
+        "mean": 4.421704,
+        "median": 4.421704,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 4.421704,
+        "pairs": 52,
+        "worlds": 18
+      },
+      "end_to_end_accepted_coverage_fraction": {
+        "interval_97_5": [
+          0.2962962962962963,
+          0.3333333333333333
+        ],
+        "maximum": 1,
+        "mean": 0.32098765432098764,
+        "median": 0.0,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 0,
+        "pairs": 162,
+        "worlds": 18
+      },
+      "end_to_end_completion_fraction": {
+        "interval_97_5": [
+          0.2962962962962963,
+          0.3333333333333333
+        ],
+        "maximum": 1,
+        "mean": 0.32098765432098764,
+        "median": 0.0,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 0,
+        "pairs": 162,
+        "worlds": 18
+      }
+    },
+    "sequential/favorable": {
+      "conditional_energy_Wh_per_accepted_km2": {
+        "interval_97_5": [
+          151.76164114062615,
+          166.07432057156802
+        ],
+        "maximum": 288.80507486191266,
+        "mean": 159.1225038323429,
+        "median": 157.86243344806854,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 59.80119526558153,
+        "pairs": 160,
+        "worlds": 18
+      },
+      "conditional_mass_kg": {
+        "interval_97_5": [
+          4.819108,
+          4.842441333333333
+        ],
+        "maximum": 5.4911080000000005,
+        "mean": 4.828441333333333,
+        "median": 4.819108,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 4.147108,
+        "pairs": 160,
+        "worlds": 18
+      },
+      "end_to_end_accepted_coverage_fraction": {
+        "interval_97_5": [
+          0.9629629629629629,
+          1
+        ],
+        "maximum": 1,
+        "mean": 0.9876543209876543,
+        "median": 1.0,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 0,
+        "pairs": 162,
+        "worlds": 18
+      },
+      "end_to_end_completion_fraction": {
+        "interval_97_5": [
+          0.9629629629629629,
+          1
+        ],
+        "maximum": 1,
+        "mean": 0.9876543209876543,
+        "median": 1.0,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 0,
+        "pairs": 162,
+        "worlds": 18
+      }
+    },
+    "sequential/nominal": {
+      "conditional_energy_Wh_per_accepted_km2": {
+        "interval_97_5": [
+          168.9754625179799,
+          184.92313807464524
+        ],
+        "maximum": 321.2229200464176,
+        "mean": 177.17958610089408,
+        "median": 175.94017205131917,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 66.65505916070308,
+        "pairs": 160,
+        "worlds": 18
+      },
+      "conditional_mass_kg": {
+        "interval_97_5": [
+          4.91064,
+          4.933973333333333
+        ],
+        "maximum": 5.5826400000000005,
+        "mean": 4.919973333333333,
+        "median": 4.91064,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 4.23864,
+        "pairs": 160,
+        "worlds": 18
+      },
+      "end_to_end_accepted_coverage_fraction": {
+        "interval_97_5": [
+          0.9629629629629629,
+          1
+        ],
+        "maximum": 1,
+        "mean": 0.9876543209876543,
+        "median": 1.0,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 0,
+        "pairs": 162,
+        "worlds": 18
+      },
+      "end_to_end_completion_fraction": {
+        "interval_97_5": [
+          0.9629629629629629,
+          1
+        ],
+        "maximum": 1,
+        "mean": 0.9876543209876543,
+        "median": 1.0,
+        "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+        "minimum": 0,
+        "pairs": 162,
+        "worlds": 18
+      }
+    }
+  },
+  "interval_limits": "World-cluster resampling only; corners are correlated ranges, not probability draws. Not calibrated physical accuracy."
+}

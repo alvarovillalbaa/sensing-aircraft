@@ -1,0 +1,200 @@
+{
+  "H1": {
+    "conclusion": "unsupported",
+    "direction": "joint minus sequential; negative favors joint",
+    "interval_97_5": [
+      0.0,
+      0.0
+    ],
+    "mean": 0.0,
+    "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+    "missing_pairs": 2,
+    "pairs": 160,
+    "unit": "kg",
+    "worlds": 18
+  },
+  "H2": {
+    "conclusion": "imprecise",
+    "coverage_not_lower": true,
+    "direction": "continuous minus gated / continuous; positive favors gating",
+    "interval_97_5": [
+      -0.013698612518605099,
+      0.0027239794335461587
+    ],
+    "mean": -0.005465603769564446,
+    "method": "2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only",
+    "missing_pairs": 0,
+    "pairs": 162,
+    "unit": "fraction",
+    "worlds": 18
+  },
+  "candidate_status_counts": {
+    "feasible": 4086,
+    "indeterminate": 22,
+    "infeasible": 3668
+  },
+  "counts": {
+    "candidate_evaluations": 7776,
+    "provider_calls": 0,
+    "purchased_spend_EUR": 0,
+    "scenarios": 162,
+    "scheduled_outcomes": 5184,
+    "selected_design_refinements": 430,
+    "synthetic_worlds": 18
+  },
+  "duty_completion": {
+    "continuous": 162,
+    "gated": 162
+  },
+  "frontier_points": 324,
+  "limits": [
+    "No component calibration, measured aircraft or independent physical validation.",
+    "Intervals quantify conditional layout variation, not model discrepancy or aircraft reliability.",
+    "Missing/infeasible pairs excluded only from conditional effects, retained in scheduled denominators.",
+    "Two hypotheses use Bonferroni 97.5% intervals; this remains bounded synthetic research, not powered physical confirmation."
+  ],
+  "nominal_completion": {
+    "fixed": 108,
+    "joint": 162,
+    "sequential": 160
+  },
+  "protocol_id": "ae01-main-v1",
+  "refinement_all_resolved": true,
+  "refinement_max_relative_change": 0.002397686126937089,
+  "robust_selected_designs": {
+    "fixed": 54,
+    "joint": 52,
+    "sequential": 52
+  },
+  "sensitivity_mean_relative_energy": {
+    "uncertainty:adverse": 0.24473715707054045,
+    "uncertainty:favorable": -0.10466452717714668,
+    "uncertainty:nominal": 0.0
+  },
+  "status_counts": {
+    "fixed/fault:aged_battery": {
+      "feasible": 54,
+      "infeasible": 54,
+      "unattempted": 54
+    },
+    "fixed/fault:headwind_outside_domain": {
+      "indeterminate": 108,
+      "unattempted": 54
+    },
+    "fixed/fault:missing_quality_calibration": {
+      "indeterminate": 108,
+      "unattempted": 54
+    },
+    "fixed/fault:overweight_integration": {
+      "feasible": 106,
+      "infeasible": 2,
+      "unattempted": 54
+    },
+    "fixed/fault:payload_power_spike": {
+      "feasible": 52,
+      "infeasible": 56,
+      "unattempted": 54
+    },
+    "fixed/fault:reserve_exhaustion": {
+      "infeasible": 108,
+      "unattempted": 54
+    },
+    "fixed/fault:sensor_dropout": {
+      "infeasible": 108,
+      "unattempted": 54
+    },
+    "fixed/uncertainty:adverse": {
+      "feasible": 54,
+      "infeasible": 54,
+      "unattempted": 54
+    },
+    "fixed/uncertainty:favorable": {
+      "feasible": 108,
+      "unattempted": 54
+    },
+    "fixed/uncertainty:nominal": {
+      "feasible": 108,
+      "unattempted": 54
+    },
+    "joint/ablation:continuous": {
+      "feasible": 162
+    },
+    "joint/ablation:gated": {
+      "feasible": 162
+    },
+    "joint/fault:aged_battery": {
+      "infeasible": 162
+    },
+    "joint/fault:headwind_outside_domain": {
+      "indeterminate": 162
+    },
+    "joint/fault:missing_quality_calibration": {
+      "indeterminate": 162
+    },
+    "joint/fault:overweight_integration": {
+      "feasible": 54,
+      "infeasible": 108
+    },
+    "joint/fault:payload_power_spike": {
+      "infeasible": 162
+    },
+    "joint/fault:reserve_exhaustion": {
+      "infeasible": 162
+    },
+    "joint/fault:sensor_dropout": {
+      "infeasible": 162
+    },
+    "joint/uncertainty:adverse": {
+      "feasible": 52,
+      "infeasible": 110
+    },
+    "joint/uncertainty:favorable": {
+      "feasible": 162
+    },
+    "joint/uncertainty:nominal": {
+      "feasible": 162
+    },
+    "sequential/fault:aged_battery": {
+      "infeasible": 160,
+      "unattempted": 2
+    },
+    "sequential/fault:headwind_outside_domain": {
+      "indeterminate": 160,
+      "unattempted": 2
+    },
+    "sequential/fault:missing_quality_calibration": {
+      "indeterminate": 160,
+      "unattempted": 2
+    },
+    "sequential/fault:overweight_integration": {
+      "feasible": 52,
+      "infeasible": 108,
+      "unattempted": 2
+    },
+    "sequential/fault:payload_power_spike": {
+      "infeasible": 160,
+      "unattempted": 2
+    },
+    "sequential/fault:reserve_exhaustion": {
+      "infeasible": 160,
+      "unattempted": 2
+    },
+    "sequential/fault:sensor_dropout": {
+      "infeasible": 160,
+      "unattempted": 2
+    },
+    "sequential/uncertainty:adverse": {
+      "feasible": 52,
+      "infeasible": 108,
+      "unattempted": 2
+    },
+    "sequential/uncertainty:favorable": {
+      "feasible": 160,
+      "unattempted": 2
+    },
+    "sequential/uncertainty:nominal": {
+      "feasible": 160,
+      "unattempted": 2
+    }
+  }
+}

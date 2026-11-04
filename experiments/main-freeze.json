@@ -1,0 +1,21 @@
+{
+  "code_revision": "44c7ae57b9cd5204928104571ace82c0335214b0",
+  "frozen_at": "2026-11-04T12:03:01.289903+00:00",
+  "hashes": {
+    "component_cards/catalog.json": "ab8ff87af88916b1a42fa94eb758f172167ff4d5d2d2095fae53065c87f0fd0f",
+    "environment.json": "5afe6b3d89a25dda1f348bf0db89a5b45fc8e222b4976dfaa4a17c92962c9539",
+    "experiments/main-protocol.json": "15e4bac272f1aabb63bbb61f66a9441b9bb1b6b900294d9132ba2a457251d508",
+    "missions/main.json.gz": "ab70fb81af0ed6936c122dc0e1d6533cf24acc8fb71efeb609c245169fa4283f",
+    "scripts/analyze.py": "db18d9d7cbb88a1cac44f472d2712c9ac3cd9f565bce95ee23776dd4691429ca",
+    "scripts/study.py": "52c6a54971c8a789d79b08fc72095ed4769850e81cd77d04afdf994aab64fea3",
+    "scripts/verify.py": "6c059941a92ce8b85f7d5678668a7de8371df01a44862de64b431cc2aa3e839e",
+    "src/sensing_aircraft/__init__.py": "7027cc50e31f1a43f6c57a78cc86f1c7877660db81b01e64db3b70fab8cc4bab",
+    "src/sensing_aircraft/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "src/sensing_aircraft/cards.py": "5408d210eb2020a2e65fb3d8972e0fc5136f18924568d2c9bc89a6dedbb502f0",
+    "src/sensing_aircraft/cli.py": "9b842e4f6e46752bf134ce12ad732c1904d487d3693969dd046675d0eff0afe8",
+    "src/sensing_aircraft/model.py": "a319c3774e946524b3869ace2c34b5188c7572302704ffff40390abe5fa673ac",
+    "src/sensing_aircraft/optimization.py": "8b183738c95e6e0cd441e0fc78fe521b6cfca70195a267b547df800eb44db803",
+    "tests/unit/test_model.py": "60fa99d328c60a7e4445d733b9ab1cc1fd89cf95dffe2f5518f2e06acd1b0687"
+  },
+  "stage": "main"
+}

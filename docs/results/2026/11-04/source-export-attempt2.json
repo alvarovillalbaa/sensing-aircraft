@@ -1,0 +1,18 @@
+{
+  "error": "ValueError: export differs: results/contracts/joint.result.json",
+  "failed_command": [
+    "scripts/export.py",
+    "--check"
+  ],
+  "fix": "Use statistics.mean for exported aggregate mass instead of version-dependent float sum. Frozen scientific source/outcomes unchanged. CLI float comparison uses the same 2e-12 normalized gate.",
+  "passed_before_failure": [
+    "unit invariants",
+    "all discrete main outputs exact and every float within 2e-12",
+    "independent Decimal accounting",
+    "main and pilot tables/figures exact",
+    "secondary distributions exact"
+  ],
+  "status": "FAIL",
+  "target_python": "3.11",
+  "temporary_export_removed": true
+}

@@ -1,0 +1,28 @@
+{
+  "choice": "All five energy specs and shared foundations delivered locally; EN-05 merged state verified on GitHub. AE-01 is recommended first aerospace entry; optional AE-03 and AE-06 artifacts not required.",
+  "component_rights": "Original hypothetical fixtures; no third-party component values or personal data copied.",
+  "references": [
+    {
+      "accessed_on": "2026-11-04",
+      "supports": "drag equation, not chosen coefficients",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-equation/"
+    },
+    {
+      "accessed_on": "2026-11-04",
+      "supports": "induced drag and aspect ratio relationship, not calibration",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/"
+    },
+    {
+      "accessed_on": "2026-11-04",
+      "supports": "optional geometry tool; not executed",
+      "url": "https://www.nasa.gov/software/openvsp-ground-school/"
+    }
+  ],
+  "source_member": "eng-research-specs-2026-10-28/specs/aerospace/AE-01-sensing-aircraft.md",
+  "storage_preflight": {
+    "free_GiB": 23.5,
+    "required_GiB": 34,
+    "result": "FAIL; no installation/large build; small standard-library source and bounded evidence only"
+  },
+  "zip_sha256": "d3c4fd896790fbab3d627c507e5daa8c967680748c724f5975547cf51bf4d935"
+}

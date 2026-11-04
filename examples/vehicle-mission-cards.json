@@ -1,0 +1,3108 @@
+{
+  "cards": [
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1000-w0-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1000-w0-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1000-w0-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1000-w5-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1000-w5-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1000-w5-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1000-w10-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1000-w10-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1000-w10-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1001-w0-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1001-w0-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1001-w0-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1001-w5-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1001-w5-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1001-w5-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1001-w10-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1001-w10-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1001-w10-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1002-w0-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1002-w0-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1002-w0-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1002-w5-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1002-w5-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1002-w5-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1002-w10-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1002-w10-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1002-w10-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1003-w0-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1003-w0-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1003-w0-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1003-w5-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1003-w5-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1003-w5-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1003-w10-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1003-w10-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1003-w10-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1004-w0-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1004-w0-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1004-w0-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1004-w5-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1004-w5-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1004-w5-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1004-w10-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1004-w10-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1004-w10-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1005-w0-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1005-w0-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1005-w0-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1005-w5-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1005-w5-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1005-w5-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1005-w10-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1005-w10-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1005-w10-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1006-w0-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1006-w0-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1006-w0-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1006-w5-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1006-w5-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1006-w5-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1006-w10-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1006-w10-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1006-w10-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1007-w0-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1007-w0-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1007-w0-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1007-w5-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1007-w5-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1007-w5-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1007-w10-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1007-w10-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1007-w10-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1008-w0-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1008-w0-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1008-w0-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1008-w5-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1008-w5-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1008-w5-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1008-w10-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1008-w10-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1008-w10-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1009-w0-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1009-w0-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1009-w0-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1009-w5-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1009-w5-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1009-w5-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1009-w10-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1009-w10-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1009-w10-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1010-w0-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1010-w0-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1010-w0-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1010-w5-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1010-w5-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1010-w5-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1010-w10-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1010-w10-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1010-w10-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1011-w0-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1011-w0-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1011-w0-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1011-w5-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1011-w5-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1011-w5-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1011-w10-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1011-w10-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1011-w10-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1012-w0-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1012-w0-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1012-w0-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1012-w5-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1012-w5-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1012-w5-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1012-w10-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1012-w10-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1012-w10-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1013-w0-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1013-w0-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1013-w0-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1013-w5-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1013-w5-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1013-w5-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1013-w10-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1013-w10-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1013-w10-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1014-w0-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1014-w0-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1014-w0-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1014-w5-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1014-w5-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1014-w5-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1014-w10-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1014-w10-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1014-w10-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1015-w0-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1015-w0-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1015-w0-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1015-w5-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1015-w5-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1015-w5-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1015-w10-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1015-w10-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "square-1015-w10-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1016-w0-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1016-w0-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1016-w0-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1016-w5-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1016-w5-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1016-w5-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1016-w10-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1016-w10-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "corridor-1016-w10-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1017-w0-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1017-w0-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1017-w0-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1017-w5-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1017-w5-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1017-w5-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "feasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1017-w10-t1800",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": true
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1017-w10-t3600",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    },
+    {
+      "calibration": "none",
+      "corner_statuses": {
+        "uncertainty:adverse": "infeasible",
+        "uncertainty:favorable": "feasible",
+        "uncertainty:nominal": "feasible"
+      },
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "mission_id": "patchwork-1017-w10-t5400",
+      "nominal_status": "feasible",
+      "physical_operation_authorized": false,
+      "robust_in_declared_corners": false
+    }
+  ],
+  "catalog_payload": {
+    "artifact_id": "ae01-catalog",
+    "hash_scope": "payload",
+    "locator": "component_cards/catalog.json",
+    "sha256": "ab8ff87af88916b1a42fa94eb758f172167ff4d5d2d2095fae53065c87f0fd0f"
+  },
+  "evidence_class": "synthetic_fixture",
+  "limitations": [
+    "Hypothetical components, uncalibrated geometry/sensing proxies; zero measured aircraft.",
+    "Mathematical feasibility and bootstrap intervals are conditional on synthetic fixtures.",
+    "No physical operation, flight control, product qualification or public redistribution license."
+  ],
+  "mission_payload": {
+    "artifact_id": "ae01-missions-main",
+    "hash_scope": "payload",
+    "locator": "missions/main.json.gz",
+    "sha256": "ab70fb81af0ed6936c122dc0e1d6533cf24acc8fb71efeb609c245169fa4283f"
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "energy": "Wh",
+    "frame": "local_ENU_m",
+    "mass": "kg",
+    "power": "W",
+    "time": "s"
+  }
+}
