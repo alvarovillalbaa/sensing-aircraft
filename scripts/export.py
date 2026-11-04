@@ -1,6 +1,7 @@
 """File-only mission/vehicle cards and FND-01 evidence envelopes."""
 import argparse
 import json
+import statistics
 from study import ROOT, encoded, sha, load_study, check_freeze
 
 LIMITS = ["Hypothetical components, uncalibrated geometry/sensing proxies; zero measured aircraft.",
@@ -41,7 +42,7 @@ def build():
     for name, path in paths.items():
         a = {"schema_version": "0.1.0", "artifact_id": "ae01-" + name, "project_id": "AE-01",
              "artifact_type": "SensingAircraft-" + name, "producer_version": "0.1.0",
-             "payload_path": path, "payload_sha256": content_sha(path), "payload_schema": "urn:ae01:" + name + ":v1",
+             "payload_path": path, "payload_sha256": content_sha(path), "payload_schema": "urn:ae01:" + name.replace("main", "set") + ":v1",
              "evidence_class": "synthetic_fixture", "units": {"mass": "kg", "energy": "Wh", "power": "W", "time": "s"},
              "provenance": {"source_refs": ["docs/sources/AE-01-sensing-aircraft.md", "component_cards/catalog.json"],
                             "created_at": f["frozen_at"], "producer_revision": f["code_revision"], "parent_artifact_ids": []},
@@ -91,7 +92,7 @@ def build():
                   "unattempted_count": missing, "unattempted_reasons": [{"reason": "no_nominal_feasible_design", "count": missing}] if missing else [],
                   "valid_count": len(valid), "failed_count": failures, "independent_unit_count": len({r["world_id"] for r in selected}),
                   "estimate": {"status": "reported" if len(valid) == len(selected) else "not_estimated",
-                               "value": sum(r["mass"]["total"] for r in valid) / len(valid) if len(valid) == len(selected) else None,
+                               "value": statistics.mean(r["mass"]["total"] for r in valid) if len(valid) == len(selected) else None,
                                "unit": "kg", "method": "All-scheduled nominal mean; suppressed if any design is missing/infeasible. Conditional paired effects separately reported."},
                   "failures": [{"type": "infeasible-or-indeterminate", "count": failures}] if failures else [],
                   "analysis_artifact": ref("analysis", paths["analysis"]), "limitations": LIMITS}

@@ -1,0 +1,14 @@
+{
+  "candidate_evaluations": 7776,
+  "disjoint_layouts_and_weather": true,
+  "families": 3,
+  "full_candidate_and_failure_denominators": true,
+  "independent_decimal_intervals": 1012824,
+  "maximum_normalized_energy_residual": 1.4405179163397994e-15,
+  "maximum_normalized_mass_residual": 1.6868242160484454e-16,
+  "physical_validation": false,
+  "provenance": "Persisted exact successful scripts/verify.py stdout from this development session",
+  "refinement_all_resolved": true,
+  "scheduled_outcomes": 5184,
+  "synthetic_worlds": 18
+}

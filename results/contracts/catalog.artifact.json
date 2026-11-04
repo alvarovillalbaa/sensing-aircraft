@@ -1,0 +1,31 @@
+{
+  "artifact_id": "ae01-catalog",
+  "artifact_type": "SensingAircraft-catalog",
+  "evidence_class": "synthetic_fixture",
+  "limitations": [
+    "Hypothetical components, uncalibrated geometry/sensing proxies; zero measured aircraft.",
+    "Mathematical feasibility and bootstrap intervals are conditional on synthetic fixtures.",
+    "No physical operation, flight control, product qualification or public redistribution license."
+  ],
+  "payload_path": "component_cards/catalog.json",
+  "payload_schema": "urn:ae01:catalog:v1",
+  "payload_sha256": "ab8ff87af88916b1a42fa94eb758f172167ff4d5d2d2095fae53065c87f0fd0f",
+  "producer_version": "0.1.0",
+  "project_id": "AE-01",
+  "provenance": {
+    "created_at": "2026-11-04T12:03:01.289903+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "44c7ae57b9cd5204928104571ace82c0335214b0",
+    "source_refs": [
+      "docs/sources/AE-01-sensing-aircraft.md",
+      "component_cards/catalog.json"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "energy": "Wh",
+    "mass": "kg",
+    "power": "W",
+    "time": "s"
+  }
+}

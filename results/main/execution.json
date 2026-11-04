@@ -1,0 +1,15 @@
+{
+  "counts": {
+    "candidate_evaluations": 7776,
+    "provider_calls": 0,
+    "purchased_spend_EUR": 0,
+    "scenarios": 162,
+    "scheduled_outcomes": 5184,
+    "selected_design_refinements": 430,
+    "synthetic_worlds": 18
+  },
+  "elapsed_s": 3.4454361249227077,
+  "python": "3.12.14",
+  "started_at": "2026-11-04T12:03:04.845910+00:00",
+  "study_sha256": "b347df3e927d15ab5426fa9540145faafccfd71927706a3a5eee0ca20ccbaec5"
+}

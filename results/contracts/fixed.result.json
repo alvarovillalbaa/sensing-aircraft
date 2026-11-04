@@ -1,0 +1,39 @@
+{
+  "analysis_artifact": {
+    "artifact_id": "ae01-analysis",
+    "hash_scope": "payload",
+    "locator": "reports/main/analysis.json",
+    "sha256": "9552a70b05b2d8cc13c617adfe4a9dc894a20970ad1d08d19c601fb2abee53ca"
+  },
+  "arm_id": "fixed",
+  "attempted_count": 108,
+  "estimate": {
+    "method": "All-scheduled nominal mean; suppressed if any design is missing/infeasible. Conditional paired effects separately reported.",
+    "status": "not_estimated",
+    "unit": "kg",
+    "value": null
+  },
+  "evidence_class": "synthetic_fixture",
+  "experiment_id": "ae01-main-v1",
+  "failed_count": 0,
+  "failures": [],
+  "independent_unit_count": 18,
+  "limitations": [
+    "Hypothetical components, uncalibrated geometry/sensing proxies; zero measured aircraft.",
+    "Mathematical feasibility and bootstrap intervals are conditional on synthetic fixtures.",
+    "No physical operation, flight control, product qualification or public redistribution license."
+  ],
+  "metric_id": "nominal-feasible-mass",
+  "project_id": "AE-01",
+  "result_id": "ae01-fixed",
+  "scheduled_count": 162,
+  "schema_version": "0.1.0",
+  "unattempted_count": 54,
+  "unattempted_reasons": [
+    {
+      "count": 54,
+      "reason": "no_nominal_feasible_design"
+    }
+  ],
+  "valid_count": 108
+}

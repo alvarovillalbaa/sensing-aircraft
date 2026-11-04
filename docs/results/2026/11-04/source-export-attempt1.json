@@ -1,0 +1,12 @@
+{
+  "cause": "Exact float serialization differs between Python 3.11 and 3.12 accumulation. Original outputs preserved. Next attempt checks all discrete outputs exactly and every float within 2e-12 normalized error; tables/figures must still match byte-for-byte from frozen artifacts.",
+  "error": "ValueError: replay differs",
+  "failed_command": [
+    "scripts/study.py",
+    "replay",
+    "main"
+  ],
+  "status": "FAIL",
+  "target_python": "3.11",
+  "temporary_export_removed": true
+}
