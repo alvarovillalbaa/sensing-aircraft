@@ -1,6 +1,7 @@
 """Freeze, execute and replay a bounded deterministic AE-01 study."""
 import argparse
 import csv
+import gzip
 from datetime import datetime, timezone
 import hashlib
 import io
@@ -26,6 +27,10 @@ def digest(data): return hashlib.sha256(data).hexdigest()
 def sha(path): return digest((ROOT / path).read_bytes())
 
 
+def load_study(stage):
+    return json.loads(gzip.decompress((ROOT / f"results/{stage}/study.json.gz").read_bytes()))
+
+
 def write(path, value):
     path = ROOT / path
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -33,7 +38,8 @@ def write(path, value):
 
 
 def source_hashes():
-    paths = [p for prefix in ("src", "scripts", "tests/unit") for p in (ROOT / prefix).rglob("*.py")]
+    paths = [p for prefix in ("src", "tests/unit") for p in (ROOT / prefix).rglob("*.py")]
+    paths += [ROOT / "scripts" / name for name in ("study.py", "analyze.py", "verify.py")]
     return {str(p.relative_to(ROOT)): digest(p.read_bytes()) for p in sorted(paths)}
 
 
@@ -49,7 +55,7 @@ def freeze(stage):
     if out.exists(): raise ValueError("freeze is immutable")
     files = source_hashes()
     files[f"experiments/{stage}-protocol.json"] = sha(f"experiments/{stage}-protocol.json")
-    for path in ("component_cards/catalog.json", "environment.json"):
+    for path in ("component_cards/catalog.json", "environment.json", f"missions/{stage}.json.gz"):
         files[path] = sha(path)
     revision = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
     if subprocess.check_output(["git", "status", "--porcelain"], cwd=ROOT, text=True).strip():
@@ -115,12 +121,13 @@ def run(stage):
 def execute(stage, replay=False):
     started = time.monotonic()
     result = run(stage)
-    dest = ROOT / f"results/{stage}/study.json"
+    dest = ROOT / f"results/{stage}/study.json.gz"
     if replay:
-        if encoded(result) != dest.read_bytes(): raise ValueError("replay differs")
+        if encoded(result) != gzip.decompress(dest.read_bytes()): raise ValueError("replay differs")
     else:
         if dest.exists(): raise ValueError("original outcomes are immutable; use replay or new protocol")
-        write(dest, result)
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_bytes(gzip.compress(encoded(result), mtime=0))
         write(f"results/{stage}/execution.json", {"started_at": datetime.now(timezone.utc).isoformat(),
               "elapsed_s": time.monotonic() - started, "python": platform.python_version(),
               "counts": result["counts"], "study_sha256": digest(encoded(result))})

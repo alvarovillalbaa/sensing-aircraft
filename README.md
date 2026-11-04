@@ -16,9 +16,9 @@ PYTHONPATH=src python3.12 -m sensing_aircraft optimize examples/optimize.json
 PYTHONPATH=src python3.12 -m sensing_aircraft evaluate examples/evaluate.json
 PYTHONPATH=src python3.12 -m unittest discover -s tests/unit
 PYTHONPATH=src python3.12 scripts/verify.py
-PYTHONPATH=src python3.12 scripts/study.py replay pilot
 PYTHONPATH=src python3.12 scripts/study.py replay main
 PYTHONPATH=src python3.12 scripts/analyze.py main --check
+PYTHONPATH=src python3.12 scripts/check_source_export.py --python /opt/homebrew/bin/python3.11
 git diff --check
 ```
 

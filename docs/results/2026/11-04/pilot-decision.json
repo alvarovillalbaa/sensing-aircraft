@@ -1,0 +1,33 @@
+{
+  "decision": "Proceed as bounded sensitivity research, preserve null/imprecise pilot; no card/physics tuning. Compress deterministic study ledgers without changing decoded outcomes. Pilot source archive retains original runner. Main freeze uses compressed-output runner.",
+  "maximum_refinement_relative": 0.002080156054490123,
+  "pilot_H1": {
+    "conclusion": "unsupported",
+    "direction": "joint minus sequential; negative favors joint",
+    "interval_95": [
+      0.0,
+      0.0
+    ],
+    "mean": 0.0,
+    "method": "2000 paired whole-world bootstrap draws; equal world weight; conditional synthetic layout sampling only",
+    "missing_pairs": 0,
+    "pairs": 12,
+    "unit": "kg",
+    "worlds": 3
+  },
+  "pilot_H2": {
+    "conclusion": "imprecise",
+    "coverage_not_lower": true,
+    "direction": "continuous minus gated / continuous; positive favors gating",
+    "interval_95": [
+      -0.039281194203028495,
+      0.009376436209583438
+    ],
+    "mean": -0.017021796995360168,
+    "method": "2000 paired whole-world bootstrap draws; equal world weight; conditional synthetic layout sampling only",
+    "missing_pairs": 0,
+    "pairs": 12,
+    "unit": "fraction",
+    "worlds": 3
+  }
+}
