@@ -1,0 +1,48 @@
+{
+  "spec": "AE-01",
+  "repository": "alvarovillalbaa/sensing-aircraft",
+  "visibility": "private",
+  "pr_url": "https://github.com/alvarovillalbaa/sensing-aircraft/pull/1",
+  "pr_state": "closed",
+  "merged": true,
+  "merged_at": "2026-11-04T12:13:41Z",
+  "merge_sha": "8ae5a0e84246f6d0e233dcb2ccecf66619511367",
+  "accepted_head": "8c6bae1be66dbf6c22db08530ab265d8e86b5751",
+  "accepted_tree": "f159fb28d02dc707b465643a79a0d8e9d282c874",
+  "accepted_local_revision": "aaf33d4926d4acb7f0e4a7cc4284380891243290",
+  "tree_identity": "Connector-created complete tree SHA equals local tree; post-merge comparison has zero changed files.",
+  "publication_commits": [
+    {
+      "purpose": "SDK, cards and invariant fixtures",
+      "local_tree": "1bd7e53dacadb46e65839f7d938c223c23e282df",
+      "remote_commit": "7d8b608f78a46bbf489fa05e8cab989e4d8304d4"
+    },
+    {
+      "purpose": "Preserved pilot and frozen main",
+      "local_tree": "6af2244b03e02482d0946690358156a9998848a8",
+      "remote_commit": "ec04e21f8f62bbef4e82a1fe3c74b383f8b7c61f"
+    },
+    {
+      "purpose": "Outcomes, thesis, contracts and verification",
+      "local_tree": "f159fb28d02dc707b465643a79a0d8e9d282c874",
+      "remote_commit": "8c6bae1be66dbf6c22db08530ab265d8e86b5751"
+    }
+  ],
+  "local_history": "Original local source/freeze history retained on ae01/sizing-laboratory; connector commit IDs differ with exact mapped trees. No resets, stashes, forced updates or other repositories changed.",
+  "remote_checks": {
+    "statuses": 0,
+    "workflow_runs": 0,
+    "submitted_reviews": 0,
+    "unresolved_review_threads": 0,
+    "hosted_ci_claim": false
+  },
+  "source_export": "docs/results/2026/11-04/source-export.json",
+  "research_limits": {
+    "physical_validation": false,
+    "fresh_installation": false,
+    "human_scientific_review": "deferred by user",
+    "flight_readiness": false
+  },
+  "required_remaining_development_actions": [],
+  "temporary_source_exports_removed": true
+}
