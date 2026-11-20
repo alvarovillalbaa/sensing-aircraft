@@ -1,5 +1,9 @@
 # sensing-aircraft
 
+<!-- project-family:start -->
+> **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Aerospace
+<!-- project-family:end -->
+
 Last updated: 2026-11-04
 
 AE-01: an offline sizing laboratory for civilian environmental mapping and
