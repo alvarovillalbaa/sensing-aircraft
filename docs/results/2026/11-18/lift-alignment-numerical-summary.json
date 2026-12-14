@@ -1,0 +1,43 @@
+{
+  "CSV_rows": {
+    "lift-alignment-cases.csv": 576,
+    "lift-alignment-phases.csv": 4032
+  },
+  "CSV_sha256": {
+    "lift-alignment-cases.csv": "d6b32f720ae156c5f82ed0eb8f7de50fd1d1d56dd73e9a5a41e3eaeb2caf26be",
+    "lift-alignment-phases.csv": "123803e3b68e872d8fb2d668325e0e3484cf47067cb7ea715736bbc4293a009b"
+  },
+  "display_rows": [
+    {
+      "acceleration_cap_rad_s2": 0.15,
+      "histories": 228,
+      "maximum_new_force_residual_N": 1.4210854715202004e-14,
+      "maximum_old_discrepancy_N": 123.9871988728044,
+      "old_incompatible_phases": 2016,
+      "phase_count": 2016,
+      "unique_source_paths": 114
+    },
+    {
+      "acceleration_cap_rad_s2": 0.6,
+      "histories": 228,
+      "maximum_new_force_residual_N": 1.5888218580782548e-14,
+      "maximum_old_discrepancy_N": 139.97520170682898,
+      "old_incompatible_phases": 2016,
+      "phase_count": 2016,
+      "unique_source_paths": 114
+    }
+  ],
+  "inherited_scalar_packets": 4488,
+  "maximum_new_force_residual_N": 1.5888218580782548e-14,
+  "maximum_newton_residual_N": 1.7404671430534633e-14,
+  "maximum_old_discrepancy_N": 139.97520170682898,
+  "old_incompatible_phases": 4032,
+  "outcomes": {
+    "ok": 456,
+    "source_not_admitted": 120
+  },
+  "phase_count": 4032,
+  "physical_uncertainty_bounds": false,
+  "scalar_work_reintegrated": false,
+  "status": "PASS"
+}

@@ -1,0 +1,35 @@
+{
+  "artifact_id": "ae01-continuous-moment-v1-study",
+  "artifact_type": "ContinuousNetMomentEnvelope",
+  "evidence_class": "derived",
+  "limitations": [
+    "All source paths and inertias were exposed; no new observation or independent physical confirmation.",
+    "Bounds concern the exact real extension of executed binary64 coefficients and this fixed prescribed lift-aligned rigid body.",
+    "Independent interval reconstruction shares the written closed-moment derivation and AD rules; no full machine-checked formal proof.",
+    "Net external moment requirements do not identify aerodynamic contributions, actuator allocation, electrical energy, physical capacity or tracking.",
+    "Parent propulsion energy and signed/positive work are unchanged; no whole-mission reranking, hardware action or flight authority.",
+    "FND validates structure and raw-byte integrity, not scientific truth or physical qualification.",
+    "Existing local runtimes only; current source export and fresh-install proof are not executed under the failed Storage Guard."
+  ],
+  "payload_path": "successors/continuous-moment-v1/results/study.json",
+  "payload_schema": "ae01/continuous-moment-study/1.0.0",
+  "payload_sha256": "f16f6c8beef49828c2ad6b549f525ff575751f1950df8dd5eec09abec9d48600",
+  "producer_version": "1.0.0",
+  "project_id": "AE-01",
+  "provenance": {
+    "created_at": "2026-11-18T13:24:41.690766+00:00",
+    "parent_artifact_ids": [
+      "ae01-lift-aligned-attitude-v1"
+    ],
+    "producer_revision": "sha256:96df21700f040776089b74669e160daaa8b12aef8d48f934a984850b3ad95f52",
+    "source_refs": [
+      "urn:sha256:d75df53e4d1b6225321ecc4d09ab04da5e47f3ecc563bc68bd0ba22e37606dd6",
+      "urn:sha256:b69104d79e2e0955f77ef08984b079e639e828842d32ca07c47de82c51df6318"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "moment": "N m",
+    "normalized_phase_time": "dimensionless"
+  }
+}

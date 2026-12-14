@@ -1,0 +1,31 @@
+{
+  "artifact_bytes": 1441,
+  "artifact_sha256": "b31d084a960c1deef4e3d9691fdf4d8ca6f397dc8fbbbda206856bcc674ca6ed",
+  "base3_11_optional_FND_not_executed": true,
+  "payload_sha256": "348d642e68573e3a11065c11d38eb1816c66ab81d5ce02c1c611747807e79a93",
+  "physical_validation": false,
+  "recorded_at": "2026-11-17T08:47:32.072656+00:00",
+  "runtime": "existing Python3.12.14 environment; no installation",
+  "schema": "ae01-turn-FND-v1",
+  "status": "PASS_ENVELOPE_ONLY",
+  "tamper_denials": [
+    {
+      "codes": [
+        "payload.digest"
+      ],
+      "field": "payload_sha256"
+    },
+    {
+      "codes": [
+        "path.unauthorized"
+      ],
+      "field": "payload_path"
+    },
+    {
+      "codes": [
+        "schema.enum"
+      ],
+      "field": "evidence_class"
+    }
+  ]
+}

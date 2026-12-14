@@ -1,0 +1,22 @@
+{
+  "command": [
+    "/opt/homebrew/bin/python3.11",
+    "-B",
+    "successors/continuous-moment-v1/study.py",
+    "audit-replay",
+    "--freeze-sha256",
+    "d75df53e4d1b6225321ecc4d09ab04da5e47f3ecc563bc68bd0ba22e37606dd6",
+    "--study-sha256",
+    "f16f6c8beef49828c2ad6b549f525ff575751f1950df8dd5eec09abec9d48600",
+    "--audit-sha256",
+    "32a59d264f2a74effaccc835074eb3652ea0b01c9cadb86f1cc1ee415498167d"
+  ],
+  "exit_code": 0,
+  "elapsed_s": 57.805285541006015,
+  "stdout_path": "docs/results/2026/11-18/continuous-moment-audit-replay-311.stdout.txt",
+  "stdout_sha256": "cecb219ef2228b590b2595803f6a14d9c3f54f8e186f20174ceef2d15cf81f11",
+  "stderr_path": "docs/results/2026/11-18/continuous-moment-audit-replay-311.stderr.txt",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "expected_study_sha256": "f16f6c8beef49828c2ad6b549f525ff575751f1950df8dd5eec09abec9d48600",
+  "expected_audit_sha256": "32a59d264f2a74effaccc835074eb3652ea0b01c9cadb86f1cc1ee415498167d"
+}

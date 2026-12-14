@@ -1,0 +1,726 @@
+{
+  "cause": "Inverting the triangular ramp formula can leave a positive floating residual angle. Primary added a tiny hold whenever residual>0, even though the selected peak bank was below cap. Independent correctly rejects the held-bank-cap interpretation.",
+  "correction": "Classify triangular/trapezoidal regimes before hold construction; triangular hold time exactly0. Keep all input cases, quadrature, tolerances, source producer and first outcomes unchanged.",
+  "denied_cases": 32,
+  "details": [
+    {
+      "case_id": "design00-R35",
+      "noncap_holds": [
+        {
+          "bank_cap_rad": 0.7895172547501381,
+          "bank_rad": -0.5079209803660991,
+          "duration_s": 1.8917963167798238e-16,
+          "label": "right1-hold"
+        },
+        {
+          "bank_cap_rad": 0.7895172547501381,
+          "bank_rad": -0.5079209803660991,
+          "duration_s": 1.8917963167798238e-16,
+          "label": "right2-hold"
+        }
+      ]
+    },
+    {
+      "case_id": "design01-R35",
+      "noncap_holds": [
+        {
+          "bank_cap_rad": 0.8145706908072304,
+          "bank_rad": -0.37245134874999475,
+          "duration_s": 6.90943868928482e-16,
+          "label": "right1-hold"
+        },
+        {
+          "bank_cap_rad": 0.8145706908072304,
+          "bank_rad": -0.37245134874999475,
+          "duration_s": 6.90943868928482e-16,
+          "label": "right2-hold"
+        }
+      ]
+    },
+    {
+      "case_id": "design04-R35",
+      "noncap_holds": [
+        {
+          "bank_cap_rad": 0.8565433686935254,
+          "bank_rad": -0.535500902030304,
+          "duration_s": 5.694838121696649e-16,
+          "label": "right1-hold"
+        },
+        {
+          "bank_cap_rad": 0.8565433686935254,
+          "bank_rad": -0.535500902030304,
+          "duration_s": 5.694838121696649e-16,
+          "label": "right2-hold"
+        }
+      ]
+    },
+    {
+      "case_id": "design05-R35",
+      "noncap_holds": [
+        {
+          "bank_cap_rad": 0.8826111417539995,
+          "bank_rad": -0.4239718039046159,
+          "duration_s": 5.124635048910479e-16,
+          "label": "right1-hold"
+        },
+        {
+          "bank_cap_rad": 0.8826111417539995,
+          "bank_rad": -0.4239718039046159,
+          "duration_s": 5.124635048910479e-16,
+          "label": "right2-hold"
+        }
+      ]
+    },
+    {
+      "case_id": "design09-R35",
+      "noncap_holds": [
+        {
+          "bank_cap_rad": 0.8209840729769456,
+          "bank_rad": -0.3775692331525699,
+          "duration_s": 2.740137965417365e-16,
+          "label": "right1-hold"
+        },
+        {
+          "bank_cap_rad": 0.8209840729769456,
+          "bank_rad": -0.3775692331525699,
+          "duration_s": 2.740137965417365e-16,
+          "label": "right2-hold"
+        }
+      ]
+    },
+    {
+      "case_id": "design13-R35",
+      "noncap_holds": [
+        {
+          "bank_cap_rad": 0.8894942909291351,
+          "bank_rad": -0.42891721384979126,
+          "duration_s": 2.5467169548074795e-16,
+          "label": "right1-hold"
+        },
+        {
+          "bank_cap_rad": 0.8894942909291351,
+          "bank_rad": -0.42891721384979126,
+          "duration_s": 2.5467169548074795e-16,
+          "label": "right2-hold"
+        }
+      ]
+    },
+    {
+      "case_id": "design16-R15",
+      "noncap_holds": [
+        {
+          "bank_cap_rad": 0.953070434083942,
+          "bank_rad": -0.3385690957864959,
+          "duration_s": 2.3130707938209293e-16,
+          "label": "right1-hold"
+        },
+        {
+          "bank_cap_rad": 0.953070434083942,
+          "bank_rad": 0.8399005537358729,
+          "duration_s": 8.762664917506781e-16,
+          "label": "left1-hold"
+        },
+        {
+          "bank_cap_rad": 0.953070434083942,
+          "bank_rad": 0.8399005537358729,
+          "duration_s": 8.762664917506781e-16,
+          "label": "left2-hold"
+        },
+        {
+          "bank_cap_rad": 0.953070434083942,
+          "bank_rad": -0.3385690957864959,
+          "duration_s": 2.3130707938209293e-16,
+          "label": "right2-hold"
+        }
+      ]
+    },
+    {
+      "case_id": "design17-R35",
+      "noncap_holds": [
+        {
+          "bank_cap_rad": 0.7671330497457726,
+          "bank_rad": -0.332007998697105,
+          "duration_s": 1.4933453468990324e-16,
+          "label": "right1-hold"
+        },
+        {
+          "bank_cap_rad": 0.7671330497457726,
+          "bank_rad": -0.332007998697105,
+          "duration_s": 1.4933453468990324e-16,
+          "label": "right2-hold"
+        }
+      ]
+    },
+    {
+      "case_id": "design18-R15",
+      "noncap_holds": [
+        {
+          "bank_cap_rad": 1.0303547869858627,
+          "bank_rad": -0.3960379835742195,
+          "duration_s": 2.11966355988463e-16,
+          "label": "right1-hold"
+        },
+        {
+          "bank_cap_rad": 1.0303547869858627,
+          "bank_rad": -0.3960379835742195,
+          "duration_s": 2.11966355988463e-16,
+          "label": "right2-hold"
+        }
+      ]
+    },
+    {
+      "case_id": "design24-R15",
+      "noncap_holds": [
+        {
+          "bank_cap_rad": 0.9733763350908713,
+          "bank_rad": -0.3543522157681273,
+          "duration_s": 4.499483740753446e-16,
+          "label": "right1-hold"
+        },
+        {
+          "bank_cap_rad": 0.9733763350908713,
+          "bank_rad": 0.8516566391222249,
+          "duration_s": 2.9149886727698356e-16,
+          "label": "left1-hold"
+        },
+        {
+          "bank_cap_rad": 0.9733763350908713,
+          "bank_rad": 0.8516566391222249,
+          "duration_s": 2.9149886727698356e-16,
+          "label": "left2-hold"
+        },
+        {
+          "bank_cap_rad": 0.9733763350908713,
+          "bank_rad": -0.3543522157681273,
+          "duration_s": 4.499483740753446e-16,
+          "label": "right2-hold"
+        }
+      ]
+    },
+    {
+      "case_id": "design25-R15",
+      "noncap_holds": [
+        {
+          "bank_cap_rad": 1.0348793583115385,
+          "bank_rad": 0.8159994582801686,
+          "duration_s": 6.703549929232502e-16,
+          "label": "left1-hold"
+        },
+        {
+          "bank_cap_rad": 1.0348793583115385,
+          "bank_rad": 0.8159994582801686,
+          "duration_s": 6.703549929232502e-16,
+          "label": "left2-hold"
+        }
+      ]
+    },
+    {
+      "case_id": "design25-R35",
+      "noncap_holds": [
+        {
+          "bank_cap_rad": 0.7671330497457726,
+          "bank_rad": -0.332007998697105,
+          "duration_s": 1.4933453468990324e-16,
+          "label": "right1-hold"
+        },
+        {
+          "bank_cap_rad": 0.7671330497457726,
+          "bank_rad": -0.332007998697105,
+          "duration_s": 1.4933453468990324e-16,
+          "label": "right2-hold"
+        }
+      ]
+    },
+    {
+      "case_id": "design27-R35",
+      "noncap_holds": [
+        {
+          "bank_cap_rad": 0.7786486222066857,
+          "bank_rad": -0.34231837891998174,
+          "duration_s": 2.9231346682877697e-16,
+          "label": "right1-hold"
+        },
+        {
+          "bank_cap_rad": 0.7786486222066857,
+          "bank_rad": -0.34231837891998174,
+          "duration_s": 2.9231346682877697e-16,
+          "label": "right2-hold"
+        }
+      ]
+    },
+    {
+      "case_id": "design28-R35",
+      "noncap_holds": [
+        {
+          "bank_cap_rad": 0.7841171906617568,
+          "bank_rad": -0.5057378417625181,
+          "duration_s": 1.8913123112418746e-16,
+          "label": "right1-hold"
+        },
+        {
+          "bank_cap_rad": 0.7841171906617568,
+          "bank_rad": -0.5057378417625181,
+          "duration_s": 1.8913123112418746e-16,
+          "label": "right2-hold"
+        }
+      ]
+    },
+    {
+      "case_id": "design29-R35",
+      "noncap_holds": [
+        {
+          "bank_cap_rad": 0.8003959791915821,
+          "bank_rad": -0.3608819132633508,
+          "duration_s": 2.8206870551632835e-16,
+          "label": "right1-hold"
+        },
+        {
+          "bank_cap_rad": 0.8003959791915821,
+          "bank_rad": -0.3608819132633508,
+          "duration_s": 2.8206870551632835e-16,
+          "label": "right2-hold"
+        }
+      ]
+    },
+    {
+      "case_id": "design30-R35",
+      "noncap_holds": [
+        {
+          "bank_cap_rad": 0.8057942543361764,
+          "bank_rad": -0.5145330515674773,
+          "duration_s": 1.8932846075474202e-16,
+          "label": "right1-hold"
+        },
+        {
+          "bank_cap_rad": 0.8057942543361764,
+          "bank_rad": -0.5145330515674773,
+          "duration_s": 1.8932846075474202e-16,
+          "label": "right2-hold"
+        }
+      ]
+    },
+    {
+      "case_id": "design32-R15",
+      "noncap_holds": [
+        {
+          "bank_cap_rad": 0.9256638052701807,
+          "bank_rad": -0.31607341256427746,
+          "duration_s": 3.629871512451606e-16,
+          "label": "right1-hold"
+        },
+        {
+          "bank_cap_rad": 0.9256638052701807,
+          "bank_rad": 0.824013282211493,
+          "duration_s": 2.9301047205279176e-16,
+          "label": "left1-hold"
+        },
+        {
+          "bank_cap_rad": 0.9256638052701807,
+          "bank_rad": 0.824013282211493,
+          "duration_s": 2.9301047205279176e-16,
+          "label": "left2-hold"
+        },
+        {
+          "bank_cap_rad": 0.9256638052701807,
+          "bank_rad": -0.31607341256427746,
+          "duration_s": 3.629871512451606e-16,
+          "label": "right2-hold"
+        }
+      ]
+    },
+    {
+      "case_id": "design33-R35",
+      "noncap_holds": [
+        {
+          "bank_cap_rad": 0.7671330497457726,
+          "bank_rad": -0.332007998697105,
+          "duration_s": 1.4933453468990324e-16,
+          "label": "right1-hold"
+        },
+        {
+          "bank_cap_rad": 0.7671330497457726,
+          "bank_rad": -0.332007998697105,
+          "duration_s": 1.4933453468990324e-16,
+          "label": "right2-hold"
+        }
+      ]
+    },
+    {
+      "case_id": "design34-R15",
+      "noncap_holds": [
+        {
+          "bank_cap_rad": 0.9256638052701807,
+          "bank_rad": -0.31607341256427746,
+          "duration_s": 3.629871512451606e-16,
+          "label": "right1-hold"
+        },
+        {
+          "bank_cap_rad": 0.9256638052701807,
+          "bank_rad": 0.824013282211493,
+          "duration_s": 2.9301047205279176e-16,
+          "label": "left1-hold"
+        },
+        {
+          "bank_cap_rad": 0.9256638052701807,
+          "bank_rad": 0.824013282211493,
+          "duration_s": 2.9301047205279176e-16,
+          "label": "left2-hold"
+        },
+        {
+          "bank_cap_rad": 0.9256638052701807,
+          "bank_rad": -0.31607341256427746,
+          "duration_s": 3.629871512451606e-16,
+          "label": "right2-hold"
+        }
+      ]
+    },
+    {
+      "case_id": "design35-R15",
+      "noncap_holds": [
+        {
+          "bank_cap_rad": 0.9581092921300559,
+          "bank_rad": 0.7863930508915297,
+          "duration_s": 3.268937068977775e-16,
+          "label": "left1-hold"
+        },
+        {
+          "bank_cap_rad": 0.9581092921300559,
+          "bank_rad": 0.7863930508915297,
+          "duration_s": 3.268937068977775e-16,
+          "label": "left2-hold"
+        }
+      ]
+    },
+    {
+      "case_id": "design35-R35",
+      "noncap_holds": [
+        {
+          "bank_cap_rad": 0.7671330497457726,
+          "bank_rad": -0.332007998697105,
+          "duration_s": 1.4933453468990324e-16,
+          "label": "right1-hold"
+        },
+        {
+          "bank_cap_rad": 0.7671330497457726,
+          "bank_rad": -0.332007998697105,
+          "duration_s": 1.4933453468990324e-16,
+          "label": "right2-hold"
+        }
+      ]
+    },
+    {
+      "case_id": "design36-R15",
+      "noncap_holds": [
+        {
+          "bank_cap_rad": 0.9707831452871208,
+          "bank_rad": -0.3523710938183349,
+          "duration_s": 2.2572163199378953e-16,
+          "label": "right1-hold"
+        },
+        {
+          "bank_cap_rad": 0.9707831452871208,
+          "bank_rad": 0.850154304266513,
+          "duration_s": 5.831409221416748e-16,
+          "label": "left1-hold"
+        },
+        {
+          "bank_cap_rad": 0.9707831452871208,
+          "bank_rad": 0.850154304266513,
+          "duration_s": 5.831409221416748e-16,
+          "label": "left2-hold"
+        },
+        {
+          "bank_cap_rad": 0.9707831452871208,
+          "bank_rad": -0.3523710938183349,
+          "duration_s": 2.2572163199378953e-16,
+          "label": "right2-hold"
+        }
+      ]
+    },
+    {
+      "case_id": "design37-R15",
+      "noncap_holds": [
+        {
+          "bank_cap_rad": 1.0137340814786366,
+          "bank_rad": 0.8075583226952872,
+          "duration_s": 6.65739502972414e-16,
+          "label": "left1-hold"
+        },
+        {
+          "bank_cap_rad": 1.0137340814786366,
+          "bank_rad": 0.8075583226952872,
+          "duration_s": 6.65739502972414e-16,
+          "label": "left2-hold"
+        }
+      ]
+    },
+    {
+      "case_id": "design37-R35",
+      "noncap_holds": [
+        {
+          "bank_cap_rad": 0.7671330497457726,
+          "bank_rad": -0.332007998697105,
+          "duration_s": 1.4933453468990324e-16,
+          "label": "right1-hold"
+        },
+        {
+          "bank_cap_rad": 0.7671330497457726,
+          "bank_rad": -0.332007998697105,
+          "duration_s": 1.4933453468990324e-16,
+          "label": "right2-hold"
+        }
+      ]
+    },
+    {
+      "case_id": "design38-R15",
+      "noncap_holds": [
+        {
+          "bank_cap_rad": 1.0303547869858627,
+          "bank_rad": -0.3960379835742195,
+          "duration_s": 2.11966355988463e-16,
+          "label": "right1-hold"
+        },
+        {
+          "bank_cap_rad": 1.0303547869858627,
+          "bank_rad": -0.3960379835742195,
+          "duration_s": 2.11966355988463e-16,
+          "label": "right2-hold"
+        }
+      ]
+    },
+    {
+      "case_id": "design40-R15",
+      "noncap_holds": [
+        {
+          "bank_cap_rad": 0.9256638052701807,
+          "bank_rad": -0.31607341256427746,
+          "duration_s": 3.629871512451606e-16,
+          "label": "right1-hold"
+        },
+        {
+          "bank_cap_rad": 0.9256638052701807,
+          "bank_rad": 0.824013282211493,
+          "duration_s": 2.9301047205279176e-16,
+          "label": "left1-hold"
+        },
+        {
+          "bank_cap_rad": 0.9256638052701807,
+          "bank_rad": 0.824013282211493,
+          "duration_s": 2.9301047205279176e-16,
+          "label": "left2-hold"
+        },
+        {
+          "bank_cap_rad": 0.9256638052701807,
+          "bank_rad": -0.31607341256427746,
+          "duration_s": 3.629871512451606e-16,
+          "label": "right2-hold"
+        }
+      ]
+    },
+    {
+      "case_id": "design41-R15",
+      "noncap_holds": [
+        {
+          "bank_cap_rad": 0.9300699871259136,
+          "bank_rad": 0.7762003280331682,
+          "duration_s": 9.717667399384679e-16,
+          "label": "left1-hold"
+        },
+        {
+          "bank_cap_rad": 0.9300699871259136,
+          "bank_rad": 0.7762003280331682,
+          "duration_s": 9.717667399384679e-16,
+          "label": "left2-hold"
+        }
+      ]
+    },
+    {
+      "case_id": "design41-R35",
+      "noncap_holds": [
+        {
+          "bank_cap_rad": 0.7671330497457726,
+          "bank_rad": -0.332007998697105,
+          "duration_s": 1.4933453468990324e-16,
+          "label": "right1-hold"
+        },
+        {
+          "bank_cap_rad": 0.7671330497457726,
+          "bank_rad": -0.332007998697105,
+          "duration_s": 1.4933453468990324e-16,
+          "label": "right2-hold"
+        }
+      ]
+    },
+    {
+      "case_id": "design43-R35",
+      "noncap_holds": [
+        {
+          "bank_cap_rad": 0.7671330497457726,
+          "bank_rad": -0.332007998697105,
+          "duration_s": 1.4933453468990324e-16,
+          "label": "right1-hold"
+        },
+        {
+          "bank_cap_rad": 0.7671330497457726,
+          "bank_rad": -0.332007998697105,
+          "duration_s": 1.4933453468990324e-16,
+          "label": "right2-hold"
+        }
+      ]
+    },
+    {
+      "case_id": "design45-R15",
+      "noncap_holds": [
+        {
+          "bank_cap_rad": 1.0412832216429269,
+          "bank_rad": 0.8186052621977741,
+          "duration_s": 3.3588095452288255e-16,
+          "label": "left1-hold"
+        },
+        {
+          "bank_cap_rad": 1.0412832216429269,
+          "bank_rad": 0.8186052621977741,
+          "duration_s": 3.3588095452288255e-16,
+          "label": "left2-hold"
+        }
+      ]
+    },
+    {
+      "case_id": "design45-R35",
+      "noncap_holds": [
+        {
+          "bank_cap_rad": 0.7671330497457726,
+          "bank_rad": -0.332007998697105,
+          "duration_s": 1.4933453468990324e-16,
+          "label": "right1-hold"
+        },
+        {
+          "bank_cap_rad": 0.7671330497457726,
+          "bank_rad": -0.332007998697105,
+          "duration_s": 1.4933453468990324e-16,
+          "label": "right2-hold"
+        }
+      ]
+    },
+    {
+      "case_id": "design47-R35",
+      "noncap_holds": [
+        {
+          "bank_cap_rad": 0.7743492328055392,
+          "bank_rad": -0.33851211730060865,
+          "duration_s": 1.473003566597339e-16,
+          "label": "right1-hold"
+        },
+        {
+          "bank_cap_rad": 0.7743492328055392,
+          "bank_rad": -0.33851211730060865,
+          "duration_s": 1.473003566597339e-16,
+          "label": "right2-hold"
+        }
+      ]
+    }
+  ],
+  "distinct_authored_small_angle_counterexamples": [
+    {
+      "angle_rad": 0.04,
+      "hold_duration_s": 7.973916187849619e-17
+    },
+    {
+      "angle_rad": 0.1,
+      "hold_duration_s": 2.0027061106133623e-16
+    },
+    {
+      "angle_rad": 0.14,
+      "hold_duration_s": 1.68441298393502e-16
+    },
+    {
+      "angle_rad": 0.16,
+      "hold_duration_s": 1.5718018427118518e-16
+    },
+    {
+      "angle_rad": 0.2,
+      "hold_duration_s": 1.399033645194411e-16
+    },
+    {
+      "angle_rad": 0.24,
+      "hold_duration_s": 2.5418284464032607e-16
+    },
+    {
+      "angle_rad": 0.28,
+      "hold_duration_s": 2.341773454812229e-16
+    },
+    {
+      "angle_rad": 0.34,
+      "hold_duration_s": 2.1095022691100284e-16
+    },
+    {
+      "angle_rad": 0.35,
+      "hold_duration_s": 2.0765859083467794e-16
+    },
+    {
+      "angle_rad": 0.38,
+      "hold_duration_s": 3.9711201962849857e-16
+    },
+    {
+      "angle_rad": 0.4,
+      "hold_duration_s": 3.861002005635915e-16
+    },
+    {
+      "angle_rad": 0.42,
+      "hold_duration_s": 1.8793120986237418e-16
+    },
+    {
+      "angle_rad": 0.49,
+      "hold_duration_s": 3.449647768589966e-16
+    },
+    {
+      "angle_rad": 0.52,
+      "hold_duration_s": 3.3361422413762676e-16
+    },
+    {
+      "angle_rad": 0.54,
+      "hold_duration_s": 3.265599328785149e-16
+    },
+    {
+      "angle_rad": 0.56,
+      "hold_duration_s": 3.198730485948117e-16
+    },
+    {
+      "angle_rad": 0.61,
+      "hold_duration_s": 3.045644356848738e-16
+    },
+    {
+      "angle_rad": 0.62,
+      "hold_duration_s": 3.0171819763978386e-16
+    },
+    {
+      "angle_rad": 0.65,
+      "hold_duration_s": 2.9356069689677217e-16
+    },
+    {
+      "angle_rad": 0.66,
+      "hold_duration_s": 2.909606134126353e-16
+    },
+    {
+      "angle_rad": 0.67,
+      "hold_duration_s": 2.8841639109539e-16
+    },
+    {
+      "angle_rad": 0.71,
+      "hold_duration_s": 5.575177345427148e-16
+    },
+    {
+      "angle_rad": 0.76,
+      "hold_duration_s": 5.354542824096843e-16
+    },
+    {
+      "angle_rad": 0.78,
+      "hold_duration_s": 7.908002228156254e-16
+    }
+  ],
+  "noncap_hold_max_duration_s": 9.717667399384679e-16,
+  "original_independent_sha256": "f5b493433fd0cc9461300f7a59f3f1ca849b6162cbf36c9484a93fce8a451c69",
+  "original_primary_sha256": "291f401d52a6339120fa0a0bc9c862cf5faec816c5aba65148421788ba18942b",
+  "schema": "ae01-banked-connector-v1-diagnosis",
+  "scientific_source_edited_in_place": false
+}

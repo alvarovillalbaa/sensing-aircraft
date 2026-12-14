@@ -1,0 +1,11 @@
+{
+  "study": "ae01/strip-burst-loss/1.0.0",
+  "distinct_receipt_sha256": "98ea0f3118ba16d874557a1f50ac9eb440f037eb5932617aa65a9b7416d009bf",
+  "refinement_receipt_sha256": "4b30bfe620ee325becdeb201d3f7a70ae63fc74793be995a39978ec22dc1894a",
+  "joined_counts_sha256": "10fa37cdbf1868cfc3a07ccd6067621a3b6282621ff629fe970ff583669d90db",
+  "loss_counts": [3, 4],
+  "refine_grids_m": ["1/1000", "1/100000"],
+  "question": "Determine whether one contiguous burst of up to k missed captures admits a different strip geometry from k arbitrary misses when checking edges and every consecutive surviving pair. Extend the unchanged civilian mapping study to k=3 and k=4 for each original camera, layout and minimum baseline.",
+  "controls": "Check the loss rosters by constructive pair and edge equivalence and exhaustive single-burst enumeration on every attaining plan. Audit saturated drift envelopes with independent terrain polygons, verify exclusions from relaxed count lattices, and reconstruct all feasible edges, gaps and nominal baselines in exact arithmetic.",
+  "scope": "Ordered nominal cross-track centers, fixed terrain and optics fixtures, at most one burst of up to the stated length. No along-track capture or reconstruction-quality claim."
+}

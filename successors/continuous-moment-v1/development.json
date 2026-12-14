@@ -1,0 +1,11 @@
+{
+  "schema_version": "continuous-moment-development/1.0.0",
+  "data_tier": "T2 authored polynomial,trigonometric,rigid-body and interval fixtures;no new source continuous peak matrix before freeze",
+  "authored_controls": 13,
+  "first_control_run": "12PASS,1test assertion failed because adding a1e-45 guard used ambient Decimal28 rounding",
+  "prefreeze_correction": "Use explicit directed context subtract/add in the test and require full reference interval containment;no scientific tolerance changed",
+  "final_python312_control_result": "13PASS",
+  "authored_performance_fixture": {"not_source_data": true, "guide_subintervals": 32, "target_relative_width": "1e-6", "leaves": 90, "bound_cell_evaluations": 179, "width_diagnostic": "RESOLVED", "observed_elapsed_s_approx": 0.375, "host_timing_controls_scientific_outcome": false},
+  "source_parameters_inspected": "576slots,456admitted histories,4032phase references,1072symmetry jobs including888ramps and184holds;maximum source bank0.786789rad. Parameter inventory only,no new continuous outcomes.",
+  "implementation_review": "Pre-execution syntax review corrected one keyword-dictionary typo before AST validation or source capture"
+}

@@ -1,0 +1,164 @@
+{
+  "scope": "Local source comparison. No assertion of physical validation or a complete independent historical replay.",
+  "remote_base": "6499624a554bebb15f4a8cd8b2c96e770e08069a",
+  "local_parent": "f058dbe5e5430612f44d508b8d6bd7dfa2329544",
+  "review": "Retain authored methods, protocols and evidence. External source bodies require documented reuse. Exclude machine-specific content. Keep failed attempts. Original frozen receipts remain at their historical paths.",
+  "omissions": {
+    "docs/results/2026/11-17/banked-connector-development-v1.json": {
+      "sha256": "8694774103eddfd0b29d81ec4f31d8c5db5cb1683c071759d52270815e305dd8",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/banked-connector-first-capture.json": {
+      "sha256": "4c50ec094872c29930f9ddcbc90d43f165932a2f7958ff4cceb77d446666e7a8",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/banked-connector-native-baseline.json": {
+      "sha256": "b5743183fc3770e746dc3a251690e62a09dc1e9f361bdf04fc185f90d901efad",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/banked-connector-replay.json": {
+      "sha256": "0a1c3c6f6d39330b6e0d2bc5b95825abb1acf2aee45515891b6cbef0e0f7ebe0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/banked-connector-v1.0.1-development.json": {
+      "sha256": "09b6fa87fa034b85764156e802fb8bf28a10d2a5c5626a097ca52d7bb640ba68",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/banked-connector-v1.0.1-first-capture.json": {
+      "sha256": "caec3df054ebc9d105a225b713387c5a95c3fb99e8a2248ba96862d4334d1bc9",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/coordinated-turn-development-v1.json": {
+      "sha256": "73f09b52182532c2e8a1245fe61695cbe4850427ad2f94b1587489122bfaf86b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/coordinated-turn-development-v2.json": {
+      "sha256": "9acca6d1463ff881fa1052b3548bdbf5123ad5a0e3d99266695af3c399207381",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/coordinated-turn-first-capture.json": {
+      "sha256": "cfad52959d7e241c159b82dab3c423cda5bda503766c9754dc3377001b144a61",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/coordinated-turn-native-baseline.json": {
+      "sha256": "9073b11a09aaed94508c26e082b3db90b136b4be10366e02e867dfe622e76670",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-17/coordinated-turn-replay.json": {
+      "sha256": "a5592fd031554b8bae382cf3ec2caf9105b29e470a72809c5d4e2a314ac5907d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/attitude-inertia-native-checks.json": {
+      "sha256": "119c72394c8c644d13535f87f2aaf28a4f3db19fd1e93f4c534a7189684a9297",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/attitude-inertia-replay.json": {
+      "sha256": "189d57838f7f6f66a39318e3ac79c00968b4d0311b27f8e4400eb37be20dec8a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/check_attitude_inertia.py": {
+      "sha256": "35a63798a9ac8c8478b57484ccfbbaa6d306009bb4b26da0225c8cacc5d2bd69",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/check_attitude_inertia_native.py": {
+      "sha256": "6440d9c13a3d2cf7f72d22856087e11b0e0cea07f3f3847cc10df3b1156019a9",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/check_lift_alignment.py": {
+      "sha256": "4ff85add9fb089827ab560093431b8b5cd9ccb69848a5f1355721c1871387a64",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/check_lift_alignment_native.py": {
+      "sha256": "df554e868e4cda0a587e2f3a9a1fd7e671d9f9bfdc30c8d230079be26c33d95a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/check_smooth_bank.py": {
+      "sha256": "66915e24ffcf907820036f7e8aab27d54ed7192a5af1064d16530c493b713946",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/check_smooth_bank_native.py": {
+      "sha256": "14efa55a2c54913b0928f1705165ce7b92307f0a877908b0396327aa5c6876d4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/check_smooth_bank_native_followup.py": {
+      "sha256": "5b02e8195a7841ef7f9a3215df11630fdc7ae0eb665d9823921c085d5cd00497",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/check_smooth_bank_pilot.py": {
+      "sha256": "bb0ed486cbc3bc736233a4f2e30f91c946382e5ac57a0adea737cd290a8ffac9",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/check_smooth_bank_pilot_v1_0_1.py": {
+      "sha256": "24c6d80b08cfe5f36e3bc1901a60d26ddea8d633833c2a79b9801d0a1f800364",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-moment-audit-replay-312-command.json": {
+      "sha256": "630e97f15fcf368baa4d80c5ba2b51d303da9db58793dc0ceb3e10336ce52ac6",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-moment-development-checks.json": {
+      "sha256": "a11f5f5a7433e4f11bf661c9f8a68669becaeb16f254b55ea2212bf75f215274",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-moment-first-audit-command.json": {
+      "sha256": "49fecfbee2544b1db63878aee87778cf874fdc31f2b5b282b6fbdb44c5ca50a5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-moment-first-capture-command.json": {
+      "sha256": "015766fc1f724ee1d619ba0353f2c7c3c32dcfa35d3029b628a98afff98aa1f5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-moment-native-checks.json": {
+      "sha256": "393c37b6b98eba994b5b87369ce315ffc0f0657eefdcb10df611c3d6a6b93c09",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-moment-native-contracts-followup.json": {
+      "sha256": "a509c3b5ccc81004196b0675ca0b4f42ea3d0c0e2f31ec370536c68f1f424d6f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-moment-native-contracts.json": {
+      "sha256": "47027d0d06c9a582bb3f500086d40d0f7926af04e1f9bb5594a99493f88110f9",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-moment-replay-312-command.json": {
+      "sha256": "bfc1838fe916162a85aa2cd6cf7d1ba6dcc8cdd171602a6f5794ffd3b627b114",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/lift-alignment-native-checks.json": {
+      "sha256": "ed7e96030aea93163412c433572e5d7ee737fc61dd19a2162b4722b3d7baaf2c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/lift-alignment-replay.json": {
+      "sha256": "be45e3a3fe5c4c687ad8248dafa431b41263764c2c3522144a41684669bcac40",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/smooth-bank-historical-pilot-replay-v1.0.1.json": {
+      "sha256": "a6f461c7a30ce5a3f310a4831b191a62a6d4a6d838c214849034f1cbeecd7c74",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/smooth-bank-historical-pilot-replay.json": {
+      "sha256": "d49252d27cd506a2b47dcbcd88b590a97d963171860a6ce704930287474224fb",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/smooth-bank-native-checks.json": {
+      "sha256": "273d42aed09135e5dc95f286fe9109920fa6a2820328406f1cdde25fac90a390",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/smooth-bank-replay.json": {
+      "sha256": "58376ef5bb7c877cd7e406fa1f3fc9bceebebe0826d2fb53b6ff96e78959b04a",
+      "reason": "host or secret pattern"
+    },
+    "successors/banked-connector-v1.0.1/results/independent-claim.json": {
+      "sha256": "ba4617f1de71e9fd06d9cc5b093f8b1fc2598802ae192838412b4fffb66c695b",
+      "reason": "host or secret pattern"
+    },
+    "successors/banked-connector-v1/results/independent-claim.json": {
+      "sha256": "77b9059e71739791c0acb6c5bbd64bd6e9e476b8c1d53dcf6a6094ec5473058b",
+      "reason": "host or secret pattern"
+    },
+    "successors/coordinated-turn-v1/results/independent-claim.json": {
+      "sha256": "c254c037255f253a165bde8b19fbb7a6bb96a0bf424897783011c3035d7345d4",
+      "reason": "host or secret pattern"
+    }
+  }
+}

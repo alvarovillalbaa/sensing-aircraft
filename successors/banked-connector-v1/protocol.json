@@ -1,0 +1,21 @@
+{
+  "protocol_id": "ae01-banked-connector-v1",
+  "schema_id": "ae01/banked-connector-study/1.0.0",
+  "question": "Can an explicit bounded-bank-rate trajectory connect adjacent opposite-direction sensing lanes while respecting each admitted source turn envelope, and how do its length and quasi-steady energy compare with a length-only proxy?",
+  "scheduled_cases": 144,
+  "source_admitted_cases": 114,
+  "source_negative_cases": 30,
+  "selection": "All source48designs times3radii retained in exact prior order. For admitted intervals, choose the arithmetic midpoint before geometry solving. The old exposed conditions are reused computational inputs, not independent measured samples.",
+  "geometry_inputs": "Spacing=2*100m*tan(FOV/2)*(1-0.3), from native authored sensor FOV and common100m altitude/0.3overlap. Radius and aircraft parameters retain source units. Still-air local(x,y,heading), start(0,0,0), target(0,spacing,pi), start/endbank0. No mapping area credit during connector.",
+  "roll_cap_rad_s": 0.3,
+  "family": "R(alpha)-L(pi/2+alpha)-S-L(pi/2+alpha)-R(alpha), with every turn starting/ending at zero bank. If spacing>=alpha0span, usealpha0 and a cross-track straight; otherwise52bisections onalpha in[0,pi] with straight0. No root bracket means family_unresolved, never global infeasibility.",
+  "bank_schedule": "Piecewise linear bank at|rollrate|<=0.3rad/s. Bankcap=atan(V^2/(gR)). Small turns use triangular bank ramps; larger turns include constant-bank hold. Heading rate=g*tan(bank)/V. Rate cap is authored, not measured or qualified. Roll acceleration/torque is not modeled.",
+  "primary": "Binary64 math, analytic heading on each linear-bank piece, analytic constant-bank displacement and composite8point Gauss-Legendre ramp displacement with4panels. Fixed schedule re-evaluated with8panels; no re-solving or substituted cases.",
+  "energy": "Constant-speed quasi-steady vertical/radial lift polar and source constant efficiency/auxiliary power. Integrate sec(bank)^2 analytically on linear ramps and holds; steady peak at maximum absolute bank. No rolling drag, actuation energy, sensor warmup, climb or authored native ripple is added silently.",
+  "independent": "No primary import. RK4 integrates xdot=Vcos(psi),ydot=Vsin(psi),psidot=g*tan(bank)/V and bus-energy rate derived directly from vertical/radial lift components.128and256steps per retained segment; no primary heading or energy primitive reused.",
+  "gates": {"position_closure_m": 0.0000001, "heading_closure_rad": 0.0000000001, "primary_refinement_m": 0.0000001, "independent_position_m": 0.0001, "independent_heading_rad": 0.0000001, "independent_energy_Wh": 0.0000001, "independent_refinement_position_m": 0.0001, "bank_continuity_rad": 0.000000000001},
+  "constraint_scope": "Every segment has linear bank. Its endpointbank extrema certify continuous bank/load/CL/steady-power bounds; bankrate is constant on each segment. No finite roll acceleration, torsion/dynamic stability, geofence, obstacle/self-intersection clearance or qualified aircraft limit is claimed.",
+  "failure_policy": "Seal all9source/input/protocol files before any registered144case capture. Claim exclusively before geometry solving. Preserve all cases, source_not_admitted slots, unresolved families, gate failures and exceptions without filtering or retries. No post-outcome scientific correction in place; a successor is required.",
+  "max_report_bytes": 2097152,
+  "limits": "Constructive connector family, not shortest route or mission optimum. No full route/mission selection, wind-relative ground trajectory, new empirical data, certified loads, physical validation or flight/control authority. Existing source/model/outcomes remain immutable."
+}

@@ -1,0 +1,4039 @@
+{
+  "case_count": 144,
+  "cases": [
+    {
+      "case_id": "design00-R15",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "4.23864",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design00-R35",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "4.23864",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design00-R70",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "4.23864",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design01-R15",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "4.742640000000001",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design01-R35",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "4.742640000000001",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design01-R70",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "4.742640000000001",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design02-R15",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "4.91064",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design02-R35",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "4.91064",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design02-R70",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "4.91064",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design03-R15",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.41464",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design03-R35",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.41464",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design03-R70",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.41464",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design04-R15",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.5826400000000005",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design04-R35",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.5826400000000005",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design04-R70",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.5826400000000005",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design05-R15",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.086640000000001",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design05-R35",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.086640000000001",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design05-R70",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.086640000000001",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design06-R15",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.25464",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design06-R35",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.25464",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design06-R70",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.25464",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design07-R15",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.75864",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design07-R35",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.75864",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design07-R70",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.75864",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design08-R15",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "4.368",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design08-R35",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "4.368",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design08-R70",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "4.368",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design09-R15",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "4.872",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design09-R35",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "4.872",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design09-R70",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "4.872",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design10-R15",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.04",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design10-R35",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.04",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design10-R70",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.04",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design11-R15",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.5440000000000005",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design11-R35",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.5440000000000005",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design11-R70",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.5440000000000005",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design12-R15",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.712000000000001",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design12-R35",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.712000000000001",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design12-R70",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.712000000000001",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design13-R15",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.216",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design13-R35",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.216",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design13-R70",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.216",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design14-R15",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.384",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design14-R35",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.384",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design14-R70",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.384",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design15-R15",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.888",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design15-R35",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.888",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design15-R70",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.55
+      },
+      "parameters": {
+        "area_m2": "0.55",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.888",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design16-R15",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "4.84008",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design16-R35",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "4.84008",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design16-R70",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "4.84008",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design17-R15",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.34408",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design17-R35",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.34408",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design17-R70",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.34408",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design18-R15",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.51208",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design18-R35",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.51208",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design18-R70",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.51208",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design19-R15",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.0160800000000005",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design19-R35",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.0160800000000005",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design19-R70",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.0160800000000005",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design20-R15",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.18408",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design20-R35",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.18408",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design20-R70",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.18408",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design21-R15",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.68808",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design21-R35",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.68808",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design21-R70",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.68808",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design22-R15",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.8560799999999995",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design22-R35",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.8560799999999995",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design22-R70",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.8560799999999995",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design23-R15",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "7.36008",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design23-R35",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "7.36008",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design23-R70",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "7.36008",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design24-R15",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.04",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design24-R35",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.04",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design24-R70",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.04",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design25-R15",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.5440000000000005",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design25-R35",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.5440000000000005",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design25-R70",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.5440000000000005",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design26-R15",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.712",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design26-R35",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.712",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design26-R70",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.712",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design27-R15",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.216",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design27-R35",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.216",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design27-R70",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.216",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design28-R15",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.384",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design28-R35",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.384",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design28-R70",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.384",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design29-R15",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.888",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design29-R35",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.888",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design29-R70",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.888",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design30-R15",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "7.056",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design30-R35",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "7.056",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design30-R70",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "7.056",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design31-R15",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "7.56",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design31-R35",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "7.56",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design31-R70",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 0.85
+      },
+      "parameters": {
+        "area_m2": "0.85",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "7.56",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design32-R15",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.44152",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design32-R35",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.44152",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design32-R70",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.44152",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design33-R15",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.94552",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design33-R35",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.94552",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design33-R70",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.94552",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design34-R15",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.11352",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design34-R35",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.11352",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design34-R70",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.11352",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design35-R15",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.61752",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design35-R35",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.61752",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design35-R70",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.61752",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design36-R15",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.78552",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design36-R35",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.78552",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design36-R70",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.78552",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design37-R15",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "7.28952",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design37-R35",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "7.28952",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design37-R70",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "7.28952",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design38-R15",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "7.45752",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design38-R35",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "7.45752",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design38-R70",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "7",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "7.45752",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design39-R15",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "7.961519999999999",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design39-R35",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "7.961519999999999",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design39-R70",
+      "design": {
+        "aspect_ratio": 7,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "7",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "7.961519999999999",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design40-R15",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.712",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design40-R35",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.712",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design40-R70",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "5.712",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design41-R15",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.216",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design41-R35",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.216",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design41-R70",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.216",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design42-R15",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.384",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design42-R35",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.384",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design42-R70",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.384",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design43-R15",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.888",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design43-R35",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.888",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design43-R70",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 1.6,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "6.888",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design44-R15",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "7.056",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design44-R35",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "7.056",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design44-R70",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "7.056",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design45-R15",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "7.5600000000000005",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design45-R35",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "7.5600000000000005",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design45-R70",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.2,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "7.5600000000000005",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design46-R15",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "7.728",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design46-R35",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "7.728",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design46-R70",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-RGB",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "10",
+        "auxiliary_W": "29",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "7.728",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design47-R15",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "8.232",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "15",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design47-R35",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "8.232",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "35",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    },
+    {
+      "case_id": "design47-R70",
+      "design": {
+        "aspect_ratio": 10,
+        "battery_mass_kg": 2.8,
+        "sensor_id": "hypothetical-multispectral",
+        "version": "1",
+        "wing_area_m2": 1.15
+      },
+      "parameters": {
+        "area_m2": "1.15",
+        "aspect_ratio": "10",
+        "auxiliary_W": "56",
+        "cd0": "0.028",
+        "cl_max": "1.3",
+        "density_kg_m3": "1.225",
+        "eta": "0.65",
+        "gravity_m_s2": "9.80665",
+        "mass_kg": "8.232",
+        "max_load_factor": "2",
+        "max_power_W": "1100",
+        "oswald": "0.78",
+        "radius_m": "70",
+        "speed_max_m_s": "25",
+        "speed_min_m_s": "12",
+        "stall_margin": "1.25"
+      }
+    }
+  ],
+  "schema_id": "ae01/coordinated-turn-inputs/1.0.0",
+  "source_note": "Complete native48design catalog; mass ledger recomputed without new turn calls. Original float-backed card and mass values rendered with str; arithmetic precision is not metrology."
+}

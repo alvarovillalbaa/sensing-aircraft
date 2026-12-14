@@ -1,0 +1,10 @@
+{
+  "version": "ae01/lift-aligned-attitude/1.0.0",
+  "predecessor": "ae01/attitude-inertia/1.0.0",
+  "reason": "The predecessor prescribed Rz(heading)*Rx(source_bank) without aerodynamic alignment. Adding explicit +body-z lift makes that composition oppose the source horizontal turn force at nonzero bank.",
+  "new_scope": "Use forward-left-up body axes and Rz(heading)*Rx(-source_bank). Verify source force alignment,component covariance and exact inherited scalar-work references.",
+  "prior_inverse_moments_invalidated_for_their_original_prescription": false,
+  "parent_paths_inertias_or_work_changed": false,
+  "all_earlier_first_and_failed_outcomes_preserved": true,
+  "postseal_corrections": []
+}

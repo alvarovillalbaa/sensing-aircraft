@@ -1,0 +1,10 @@
+{
+  "CSV_cells_matched": 72000,
+  "CSV_rows": 4608,
+  "exact_rational_predicates": 11452,
+  "held_bank_counterexample_phases": 384,
+  "phase_rows": 4032,
+  "physical_uncertainty_or_continuous_peak_bounds": false,
+  "positive_work_is_electrical_draw": false,
+  "status": "PASS"
+}

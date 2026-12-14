@@ -1,0 +1,10 @@
+{
+  "schema_version": "continuous-moment-deviation/1.0.0",
+  "relationship": "Additive continuous net-moment proof over frozen lift-aligned source histories;no source path,inertia,work or exclusion changed",
+  "changed_question": "Whole-phase moment peak requirements instead of sampled maxima,as a prerequisite for later fixed-wing actuator allocation",
+  "allocation_boundary": "No actuator/effectiveness map exists;do not introduce an unrelated rotor vehicle or claim actual surface/servo loads",
+  "numerical_extension": "Exact mathematical functions of executed binary64 numerical coefficients;not physical parameter uncertainty or a real continuous waveform measurement",
+  "case_boundary": "Same456admitted histories and120exclusions;absolute-peak symmetry reuse is not independent confirmation",
+  "retained_unknowns": "Aerodynamic moments,inertia calibration,actuator allocation,mechanism/electrical energy,tracking/stability and full mission validity",
+  "failure_policy": "First outputs immutable;postfreeze changes require successor version"
+}

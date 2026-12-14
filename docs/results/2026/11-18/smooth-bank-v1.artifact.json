@@ -1,0 +1,40 @@
+{
+  "artifact_id": "ae01-smooth-bank-v1",
+  "artifact_type": "AccelerationLimitedLaneConnectorAudit",
+  "evidence_class": "derived",
+  "limitations": [
+    "Constructive symmetric still-air constant-speed point-mass family,not shortest route,complete mission or global path feasibility.",
+    "Kinematic acceleration/rate caps are authored sensitivities,not identified actuators,qualified loads,torque,inertia,dynamic stability or flight control.",
+    "Quasi-steady lift/polar bus energy excludes roll actuation,rolling drag,lift-tracking transients,wind,climb,warmup and physical instrumentation uncertainty.",
+    "Analytic polynomial extrema support continuous kinematic bounds. Numerical path quadrature/RK4 agreement is not a rigorous path enclosure,formal proof or physical confidence interval.",
+    "All source cases and earlier corrective/failed outputs are exposed and immutable. Two caps are variants of the same hypothetical designs,not independent specimens.",
+    "Source-not-admitted rows remain unattempted;an unresolved family bracket is not a universal no-path certificate. All attempted failures are retained.",
+    "No new installation,environment,dependency,copied source export,fresh-install proof,publication,hardware action or recovered-laptop merge. Storage Guard remains binding.",
+    "FND validates structure/integrity, not path optimality, physics or flight authority."
+  ],
+  "payload_path": "successors/smooth-bank-v1/results/independent.json",
+  "payload_schema": "ae01/smooth-bank-audit/1.0.0",
+  "payload_sha256": "cbc4d0f736ad22eacada614ac152a6cafa145f43dafa398cf0649c976559b32d",
+  "producer_version": "1.0.0",
+  "project_id": "AE-01",
+  "provenance": {
+    "created_at": "2026-11-18T09:11:00.105971+00:00",
+    "parent_artifact_ids": [
+      "ae01-banked-connector-v1.0.1"
+    ],
+    "producer_revision": "sha256:176755b69c0b5aadd359456bd71ba4f24b365a035d1ef5fda0d74e90f0048a97",
+    "source_refs": [
+      "urn:sha256:60f7537ee5cc01d57bd8f52fd4fc769c0b2056c41939acc14e8ff6c5a12c6112",
+      "urn:sha256:61133e8ff82ae9ff873135e58d901bc4428365ea2f7acc3fee327f5cf1648363"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "angle": "rad",
+    "bank_acceleration": "rad/s2",
+    "bank_rate": "rad/s",
+    "energy": "Wh",
+    "length": "m",
+    "time": "s"
+  }
+}
