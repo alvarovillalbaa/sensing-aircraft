@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "study": "ae01/terrain-strip-coverage/1.0.0",
+  "scope": "Exact cross-section coverage and overlap on a plane under authored slope and camera roll bounds. No image reconstruction, site evidence, mission or flight validation.",
+  "source": {
+    "native_verification_sha256": "bf0714651c0ed8e99450ecbf4bbc8dd71c70d90d0b43fd61358652ca3e8298ef",
+    "scenario_variants_collapsed": 162,
+    "unique_layouts": 18,
+    "sensor_cards": 2,
+    "layout_sensor_pairs": 36
+  },
+  "primary": {
+    "slope_magnitude": "1/10",
+    "roll_tangent_magnitude": "1/20",
+    "target": "native_overlap_of_guaranteed_width",
+    "increased_pairs": 35,
+    "unchanged_pairs": 1,
+    "outside_domain_or_unresolved_pairs": 0,
+    "flat_reference_strips": 302,
+    "minimum_strips_with_uncertainty": 434,
+    "maximum_pair_increase": 9
+  },
+  "sensitivity": {
+    "gap_free_primary_strips": 315,
+    "gap_free_flat_strips": 226,
+    "slope_22_percent_pairs_outside_camera_datum_domain": 12,
+    "ceiling_unresolved_conditions": 0
+  },
+  "checks": {
+    "frozen_files": 7,
+    "capture_python": "3.12.14",
+    "independent_conditions_checked": 864,
+    "independent_projection_checks": 37444,
+    "reverse_greedy_transitions": 7777,
+    "maximum_half_tangent_absolute_difference": 7.951407086127123e-17,
+    "gitless_replay": {
+      "python": "3.11.16",
+      "files": 14,
+      "bytes": 3013477,
+      "socket_and_dns_probes_denied": 2,
+      "byte_identical": true,
+      "independent_audit_replayed": true
+    },
+    "wrong_pin_duplicate_freeze_duplicate_capture_and_changed_protocol_refused": true,
+    "successor_unit_tests_per_interpreter": 3,
+    "owner_unit_tests": 19,
+    "owner_native_verifier": {
+      "candidate_evaluations": 7776,
+      "scheduled_outcomes": 5184,
+      "independent_decimal_intervals": 1012824
+    },
+    "owner_git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/terrain-strip-coverage-v1/freeze.json": "0626682bacf15401e1d6820a07e6981ce018d3dec1db9b529f48f6a553a7ec90",
+    "successors/terrain-strip-coverage-v1/results/first-attempt.json": "25b6bad33f11297c1d3192f6313a2c1ba42af11ff300cc1c9c479a85235a4d09",
+    "successors/terrain-strip-coverage-v1/results/study.json": "11694b6ed0f06e9c639556b9321c3f30593cb075cd336e46b613631a23b43d87",
+    "docs/results/2026/11-26/terrain-strip-coverage-findings.md": "ad265e59888ecce580f1d7537f210b1551c01778f1d178490d343790af140887"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "command": [
+    "/opt/homebrew/bin/python3.11",
+    "-B",
+    "successors/continuous-moment-v1/study.py",
+    "replay",
+    "--freeze-sha256",
+    "d75df53e4d1b6225321ecc4d09ab04da5e47f3ecc563bc68bd0ba22e37606dd6",
+    "--study-sha256",
+    "f16f6c8beef49828c2ad6b549f525ff575751f1950df8dd5eec09abec9d48600"
+  ],
+  "exit_code": 0,
+  "elapsed_s": 92.49161924999498,
+  "stdout_path": "docs/results/2026/11-18/continuous-moment-replay-311.stdout.txt",
+  "stdout_sha256": "5c2a3419cd1205723393db5987475d78e5e48b938b8a05d024fe5f8e7fd18e87",
+  "stderr_path": "docs/results/2026/11-18/continuous-moment-replay-311.stderr.txt",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "expected_study_sha256": "f16f6c8beef49828c2ad6b549f525ff575751f1950df8dd5eec09abec9d48600"
+}

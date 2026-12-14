@@ -1,0 +1,41 @@
+{
+  "artifact_id": "ae01-attitude-inertia-v1",
+  "artifact_type": "PrescribedRigidBodyMomentWorkAudit",
+  "evidence_class": "derived",
+  "limitations": [
+    "Prescribed rigid-body attitude about center of mass,not a solved controlled flight,stability result or feasible actuator trajectory.",
+    "Both inertia distributions are authored sensitivities scaling the hypothetical source mass,not identified aircraft inertias,physical uncertainty intervals or material qualification.",
+    "Net external moment includes inertial and gyroscopic contributions. It is not assigned to any control surface,propeller,motor or other actuator.",
+    "Signed rotational work,positive work and negative work are distinct. Zero signed work does not imply zero electrical or positive mechanical work.",
+    "Actuator electrical energy remains null. No unqualified addition to the parent's quasi-steady bus ledger or whole-mission reoptimization is allowed.",
+    "Finite-grid moment/power maxima are sampled lower estimates of continuous maxima,not capacity bounds. Simpson/variation and frame agreement are numerical controls,not formal enclosures or empirical validation.",
+    "No aerodynamic moment,damping,rotor spin momentum,off-diagonal inertia,flexibility,control allocation,servo mechanism or energy recovery model is identified.",
+    "All source cases and earlier failures are exposed and immutable;no new observation,holdout,physical calibration,flight or operating authority follows.",
+    "No installation,dependency,environment,current copied source export,fresh-install proof,publication or recovered-laptop merge. Storage Guard remains binding.",
+    "FND validates structure/integrity,not actual inertia,moments,actuator energy or operating authority."
+  ],
+  "payload_path": "successors/attitude-inertia-v1/results/independent.json",
+  "payload_schema": "ae01/attitude-inertia-audit/1.0.0",
+  "payload_sha256": "f88b003ae927fcae79f262c5606d630a315e1259eec8545cd911ec70bda8e587",
+  "producer_version": "1.0.0",
+  "project_id": "AE-01",
+  "provenance": {
+    "created_at": "2026-11-18T09:32:25.820455+00:00",
+    "parent_artifact_ids": [
+      "ae01-smooth-bank-v1"
+    ],
+    "producer_revision": "sha256:77d182885a2d72491053acf56d9915086d8cec89feab00cecdd928a2547cde2a",
+    "source_refs": [
+      "urn:sha256:8c5a36835e823c6516f2622ae8ee047dc101599edb7333e5ef3ce6d69928e294",
+      "urn:sha256:134223c384040ba728699fa0b21dfad465c8ea4f27f00c20d4b7f62dcda794b6"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "angular_rate": "rad/s",
+    "inertia": "kg m2",
+    "moment": "N m",
+    "power": "W",
+    "work": "J"
+  }
+}

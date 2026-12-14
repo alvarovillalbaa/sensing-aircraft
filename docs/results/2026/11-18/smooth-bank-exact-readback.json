@@ -1,0 +1,11 @@
+{
+  "CSV_cells_matched": 18720,
+  "CSV_rows": 2304,
+  "all_model_duration_and_energy_changes_positive": true,
+  "exact_rational_predicates": 4859,
+  "kinematic_phase_records": 2016,
+  "matched_paths": 228,
+  "physical_error_or_uncertainty_bounds": false,
+  "source_exclusions": 60,
+  "status": "PASS"
+}

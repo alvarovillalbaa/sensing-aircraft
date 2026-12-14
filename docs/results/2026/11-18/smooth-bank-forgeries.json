@@ -1,0 +1,100 @@
+{
+  "checks": [
+    {
+      "denied": true,
+      "forgery": "source_exclusion_promoted",
+      "structured_errors": [
+        "design00-R15/0.15:source exclusion"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "registered_variant_removed",
+      "structured_errors": [
+        "complete denominator"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "input_spacing_forged",
+      "structured_errors": [
+        "design00-R35/0.15:ordered input identity"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "acceleration_cap_relaxed",
+      "structured_errors": [
+        "matched path inputs"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "ramp_duration_shrunk",
+      "structured_errors": [
+        "whole-ramp rate",
+        "whole-ramp acceleration",
+        "reported peak rate",
+        "reported peak acceleration",
+        "duration ledger",
+        "length ledger"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "bank_entry_jump",
+      "structured_errors": [
+        "bank continuity",
+        "whole-ramp acceleration",
+        "signed zero-bank entry",
+        "reported peak acceleration"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "endpoint_forged",
+      "structured_errors": [
+        "reported position closure",
+        "reported refinement"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "energy_comparison_forged",
+      "structured_errors": [
+        "design00-R35/0.15:matched parent difference"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "bank_rate_peak_forged",
+      "structured_errors": [
+        "reported peak rate"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "holdout_promoted",
+      "structured_errors": [
+        "report evidence boundary"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "actuation_energy_promoted",
+      "structured_errors": [
+        "report evidence boundary"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "physical_validation_promoted",
+      "structured_errors": [
+        "report evidence boundary"
+      ]
+    }
+  ],
+  "negative_payloads": 12,
+  "scope": "Full 288-row frozen input/extrema/accounting audit. RK4 disabled only for malformed-report checks; separate complete independent first audit includes it. No input-provider narrowing, expected-report cache or source mutation.",
+  "status": "PASS"
+}

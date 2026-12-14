@@ -1,0 +1,48 @@
+{
+  "before_registered_calculations": true,
+  "created_at": "2026-11-17T08:44:48.738720+00:00",
+  "freeze_sha256": "1b4c3775cf38262fb704612084abde7f7d2096a3b9885b0866d34f2262787960",
+  "schema": "ae01-turn-seal-receipt-v1",
+  "sources": {
+    "README.md": {
+      "bytes": 1755,
+      "mtime_ns": "1794904633767156547",
+      "sha256": "136a4277b1b1c92b96f529f7181d5d6ba0682af9b50e28d44236b02e964ec836"
+    },
+    "independent.py": {
+      "bytes": 11172,
+      "mtime_ns": "1794905038118840130",
+      "sha256": "9cf9efcfbc8367ad54eacd2005d3f524cbf6e99f67eb20448af8bef05a051dd2"
+    },
+    "inputs.json": {
+      "bytes": 104956,
+      "mtime_ns": "1794904911070251714",
+      "sha256": "4b4520f4b87a002c412a2a339aba02b10a664e2761c2b85ea57d2759a354031b"
+    },
+    "protocol.json": {
+      "bytes": 2681,
+      "mtime_ns": "1794904633749727337",
+      "sha256": "a73e0c0d3e895ec68da017f4e8987417a8a96550833f8e180c4fcb1d2ae82604"
+    },
+    "source-contract.json": {
+      "bytes": 2587,
+      "mtime_ns": "1794904911070813494",
+      "sha256": "2a97024cf75333542c2dcd840bf92b8c6bafdfe13db9cf8350459050a003bfde"
+    },
+    "study.py": {
+      "bytes": 5473,
+      "mtime_ns": "1794904863803367755",
+      "sha256": "b89419759ba9fe4d1d5463d3c0001f7dfeea800ac36c25e9ae2998d2187cd4d5"
+    },
+    "tests/test_turn.py": {
+      "bytes": 5795,
+      "mtime_ns": "1794905038142389599",
+      "sha256": "69030ca368ecb15033102fd776b526f1caa6f8d32813ab0abc2d1ddb607fb455"
+    },
+    "turn.py": {
+      "bytes": 6318,
+      "mtime_ns": "1794904776113680889",
+      "sha256": "307d4115e1b5d1122ddbdc2db70baaabc6805136322098f50beb8f75ce21872b"
+    }
+  }
+}

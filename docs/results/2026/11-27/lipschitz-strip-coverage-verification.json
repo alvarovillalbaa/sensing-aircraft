@@ -1,0 +1,68 @@
+{
+  "study": "ae01/lipschitz-strip-coverage/1.0.0",
+  "status": "PASS",
+  "source": {
+    "plane_receipt_sha256": "95f2334e8807aebd26f0ca9a11225d8ee57d5fb09f144db92fa193e349b4cb16",
+    "native_verification_sha256": "bf0714651c0ed8e99450ecbf4bbc8dd71c70d90d0b43fd61358652ca3e8298ef",
+    "source_mission_variants": 162,
+    "synthetic_layouts": 18,
+    "hypothetical_sensor_cards": 2
+  },
+  "primary": {
+    "local_slope_bound": "1/10",
+    "roll_tangent_bound": "1/20",
+    "target": "native_overlap_of_guaranteed_width",
+    "layout_sensor_pairs": 36,
+    "flat_zero_roll_strips": 302,
+    "plane_strips": 434,
+    "varying_terrain_strips": 434,
+    "plane_placements_refuted": 18,
+    "retained_failure_example": {
+      "world": 1007,
+      "family": "corridor",
+      "sensor": "hypothetical-multispectral",
+      "zero_based_adjacent_pair_index": 1,
+      "guaranteed_overlap_percent_of_limiting_width_rounded": 28.594
+    }
+  },
+  "sensitivity": {
+    "gap_free_pair_count_and_original_placement_parity": true,
+    "at_18_percent_slope": {"admitted_pairs": 36, "plane_strips": 672, "varying_terrain_strips": 672,
+                           "plane_placements_refuted": 20},
+    "at_22_percent_slope": {"admitted_pairs": 24, "clearance_refusals": 12, "plane_strips": 312,
+                           "varying_terrain_strips": 314, "increased_pairs": 2,
+                           "plane_placements_refuted": 14},
+    "strip_ceiling_unresolved_conditions": 0
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "focused_test_runtimes": ["3.11.16", "3.12.14"],
+    "focused_unit_tests_per_runtime": 3,
+    "independent_conditions": 288,
+    "independent_pair_limits": 5316,
+    "new_exact_minimum_transitions_checked": 2764,
+    "plane_transitions_examined": 2445,
+    "directly_projected_refuting_terrains": 52,
+    "isolated_files": 25,
+    "isolated_logical_bytes": 4336155,
+    "isolated_byte_exact_replay_python": "3.11.16",
+    "isolated_independent_audit_python": "3.12.14",
+    "isolated_denial_probes": 5,
+    "isolated_tamper_refusals": 4,
+    "native_unit_tests": 19,
+    "native_candidate_evaluations_checked": 7776,
+    "native_scheduled_outcomes_checked": 5184,
+    "native_independent_decimal_intervals": 1012824,
+    "workspace_unit_tests": 18,
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/lipschitz-strip-coverage-v1/freeze.json": "e748d1d58e7ab51aa21f3541907b0f61b326e283e2f81fb5f6a8e5c7d5b9383d",
+    "successors/lipschitz-strip-coverage-v1/results/first-attempt.json": "df0bc365447fae35383eca6f307e39fdd43bf3c5e8cdf400f2a1c7b75dcc4236",
+    "successors/lipschitz-strip-coverage-v1/results/study.json": "6938ee0a82c4db514a5674acea77b6f5e5826e2833d5888dba0a53a94f10d4fe",
+    "successors/lipschitz-strip-coverage-v1/results/audit.json": "1fdc609c41dec45b9778b3ea264cb79cd4c6470e03fb6f2de0f7a5b0dfdc1d92",
+    "successors/lipschitz-strip-coverage-v1/results/export-manifest.json": "a9f00154758c07835ce057fec7c107de803810e5f8767eb17766d7196987bfb2",
+    "docs/results/2026/11-27/lipschitz-strip-coverage-findings.md": "b8ef538f48047a021e29409db3847b51d30c45bd23dbe154c1b3e71c5af5dc09"
+  },
+  "scope": "Exact idealized cross-track coverage and overlap for anchored Lipschitz elevation profiles and bounded independent camera roll. The synthetic layouts and optical cards give no measured site, sensor calibration, image reconstruction, aircraft dynamics, flight energy or operational evidence."
+}

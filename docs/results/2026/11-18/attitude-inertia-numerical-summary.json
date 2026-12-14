@@ -1,0 +1,118 @@
+{
+  "CSV_rows": {
+    "attitude-inertia-cases.csv": 576,
+    "attitude-inertia-phases.csv": 4032
+  },
+  "CSV_sha256": {
+    "attitude-inertia-cases.csv": "403c0d5d1d916dee7d587a2d6efcacac96e27897bdb79c346606e4748201950e",
+    "attitude-inertia-phases.csv": "e7875a5050cab27229f10490cf8e68296bbc5e57d03b0f50aa66b998239ded57"
+  },
+  "actuator_electrical_energy_identified": false,
+  "display_rows": [
+    {
+      "acceleration_cap_rad_s2": 0.15,
+      "held_bank_counterexample_phases": 96,
+      "histories": 114,
+      "inertia_profile_id": "compact",
+      "metrics": {
+        "positive_work_J": {
+          "maximum_exact": "4525906576508807/36028797018963968",
+          "minimum_exact": "2476133898292987/72057594037927936",
+          "outward_range": [
+            "0.034363",
+            "0.125620"
+          ]
+        },
+        "sampled_max_moment_norm_Nm": {
+          "maximum_exact": "6846288115217529/72057594037927936",
+          "minimum_exact": "5529235471210535/144115188075855872",
+          "outward_range": [
+            "0.038366",
+            "0.095012"
+          ]
+        }
+      }
+    },
+    {
+      "acceleration_cap_rad_s2": 0.15,
+      "held_bank_counterexample_phases": 96,
+      "histories": 114,
+      "inertia_profile_id": "spanwise",
+      "metrics": {
+        "positive_work_J": {
+          "maximum_exact": "6554434722222937/36028797018963968",
+          "minimum_exact": "8950288363190125/144115188075855872",
+          "outward_range": [
+            "0.062105",
+            "0.181923"
+          ]
+        },
+        "sampled_max_moment_norm_Nm": {
+          "maximum_exact": "6049751476251839/36028797018963968",
+          "minimum_exact": "5960028807712565/72057594037927936",
+          "outward_range": [
+            "0.082712",
+            "0.167915"
+          ]
+        }
+      }
+    },
+    {
+      "acceleration_cap_rad_s2": 0.6,
+      "held_bank_counterexample_phases": 96,
+      "histories": 114,
+      "inertia_profile_id": "compact",
+      "metrics": {
+        "positive_work_J": {
+          "maximum_exact": "393946453364147/2251799813685248",
+          "minimum_exact": "3156951274750891/72057594037927936",
+          "outward_range": [
+            "0.043811",
+            "0.174948"
+          ]
+        },
+        "sampled_max_moment_norm_Nm": {
+          "maximum_exact": "8889366462492723/72057594037927936",
+          "minimum_exact": "8018999707653723/144115188075855872",
+          "outward_range": [
+            "0.055642",
+            "0.123365"
+          ]
+        }
+      }
+    },
+    {
+      "acceleration_cap_rad_s2": 0.6,
+      "held_bank_counterexample_phases": 96,
+      "histories": 114,
+      "inertia_profile_id": "spanwise",
+      "metrics": {
+        "positive_work_J": {
+          "maximum_exact": "2940372700973335/9007199254740992",
+          "minimum_exact": "5649392498608863/36028797018963968",
+          "outward_range": [
+            "0.156802",
+            "0.326447"
+          ]
+        },
+        "sampled_max_moment_norm_Nm": {
+          "maximum_exact": "4790512184449577/9007199254740992",
+          "minimum_exact": "3172309693813353/18014398509481984",
+          "outward_range": [
+            "0.176098",
+            "0.531854"
+          ]
+        }
+      }
+    }
+  ],
+  "held_bank_counterexample_phases": 384,
+  "maximum_abs_signed_connector_work_J": 2.7755575615628914e-17,
+  "outcomes": {
+    "ok": 456,
+    "source_not_admitted": 120
+  },
+  "physical_uncertainty_bounds": false,
+  "sampled_peak_is_continuous_upper_bound": false,
+  "status": "PASS"
+}

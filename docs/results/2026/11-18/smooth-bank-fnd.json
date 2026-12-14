@@ -1,0 +1,44 @@
+{
+  "base3_11_FND_executed": false,
+  "checks": [
+    {
+      "denied": true,
+      "errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "field": "payload_sha256"
+    },
+    {
+      "denied": true,
+      "errors": [
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        }
+      ],
+      "field": "payload_path"
+    },
+    {
+      "denied": true,
+      "errors": [
+        {
+          "code": "schema.const",
+          "message": "'0.1.0' was expected",
+          "path": "/schema_version"
+        }
+      ],
+      "field": "schema_version"
+    }
+  ],
+  "envelopes": 1,
+  "new_dependencies_or_environments": 0,
+  "physical_validation": false,
+  "runtime": "existing Python3.12 only",
+  "status": "PASS",
+  "tamper_denials": 3
+}

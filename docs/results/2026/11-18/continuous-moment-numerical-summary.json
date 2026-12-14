@@ -1,0 +1,122 @@
+{
+  "CSV_tables": {
+    "continuous-moment-cases.csv": {
+      "cells_reopened": 12096,
+      "rows": 576,
+      "sha256": "f3c9d97444e1f41963225e3f79f3db8c79000b1dfe782749219bedcea6b9784d"
+    },
+    "continuous-moment-jobs.csv": {
+      "cells_reopened": 25728,
+      "rows": 1072,
+      "sha256": "454a90c0a07cce93d2ecc22ec026909002ce710bb54697cabfa3545abf69baaa"
+    }
+  },
+  "actuator_electrical_energy_Wh": null,
+  "case_status": {
+    "ENCLOSED": 456,
+    "source_not_admitted": 120
+  },
+  "case_width_status": {
+    "RESOLVED": 456
+  },
+  "independent_sha256": "32a59d264f2a74effaccc835074eb3652ea0b01c9cadb86f1cc1ee415498167d",
+  "job_width_status": {
+    "RESOLVED": 1072
+  },
+  "leaf_cells": 73352,
+  "new_measurements": 0,
+  "parent_propulsion_energy_modified": false,
+  "physical_uncertainty_bounds": false,
+  "quantities": [
+    {
+      "legacy_relations": {
+        "below_continuous_lower_bound": 456
+      },
+      "maximum_case_peak_upper_Nm": "0.524846910723753751073119644072254504103762584810807980293071",
+      "maximum_case_relative_width_display": 9.943043246936005e-07,
+      "maximum_lower_witness_deficit_fraction_exact": "343729788819969270560116932793669436061683452072766797/82688680853781393765375736714780979007515991035258713391797",
+      "maximum_lower_witness_deficit_percent_display": 0.0004156914649875568,
+      "minimum_case_peak_lower_Nm": "0.0127162831713234525866970112140283725967352956079622566107399",
+      "quantity": "max_abs_Mx_Nm",
+      "worst_case": {
+        "acceleration_cap_rad_s2": 0.15,
+        "case_id": "design18-R35",
+        "continuous_peak_bounds_Nm": [
+          "0.0165377361707562787530751473429561958015031982070517426783594",
+          "0.0165377494786676932760060523739222557132873202157292170015810"
+        ],
+        "inertia_profile_id": "compact",
+        "legacy_sampled_peak_Nm": 0.016537667424798515
+      }
+    },
+    {
+      "legacy_relations": {
+        "below_continuous_lower_bound": 353,
+        "overlaps_with_numeric_guard": 103
+      },
+      "maximum_case_peak_upper_Nm": "0.0603676525612270007679644176405331416382320198587654058615604",
+      "maximum_case_relative_width_display": 9.997546338864312e-07,
+      "maximum_lower_witness_deficit_fraction_exact": "1689590818010180559680575371726261113185624303956037067/449862949448854012981666825508129090847108859757604737287067",
+      "maximum_lower_witness_deficit_percent_display": 0.0003755790113589415,
+      "minimum_case_peak_lower_Nm": "0.00594386110567220818933654469299626344569331449724943128983425",
+      "quantity": "max_abs_My_Nm",
+      "worst_case": {
+        "acceleration_cap_rad_s2": 0.6,
+        "case_id": "design13-R35",
+        "continuous_peak_bounds_Nm": [
+          "0.0449862949448854012981666825508129090847108859757604737287067",
+          "0.0449863394042786956205642370338689138429901422271696238156374"
+        ],
+        "inertia_profile_id": "compact",
+        "legacy_sampled_peak_Nm": 0.0449861259858036
+      }
+    },
+    {
+      "legacy_relations": {
+        "below_continuous_lower_bound": 421,
+        "overlaps_with_numeric_guard": 35
+      },
+      "maximum_case_peak_upper_Nm": "0.192838912143268832543049461994525417657767247498025656812399",
+      "maximum_case_relative_width_display": 9.966730847811555e-07,
+      "maximum_lower_witness_deficit_fraction_exact": "67600105489426639591642234366648064471358439853650801/25745117512441899723770786721835096161977864379069736463301",
+      "maximum_lower_witness_deficit_percent_display": 0.0002625744685638253,
+      "minimum_case_peak_lower_Nm": "0.0371746330277486535139479207794138270777308708416557705552370",
+      "quantity": "max_abs_Mz_Nm",
+      "worst_case": {
+        "acceleration_cap_rad_s2": 0.15,
+        "case_id": "design20-R35",
+        "continuous_peak_bounds_Nm": [
+          "0.102980470049767598895083146887340384647911457516278945853204",
+          "0.102980521836517526454343097425692936075022656655055086589165"
+        ],
+        "inertia_profile_id": "spanwise",
+        "legacy_sampled_peak_Nm": 0.10298019964934564
+      }
+    },
+    {
+      "legacy_relations": {
+        "below_continuous_lower_bound": 412,
+        "overlaps_with_numeric_guard": 44
+      },
+      "maximum_case_peak_upper_Nm": "0.531854676166961301389869854563437714581939572542866192773147",
+      "maximum_case_relative_width_display": 9.945355635682936e-07,
+      "maximum_lower_witness_deficit_fraction_exact": "428057908882614941565913669936888217657116120988408277/120989273186131257417837010559070794441103666332429582158277",
+      "maximum_lower_witness_deficit_percent_display": 0.0003537982315375065,
+      "minimum_case_peak_lower_Nm": "0.038366783781251636817892920540566941528066942651719809916741",
+      "quantity": "max_moment_norm_Nm",
+      "worst_case": {
+        "acceleration_cap_rad_s2": 0.6,
+        "case_id": "design04-R35",
+        "continuous_peak_bounds_Nm": [
+          "0.241978546372262514835674021118141588882207332664859164316554",
+          "0.241978730191656487376123570677655288578394647658714025692640"
+        ],
+        "inertia_profile_id": "spanwise",
+        "legacy_sampled_peak_Nm": 0.24197769025644475
+      }
+    }
+  ],
+  "scalar_work_reintegrated": false,
+  "status": "PASS",
+  "study_sha256": "f16f6c8beef49828c2ad6b549f525ff575751f1950df8dd5eec09abec9d48600"
+}
