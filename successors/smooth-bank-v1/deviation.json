@@ -1,0 +1,10 @@
+{
+  "version": "ae01/smooth-bank/1.0.0",
+  "predecessor": "ae01/banked-connector/1.0.1",
+  "reason": "The parent has bounded piecewise-constant roll rate with jumps; finite bank acceleration was explicitly absent.",
+  "new_scope": "Use quintic C2 bank transitions with two fixed authored acceleration caps. Recompute the same constructive connector family and quasi-steady energy, preserving source inputs and all exclusions.",
+  "parent_changed": false,
+  "prior_failed_v1_and_corrective_v1_0_1_outcomes_preserved": true,
+  "new_observation_or_independent_holdout": false,
+  "postseal_corrections": []
+}

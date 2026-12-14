@@ -1,0 +1,14 @@
+{
+  "study": "ae01/lipschitz-strip-coverage/1.0.0",
+  "plane_receipt_sha256": "95f2334e8807aebd26f0ca9a11225d8ee57d5fb09f144db92fa193e349b4cb16",
+  "terrain_slope_abs": ["0", "1/10", "9/50", "11/50"],
+  "roll_tangent_abs": "1/20",
+  "targets": ["gap_free", "native_overlap_of_guaranteed_width"],
+  "primary": ["1/10", "native_overlap_of_guaranteed_width"],
+  "maximum_strips": 128,
+  "cohort": "Keep the 18 layouts, two hypothetical camera rows and flat reference verified in terrain-strip-coverage-v1. Keep every parent domain refusal. No measured terrain enters the study.",
+  "terrain": "Use every continuous terrain function on the cross-track line with z(0)=0 and Lipschitz constant S. Camera height relative to the datum stays fixed. A single terrain applies to all strips. Its local slope may change arbitrarily. The independent roll uncertainty and guaranteed-strip overlap definition are unchanged.",
+  "method": "Compute the minimum allowed next-center bound from each overlap direction. For the first direction, the left and right ray intersections and their overlap threshold require only three terrain samples plus the datum. Split ordering at the datum and enumerate exact parametric linear-program bases. Reflect the first-direction function and invert it for the second direction. Extend the greatest reachable center until the right boundary; retain witnesses and the one-fewer frontier.",
+  "audit": "Independently clip the polygon of feasible left and right ray intersections using direct Lipschitz constraints. Partition it into up to three regions by the active maximum elevation at the overlap point, evaluate each resulting polygon and reconstruct a terrain whose sampled rays attain every retained first planar-witness violation. Audit exact greedy saturation and flat-domain parity.",
+  "limits": "Single ideal cross-track row, uniform along-track terrain, hypothetical camera card. No reconstruction quality, real terrain, calibration, flight energy, realized aircraft performance or operational permission."
+}

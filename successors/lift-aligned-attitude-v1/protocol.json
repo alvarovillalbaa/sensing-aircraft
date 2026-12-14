@@ -1,0 +1,37 @@
+{
+  "version": "ae01/lift-aligned-attitude/1.0.0",
+  "status": "predeclared_exploratory_protocol",
+  "question": "Which prescribed attitude composes +body-z lift with the existing turn force, and what vector/scalar changes follow without changing the paths or inertias?",
+  "body_axes": "Right-handed forward-left-up,active body-to-inertial ENU;zero heading/bank gives identity.",
+  "lift_axis_body": [0, 0, 1],
+  "source_bank_heading_rule": "heading_rate=g*tan(source_beta)/V",
+  "old_attitude": "Rz(heading)*Rx(source_beta)",
+  "new_attitude": "Rz(heading)*Rx(-source_beta)",
+  "component_covariance_diagonal": [-1, -1, 1],
+  "scheduled_rows": 576,
+  "admitted_histories": 456,
+  "source_exclusions": 120,
+  "nodes_per_phase": 9,
+  "heading_probes_rad": [0.0, 0.7, -1.1],
+  "gates": {
+    "force_balance_N": 1e-10,
+    "old_force_discrepancy_identity_N": 1e-10,
+    "angular_rate_rad_s": 1e-12,
+    "angular_acceleration_rad_s2": 1e-12,
+    "moment_Nm": 1e-11,
+    "kinetic_energy_J": 1e-12,
+    "power_W": 1e-12
+  },
+  "maximum_report_bytes": 16777216,
+  "case_selection": "Every prior attitude-inertia slot in original order;all source paths,inertias,work values and exclusions unchanged. No new fit,measurement or independent holdout.",
+  "limits": [
+    "Force-aligned prescribed attitude only,under explicit forward-left-up and +body-z lift assumptions;no identified physical aircraft alignment or solved control/tracking problem.",
+    "The old prescribed-attitude calculations remain valid for their stated arbitrary orientation. Its composition with +body-z lift is what fails at nonzero bank;old source and first outcomes remain immutable.",
+    "Corrected x/y vector signs and invariant scalar ledgers follow from C=diag(-1,-1,1),constant diagonal inertia and the fixed source heading rule. No new integration of inherited work or independent confirmation.",
+    "Analytic force identities hold continuously in the declared model. Finite numerical probes are controls,not formal proofs,physical error bounds or continuous capacity qualification.",
+    "Sampled moment/power maxima remain sampled. Actuator electrical energy stays null;no addition to source propulsion energy or whole-mission reranking.",
+    "No angle-of-attack/lift law,aerodynamic/rotor moment,actuator allocation,inertia identification,stability,flexibility or empirical calibration is supplied.",
+    "All reused cases are exposed;no new observation,holdout,physical flight,hardware action or operating authority follows.",
+    "No installation,dependency,environment,current copied source export,fresh-install proof,publication or recovered-laptop merge. Storage Guard remains binding."
+  ]
+}

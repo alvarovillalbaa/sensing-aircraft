@@ -1,0 +1,16 @@
+{
+  "study": "ae01/strip-center-error/1.0.0",
+  "terrain_receipt_sha256": "a07d0bdc272962da8ed34dc26fd376f3f0e6a59efe1b7c18a85832610b0748d8",
+  "producer_receipt_sha256": "5b04475d5d23ccd5081a3fce1442702fdcb4c6c5e80a7f4338a010a50b226aff",
+  "producer_artifact_sha256": "3ff51dcf0a1b66aeb78df7294ca16a87ac9483eb885df428dbb8286ab779e844",
+  "producer_payload_sha256": "b6cf1ab66e1aeecaf02038cbd56e2330e49dfc8f9f13bbe939a21a99d0c841a8",
+  "slope_tokens": ["0", "1/10", "9/50", "11/50"],
+  "primary_slope_token": "1/10",
+  "maximum_strips": 128,
+  "allowance_grid_max_mm": 1000,
+  "cohort": "Keep all 18 synthetic layouts, both camera classes, the 30 percent native overlap requirement, the independent roll error and the parent terrain refusals.",
+  "exchange": "Use only authored AE-04 Euclidean position radii, taking their sharp projection onto the cross-track axis. Allow each strip center a separately bounded offset. All realized centers must stay in the inherited map interval. The matched card radius is an assumption for this consumer geometry.",
+  "method": "Evaluate the four producer position cards at all retained slope roles. At 10 percent local slope, find the greatest integer-millimetre allowance through 1 m that keeps the original minimum count. Retain the passing positions and the next-grid exclusion under that fixed count, or the passing 1 m endpoint.",
+  "audit": "Independently reconstruct both overlap conditions at the extreme actual centers by clipping the inherited terrain polygons. Verify ordering, edges and greedy saturation, zero-error parity and all count and allowance claims.",
+  "scope": "Geometric overlap of ideal cross-sections under authored assumptions. Measured tracking distributions, trajectory or energy, real terrain and image reconstruction remain open."
+}

@@ -1,0 +1,7 @@
+{
+  "study": "ae01/strip-distinct-refine/1.0.0",
+  "initial_receipt_sha256": "98ea0f3118ba16d874557a1f50ac9eb440f037eb5932617aa65a9b7416d009bf",
+  "unresolved_count_intervals": 8,
+  "missing_capture_position_grids_m": ["1/1000", "1/100000"],
+  "deviation": "Resolve only the cases with adjacent integer bounds in the first result. With zero losses, use an exact continuous suffix interval. With one loss, retry the same inner and outer tests at finer grids. Keep terrain, position bounds, minimum baselines, loss semantics and the first result unchanged."
+}

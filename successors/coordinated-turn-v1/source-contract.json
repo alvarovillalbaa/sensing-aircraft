@@ -1,0 +1,44 @@
+{
+  "derivation": "Newton vertical/radial balance gives L^2=(mg)^2+(mV^2/R)^2. Substitution into source polar gives P=aV^3+b/V+Paux. Stall-margin inequality rearranges to delta*V^4>=(mg)^2. These rearrangements are this work's derivation, not a quoted FAA result.",
+  "equation_sources": [
+    {
+      "inspected": "2026-11-17",
+      "locator": "Chapter10 p10-2, level-turn vertical/horizontal lift, load factors1.41at45degrees and2at60degrees; stall speed scales with sqrt(load factor).",
+      "role": "Equation/method reference, not aircraft calibration or operation instruction.",
+      "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/11_afh_ch10.pdf"
+    },
+    {
+      "inspected": "2026-11-17",
+      "locator": "Cdi=CL^2/(pi*AR*e); totalCd=Cd0+Cdi using same wing reference area.",
+      "role": "Parabolic polar method, not a measured coefficient.",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/"
+    },
+    {
+      "inspected": "2026-11-17",
+      "locator": "D=Cd*rho*V^2*A/2; coefficients require experimental determination.",
+      "role": "Equation and reference-area convention.",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/drag-equation/"
+    }
+  ],
+  "matrix_policy": "All48original designs times3registered radii. New turn/envelope results must not be evaluated before8file source freeze.",
+  "native_sources": {
+    "component_cards/catalog.json": "ab8ff87af88916b1a42fa94eb758f172167ff4d5d2d2095fae53065c87f0fd0f",
+    "src/sensing_aircraft/cards.py": "5408d210eb2020a2e65fb3d8972e0fc5136f18924568d2c9bc89a6dedbb502f0",
+    "src/sensing_aircraft/model.py": "a319c3774e946524b3869ace2c34b5188c7572302704ffff40390abe5fa673ac",
+    "src/sensing_aircraft/optimization.py": "8b183738c95e6e0cd441e0fc78fe521b6cfca70195a267b547df800eb44db803"
+  },
+  "new_load_cap": "2 is a hypothetical screening constraint, never a structural allowable.",
+  "pi": "Primary fixed decimal approximates pi; independent Machin alternating-series bounds provide a separate arithmetic route.",
+  "rights": "Selected factual relationships and citations only, no source PDF/page copy or blanket redistribution license assigned. Native coefficients/cards are authored hypothetical records.",
+  "schema_id": "ae01/coordinated-turn-source/1.0.0",
+  "units": {
+    "coefficients_and_margins": "dimensionless",
+    "density": "kg/m3",
+    "force": "N",
+    "gravity": "m/s2",
+    "length": "m",
+    "mass": "kg",
+    "power": "W",
+    "speed": "m/s"
+  }
+}

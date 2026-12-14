@@ -1,0 +1,19 @@
+{
+  "protocol_id": "ae01-coordinated-turn-v1",
+  "question": "How do level coordinated-turn force balance, turn stall margin, steady bus power and a declared load-factor cap constrain the continuous speed envelope of all48 existing hypothetical designs?",
+  "schema_id": "ae01/coordinated-turn-study/1.0.0",
+  "designs": 48,
+  "radii_m": ["15", "35", "70"],
+  "point_speeds_m_s": ["12", "18", "25"],
+  "envelopes": 144,
+  "point_states": 432,
+  "inputs": "Masses are the existing native installed-mass ledger rendered to decimal strings; source coefficients are hypothetical T2 catalog values. All48designs retained, no selection/filtering. New maximum load factor2 is an authored mathematical constraint, not a qualified structural allowable.",
+  "physics": ["Vertical lift=mg; horizontal lift=mV^2/R; n=sqrt(1+V^4/(gR)^2)", "CL=nmg/(qS); D=qS*(Cd0+CL^2/(pi*e*AR))", "Pbus=a*V^3+b/V+Paux, with a including centripetal induced drag", "V>=stall_margin*sqrt(2nmg/(rho*S*CLmax)); n<=declared_nmax", "At fixed R the stall condition can exclude every speed; no straight-flight stall substitution"],
+  "primary": "Private Decimal80 analytic equations; continuous feasible interval from stall/load fourth-power bounds and convex power law;200bisections for each active power root;1e-40m/s inner inset, unresolved tangencies explicitly indeterminate.",
+  "independent": "No primary import: Fraction vertical/horizontal force components and independent Machin pi; point recomputation and continuous interval certificates from monotone stall/load inequalities and convex power endpoint bounds. Negative cases independently re-derived, power-minimum certificate enclosed rationally.",
+  "comparison_tolerance": {"absolute": "1e-50", "relative": "1e-50"},
+  "failure_policy": "Freeze source, inputs, checks and protocol before first144envelope/432point capture. Claim exclusively before computation, preserve every row and typed failure. No retry, overwrite or substitution; scientific corrections after capture need a successor and preserved first evidence.",
+  "max_report_bytes": 2097152,
+  "classification": "Prospective computational extension of exposed synthetic design cards; no new independent physical specimen or blinded confirmation.",
+  "limits": "Steady level air-relative circular turn, incompressible parabolic polar and constant efficiency/auxiliaries. No route geometry closure, rolling entry/exit, wind-relative ground circle, thrust/propeller availability, ripple/climb/warmup transient, mass/mission optimization, qualified loads/stall coefficients, physical validation or operating authority. Original48candidate mission studies and alloldoptimizers remain unchanged."
+}

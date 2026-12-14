@@ -1,0 +1,15 @@
+{
+  "study": "ae01/strip-shared-offset/1.0.0",
+  "center_error_receipt_sha256": "ce34b34496d9de8a038304fd0690428a569dd7e426d81146c07fdaaba9617897",
+  "slope_tokens": ["0", "1/10", "9/50", "11/50"],
+  "shared_fractions": ["0", "1/2", "1"],
+  "primary_slope": "1/10",
+  "primary_card": "large",
+  "maximum_strips": 128,
+  "bias_grid_step_mm": 1,
+  "cohort": "Keep all 36 inherited layout-camera pairs, all four slopes, all four modeled position radii, 30 percent overlap of each guaranteed strip width and independent roll.",
+  "model": "At radius e, a single shared cross-track bias ranges in [-b,b] and each pass has a separate additive error in [-(e-b),e-b]. Each realized center must remain inside the map. All strips share one terrain function.",
+  "primary": "Find the exact minimum strip count at shared fractions 0, 1/2 and 1 of every authored position radius. Match the captured per-strip error model at zero shared fraction. Retain all inherited domain refusals.",
+  "secondary": "For the 1 m position radius and 10 percent slope, find the smallest whole-millimetre shared component that permits the original zero-error count. Retain the adjacent failed millimetre or report failure with fully common error.",
+  "audit": "Recompute the continuous shared-bias overlap at interval boundaries and parent geometry breakpoints using exact terrain-polygon clipping. Check complete placement and saturating transitions, inherited baseline parity, and adjacent grid endpoints."
+}

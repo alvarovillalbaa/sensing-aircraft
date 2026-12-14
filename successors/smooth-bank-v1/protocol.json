@@ -1,0 +1,38 @@
+{
+  "version": "ae01/smooth-bank/1.0.0",
+  "status": "predeclared_exploratory_protocol",
+  "question": "How do bounded, continuous bank acceleration and bank rate change constructive matched lane connectors and quasi-steady energy?",
+  "source_case_count": 144,
+  "source_admitted_cases": 114,
+  "source_excluded_cases": 30,
+  "acceleration_caps_rad_s2": [0.15, 0.6],
+  "rate_cap_rad_s": 0.3,
+  "bank_shape": "Monotone quintic10u^3-15u^4+6u^5;bank/rate/acceleration continuous,zero rate/acceleration at all boundaries.",
+  "duration_upward_relative_guard": "1e-12",
+  "bisections": 52,
+  "alpha_domain_rad": [0, "pi"],
+  "quadrature_panels": [4, 8],
+  "independent_RK4_substeps": [128, 256],
+  "gates": {
+    "position_closure_m": 1e-7,
+    "heading_closure_rad": 1e-10,
+    "primary_refinement_m": 1e-7,
+    "energy_refinement_Wh": 1e-7,
+    "independent_position_m": 1e-4,
+    "independent_heading_rad": 1e-7,
+    "independent_energy_Wh": 1e-7,
+    "independent_refinement_position_m": 1e-4,
+    "bank_continuity_rad": 1e-12
+  },
+  "maximum_report_bytes": 8388608,
+  "case_selection": "All144 pinned parent inputs in original order under both caps;114 midpoint speeds and30 source exclusions retained. No new measurement, fit, holdout or case selection after outcomes.",
+  "limits": [
+    "Constructive symmetric still-air constant-speed point-mass family,not shortest route,complete mission or global path feasibility.",
+    "Kinematic acceleration/rate caps are authored sensitivities,not identified actuators,qualified loads,torque,inertia,dynamic stability or flight control.",
+    "Quasi-steady lift/polar bus energy excludes roll actuation,rolling drag,lift-tracking transients,wind,climb,warmup and physical instrumentation uncertainty.",
+    "Analytic polynomial extrema support continuous kinematic bounds. Numerical path quadrature/RK4 agreement is not a rigorous path enclosure,formal proof or physical confidence interval.",
+    "All source cases and earlier corrective/failed outputs are exposed and immutable. Two caps are variants of the same hypothetical designs,not independent specimens.",
+    "Source-not-admitted rows remain unattempted;an unresolved family bracket is not a universal no-path certificate. All attempted failures are retained.",
+    "No new installation,environment,dependency,copied source export,fresh-install proof,publication,hardware action or recovered-laptop merge. Storage Guard remains binding."
+  ]
+}

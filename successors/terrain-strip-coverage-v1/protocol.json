@@ -1,0 +1,25 @@
+{
+  "study": "ae01/terrain-strip-coverage/1.0.0",
+  "question": "How many cross-track mapping strips are necessary under shared uncertain terrain slope and bounded independent roll, compared with the original flat model?",
+  "registration": "The layouts and optical cards are already exposed. Freeze the uncertainty grid, geometric definitions, baseline and independent minimum-count proof before evaluating them.",
+  "source_verification_sha256": "bf0714651c0ed8e99450ecbf4bbc8dd71c70d90d0b43fd61358652ca3e8298ef",
+  "source_files_sha256": {
+    "missions/main.json.gz": "ab70fb81af0ed6936c122dc0e1d6533cf24acc8fb71efeb609c245169fa4283f",
+    "component_cards/catalog.json": "ab8ff87af88916b1a42fa94eb758f172167ff4d5d2d2095fae53065c87f0fd0f",
+    "experiments/main-protocol.json": "15e4bac272f1aabb63bbb61f66a9441b9bb1b6b900294d9132ba2a457251d508"
+  },
+  "half_tangent_hex": {
+    "hypothetical-RGB": "0x1.eea5fcb3f61b4p-2",
+    "hypothetical-multispectral": "0x1.853982d11be38p-1"
+  },
+  "terrain_slope_abs": ["0", "1/10", "9/50", "11/50"],
+  "roll_tangent_abs": ["0", "1/40", "1/20"],
+  "targets": ["gap_free", "native_overlap_of_guaranteed_width"],
+  "primary": ["1/10", "1/20", "native_overlap_of_guaranteed_width"],
+  "maximum_strips": 128,
+  "cohort": "Collapse the 162 mission variants by the 18 world and family IDs, admitting duplicates only when height, cross-track width and native overlap coincide. Cross every layout with both unchanged optical sensor cards. Compute the exact binary64 extension of the native width, height and overlap. Use pinned binary64 half-angle tangent coefficients from the native FOV. Verify the flat zero-roll overlap count against the original floating-point track formula without rescheduling the original missions.",
+  "model": "At fixed camera datum height H use an idealised down-looking pinhole row and terrain z=s*x through the map centre. Require strict clearance over all points of the map at every shared slope and positive ray denominators at all rolls. Choose all camera coordinates inside the map interval. Extend each angular endpoint to the full continuous roll range. The guaranteed strip at each slope is the intersection of all admissible roll footprints. Count only full cross-track coverage with required overlap relative to both guaranteed strip widths. This overlap refers to guaranteed strips, not a photogrammetric matching target or physical image overlap calibration.",
+  "method": "At both slope endpoints, impose first and last boundary coverage and adjacent overlap. After clearing positive denominators, the slope constraints are affine. For a fixed previous centre, the next centre is bounded by the minimum of increasing affine maps. Greedily extend the reachable frontier from the greatest permitted first centre. Record minimum strip count and exact centre witness, the one-fewer frontier, all domain refusals and the finite strip ceiling. The audit builds previous-centre lower bounds independently from projected widths and works backwards.",
+  "primary_result": "Compare the minimum count at slope magnitude 0.1 and roll tangent magnitude 0.05 with the same geometry and overlap target on flat ground at zero roll. Report positive, unchanged, refused and unresolved counts, total strip count where every case is solved, and the largest increase. Keep all other arms, including gap-free alternatives, separate.",
+  "limits": "Synthetic constant-height horizontal cross-sections only. The map is flat in the along-track coordinate for this model. No DEM, physical sensor calibration, terrain following, airworthiness, motion, blur, parallax reconstruction, aircraft energy or licensed operating claim."
+}
