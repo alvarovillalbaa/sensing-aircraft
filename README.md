@@ -13,6 +13,9 @@ energy/reserve accounting, geometric sensing proxies, rejected designs and
 mass–energy frontiers. This release uses hypothetical components and uncalibrated
 physics. It provides software research evidence, not flight readiness.
 
+Use the [portable strip replay](tools/portable-strip-replay/README.md) to
+replay the frozen terrain and shared-coverage studies on another host.
+
 For the registered edge and neighboring-view checks, a burst
 of up to a given length and the same number of arbitrary
 misses have identical feasible geometries. At a 5 m minimum
