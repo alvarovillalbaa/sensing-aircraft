@@ -1,0 +1,86 @@
+{
+  "CSV_rows": {
+    "smooth-bank-cases.csv": 288,
+    "smooth-bank-segments.csv": 2016
+  },
+  "CSV_sha256": {
+    "smooth-bank-cases.csv": "07372c1f02fda0b9e3a025b94ed71f3d9519bb2892a033db976cba5dc1163f28",
+    "smooth-bank-segments.csv": "69cb5470791725b6ade127cf6568ec31362a731cd4ec1c603b7333ca7c0c1f62"
+  },
+  "display_rows": [
+    {
+      "acceleration_cap_rad_s2": 0.15,
+      "all_duration_and_energy_changes_positive": true,
+      "matched_paths": 114,
+      "metrics": {
+        "duration_change_s_exact": {
+          "maximum_exact": "2609949540514733/140737488355328",
+          "minimum_exact": "759962822258637/70368744177664",
+          "outward_range": [
+            "10.799721",
+            "18.544807"
+          ]
+        },
+        "energy_change_Wh_exact": {
+          "maximum_exact": "5301674535901007/4503599627370496",
+          "minimum_exact": "482766627964173/1125899906842624",
+          "outward_range": [
+            "0.428782",
+            "1.177209"
+          ]
+        },
+        "relative_energy_change_percent_exact": {
+          "maximum_exact": "240928903214082750/1517153434830809",
+          "minimum_exact": "2742265855195486/76058856299659",
+          "outward_range": [
+            "36.054523",
+            "158.803255"
+          ]
+        }
+      }
+    },
+    {
+      "acceleration_cap_rad_s2": 0.6,
+      "all_duration_and_energy_changes_positive": true,
+      "matched_paths": 114,
+      "metrics": {
+        "duration_change_s_exact": {
+          "maximum_exact": "405992068729239/35184372088832",
+          "minimum_exact": "711513437082507/140737488355328",
+          "outward_range": [
+            "5.055607",
+            "11.538989"
+          ]
+        },
+        "energy_change_Wh_exact": {
+          "maximum_exact": "3183205639611295/4503599627370496",
+          "minimum_exact": "57606989681929/281474976710656",
+          "outward_range": [
+            "0.204661",
+            "0.706814"
+          ]
+        },
+        "relative_energy_change_percent_exact": {
+          "maximum_exact": "150578142552986900/1517153434830809",
+          "minimum_exact": "1288093728953810/76058856299659",
+          "outward_range": [
+            "16.935486",
+            "99.250438"
+          ]
+        }
+      }
+    }
+  ],
+  "independent_maxima": {
+    "energy_discrepancy_Wh": 4.555023025432092e-12,
+    "position_closure_m": 1.0184658268773115e-08,
+    "refinement_energy_Wh": 6.821521125743857e-11,
+    "refinement_position_m": 1.5268795640999462e-07
+  },
+  "path_outcomes": {
+    "model_supported": 228,
+    "source_not_admitted": 60
+  },
+  "physical_uncertainty_bounds": false,
+  "status": "PASS"
+}

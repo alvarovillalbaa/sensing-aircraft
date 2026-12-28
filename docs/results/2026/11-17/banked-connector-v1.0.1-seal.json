@@ -1,0 +1,53 @@
+{
+  "before_corrective_capture": true,
+  "freeze_sha256": "76d64eb0e54604306e004b4c3e40d9e4ec38d22250dbcabb830b24cf87435d1d",
+  "recorded_at": "2026-11-17T09:25:47.906797+00:00",
+  "schema": "ae01-banked-connector-corrected-seal-v1.0.1",
+  "sources": {
+    "README.md": {
+      "bytes": 2828,
+      "mtime_ns": "1794907442967009108",
+      "sha256": "f508ff443c49bccd0a7733ba9a9a596194fed4c3b8e655235e2d014cb10299a1"
+    },
+    "connector.py": {
+      "bytes": 7372,
+      "mtime_ns": "1794907442920098921",
+      "sha256": "6d561c02e723abf16a1f8961a6608a2b9f2d1e79af3f81547486b8c0c17d828b"
+    },
+    "independent.py": {
+      "bytes": 14016,
+      "mtime_ns": "1794907442744115678",
+      "sha256": "309c6de1941f96d33f434b359209936f2c9cefa2dc25e542ebe528839d628af0"
+    },
+    "inputs.json": {
+      "bytes": 149165,
+      "mtime_ns": "1794907442747309641",
+      "sha256": "b857a33735d35a11ee2c4e3eedce146d5c4127d145ef35a5513fafcf8c18f2ab"
+    },
+    "protocol.json": {
+      "bytes": 4751,
+      "mtime_ns": "1794907485579360440",
+      "sha256": "025c6e354dfcd6aec89b0c9fbd0e474b9fc37b4bd476bc739bca90661a73b056"
+    },
+    "reference.md": {
+      "bytes": 3294,
+      "mtime_ns": "1794907442750495521",
+      "sha256": "aa6e9bbea79abc6028dce5fccf6c529c91d471de222537334c0f293cd85ac1a1"
+    },
+    "source-contract.json": {
+      "bytes": 3148,
+      "mtime_ns": "1794907485599952575",
+      "sha256": "09414e7b2e3834c8f41f52a80ba7769be5c660498f7b0d4cd9945e8973edc1a1"
+    },
+    "study.py": {
+      "bytes": 5830,
+      "mtime_ns": "1794907442745149026",
+      "sha256": "8099df1a85972c22e5fa9d19c809d8432c728a81d45653d0fb3a546f3a3a4609"
+    },
+    "tests/test_connector.py": {
+      "bytes": 5021,
+      "mtime_ns": "1794907442946747853",
+      "sha256": "59d8f772cc72e9144a1cec837b2a8c7429df5ea35f29a9eb7cb1cf99cbd7f310"
+    }
+  }
+}

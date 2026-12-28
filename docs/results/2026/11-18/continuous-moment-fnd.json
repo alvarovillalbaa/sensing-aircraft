@@ -1,0 +1,51 @@
+{
+  "base_python311_FND_executed": false,
+  "envelopes": [
+    {
+      "path": "continuous-moment-study.artifact.json",
+      "sha256": "3f5c4f5e1d2d7e03e63c61b72b46e98c9d0031799ba333b17ebbd06cd7ea3620"
+    },
+    {
+      "path": "continuous-moment-audit.artifact.json",
+      "sha256": "dbad0050cbf9d5b6a700f2e3ba1f5ff0d116362adf9bb3c0cc2ae73e2f68f1fb"
+    }
+  ],
+  "new_dependencies_or_environments": 0,
+  "runtime": "3.12.14 (main, Aug 12 2026, 13:57:54) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "status": "PASS",
+  "tamper_denials": [
+    {
+      "denied": true,
+      "errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "mutation": "payload_sha256"
+    },
+    {
+      "denied": true,
+      "errors": [
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        }
+      ],
+      "mutation": "payload_path"
+    },
+    {
+      "denied": true,
+      "errors": [
+        {
+          "code": "schema.const",
+          "message": "'0.1.0' was expected",
+          "path": "/schema_version"
+        }
+      ],
+      "mutation": "schema_version"
+    }
+  ]
+}

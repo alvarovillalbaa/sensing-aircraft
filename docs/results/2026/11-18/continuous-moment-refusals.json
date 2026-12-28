@@ -1,0 +1,61 @@
+{
+  "checks": [
+    {
+      "denied": true,
+      "exception": "ValueError",
+      "mutation": "phase_job_removed",
+      "reason": "phase job matrix incomplete"
+    },
+    {
+      "denied": true,
+      "exception": "ValueError",
+      "mutation": "source_case_removed",
+      "reason": "source rows,exclusions,aggregates or legacy comparisons differ"
+    },
+    {
+      "denied": true,
+      "exception": "ValueError",
+      "mutation": "executed_coefficient_changed",
+      "reason": "source coefficients/witnesses differ"
+    },
+    {
+      "denied": true,
+      "exception": "ValueError",
+      "mutation": "physical_validation_promoted",
+      "reason": "unaccepted or physically promoted study"
+    },
+    {
+      "denied": true,
+      "exception": "ValueError",
+      "mutation": "actuator_allocation_promoted",
+      "reason": "unaccepted or physically promoted study"
+    },
+    {
+      "denied": true,
+      "exception": "ValueError",
+      "mutation": "electrical_energy_invented",
+      "reason": "unaccepted or physically promoted study"
+    },
+    {
+      "denied": true,
+      "exception": "ValueError",
+      "mutation": "dyadic_leaf_removed",
+      "reason": "incomplete/noncontiguous dyadic partition"
+    },
+    {
+      "denied": true,
+      "exception": "ValueError",
+      "mutation": "upper_bound_narrowed_to_zero",
+      "reason": "independent continuous enclosure/witness differs"
+    },
+    {
+      "denied": true,
+      "exception": "ValueError",
+      "mutation": "witness_outside_phase",
+      "reason": "peak witness outside phase"
+    }
+  ],
+  "negative_payloads": 9,
+  "scope": "Six immediate complete-report admission failures and three first-job certificate failures; first full independent audit covers all1072 jobs. No source mutation or claim that these probes check every metadata field.",
+  "status": "PASS"
+}

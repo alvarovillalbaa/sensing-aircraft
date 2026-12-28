@@ -1,0 +1,91 @@
+{
+  "checks": [
+    {
+      "denied": true,
+      "mutation": "source_row_removed",
+      "structured_errors": [
+        "full denominator"
+      ]
+    },
+    {
+      "denied": true,
+      "mutation": "body_axes_changed",
+      "structured_errors": [
+        "design00-R35/0.15/compact:explicit lift/attitude contract"
+      ]
+    },
+    {
+      "denied": true,
+      "mutation": "old_attitude_reintroduced",
+      "structured_errors": [
+        "design00-R35/0.15/compact:explicit lift/attitude contract"
+      ]
+    },
+    {
+      "denied": true,
+      "mutation": "lift_axis_reversed",
+      "structured_errors": [
+        "design00-R35/0.15/compact:explicit lift/attitude contract"
+      ]
+    },
+    {
+      "denied": true,
+      "mutation": "moment_sign_mapping_erased",
+      "structured_errors": [
+        "design00-R35/0:corrected_sampled_moment_witness_Nm"
+      ]
+    },
+    {
+      "denied": true,
+      "mutation": "parent_phase_hash_forged",
+      "structured_errors": [
+        "design00-R35/0:phase binding"
+      ]
+    },
+    {
+      "denied": true,
+      "mutation": "scalar_packet_hash_forged",
+      "structured_errors": [
+        "design00-R35/0:inherited scalar packet"
+      ]
+    },
+    {
+      "denied": true,
+      "mutation": "whole_phase_old_alignment_promoted",
+      "structured_errors": [
+        "design00-R35/0:whole-phase zero-bank condition"
+      ]
+    },
+    {
+      "denied": true,
+      "mutation": "electrical_energy_invented",
+      "structured_errors": [
+        "design00-R35/0.15/compact:physical/port/peak limits"
+      ]
+    },
+    {
+      "denied": true,
+      "mutation": "inherited_work_promoted_to_reintegration",
+      "structured_errors": [
+        "report interpretation"
+      ]
+    },
+    {
+      "denied": true,
+      "mutation": "source_exclusion_promoted",
+      "structured_errors": [
+        "design00-R15/0.15/compact:source exclusion"
+      ]
+    },
+    {
+      "denied": true,
+      "mutation": "physical_validation_promoted",
+      "structured_errors": [
+        "report interpretation"
+      ]
+    }
+  ],
+  "negative_payloads": 12,
+  "scope": "Full576-row exact source/scalar/vector/axis/interpretation admission,including every4032phase packet. Independent force/momentum probes disabled only for these structural negatives;first full audit includes them. No input-provider narrowing or source mutation.",
+  "status": "PASS"
+}

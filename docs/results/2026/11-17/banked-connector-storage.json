@@ -1,0 +1,19 @@
+{
+  "before_corrected_capture_free_bytes": 6904451072,
+  "before_original_capture_free_bytes": 6851043328,
+  "bounded_capture_scratch_minimum_bytes": 33554432,
+  "database_or_build": false,
+  "free_bytes_now": 5885820928,
+  "guard_exit_code": 2,
+  "guard_stderr": "",
+  "guard_stdout": "Free: 5.5 GiB; required including reserve: 34.0 GiB\n",
+  "initial_guard_free_GiB": 0.6,
+  "initial_to_later_change_attributed_to_this_task": false,
+  "installs": 0,
+  "large_export": false,
+  "large_operation_reserve_exception": false,
+  "new_environments": 0,
+  "note": "The small-capture scratch check is a bounded artifact sizing check, not an override of Storage Guard. All reserve-gated operations remain unexecuted.",
+  "recorded_at": "2026-11-17T09:34:30.331611+00:00",
+  "schema": "ae01-banked-connector-storage-v1"
+}

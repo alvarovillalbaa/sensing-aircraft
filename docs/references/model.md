@@ -62,3 +62,75 @@ or calibrated confidence bounds. Robust means feasible at all these corners.
 
 OpenVSP/OpenConcept are optional later fidelity adapters. They are not installed
 or claimed executed. This version pins the native adapter and Python environment.
+
+## Additive power-limit correction
+
+The original `analytic-v1` evaluator samples its power peak only at quadrature
+midpoints. The [continuous-power successor](../../successors/continuous-power-v1/README.md)
+provides exact maxima for every declared route half-sine plus duty-specific
+auxiliaries, and overrides false per-design power feasibility. It preserves this
+model and its frozen outcomes, energy and mass ledgers. Historical optimizer
+filtering/selections are not recomputed. Lumped climb/warmup instantaneous power
+remains unmodeled; the screen does not establish full mission power capability.
+
+## Separate sustained-turn physics
+
+The [coordinated-turn successor](../../successors/coordinated-turn-v1/README.md)
+resolves vertical/radial lift, induced drag and turn stall for a steady circular
+air-relative path. It provides continuous speed intervals and negative
+certificates under authored constraints. It preserves the native 15% rule and
+all historical outcomes above. Stored turn legs lack closed curvature and bank
+transitions, so these component results are not a complete route correction or
+new mission selection. See the [findings](../results/2026/11-17/coordinated-turn-v1-findings.md)
+for counts, reference equations and physical limits.
+
+## Closed bank-rate-limited connectors
+
+The [connector successor](../../successors/banked-connector-v1.0.1/README.md)
+uses immutable sustained-turn interval artifacts to choose midpoint speeds, then
+closes adjacent opposite-direction lanes using explicit bank ramps. A separate
+RK4 check verifies geometry, energy and continuous bank/load/power conditions.
+The original failed v1 gate remains false; the corrective replay retains its
+inputs/tolerances and removes only floating-point micro-holds. This provides a
+constructive local path rather than a shortest-route or full mission correction.
+Bank acceleration/torque, ground-wind geometry and obstacle clearance are still
+unmodeled. Source-denied entries are not universal no-path certificates.
+
+## Separate finite bank acceleration
+
+The [smooth-bank successor](../../successors/smooth-bank-v1/README.md) replaces
+only the local connector's ramp model with quintic bank transitions. Exact
+rational extrema checks bound rate and acceleration throughout each ramp;
+independent RK4 checks geometry and quasi-steady energy. The
+[matched findings](../results/2026/11-18/smooth-bank-v1-findings.md) retain all
+144 source slots under each authored acceleration cap and show higher connector
+duration/energy for every constructed pair. Native mission geometry, candidate
+selection, component cards and earlier outcomes remain historical. Finite
+kinematic acceleration does not identify roll inertia, actuator torque/power,
+dynamic stability, rolling drag or physical execution capability.
+
+## Separate prescribed-attitude inverse dynamics
+
+The [attitude-inertia successor](../../successors/attitude-inertia-v1/README.md)
+assigns two explicit hypothetical principal-inertia distributions to the pinned
+smooth-bank paths. Body Euler moments and independent inertial momentum
+derivatives retain heading-rate contributions. The
+[findings](../results/2026/11-18/attitude-inertia-v1-findings.md) separate net
+external moment, signed rotational work, positive work and an unidentified
+electrical actuator port. A held bank can require gyroscopic roll moment even
+with zero bank acceleration. This inverse rigid-body requirement does not
+allocate aerodynamic/actuator moments, identify inertia, solve tracking/stability
+or change the native propulsion-energy ledger. Finite-grid moment maxima remain
+sampled quantities rather than continuous hardware-capacity bounds.
+
+## Lift-aligned attitude composition
+
+The [lift-aligned successor](../../successors/lift-aligned-attitude-v1/README.md)
+declares forward-left-up body axes and +body-z lift. Given the source positive-
+bank heading rule, its compatible active rotation is Rz(heading)*Rx(-bank).
+The [findings](../results/2026/11-18/lift-aligned-attitude-v1-findings.md) retain
+the old prescription's incompatibility with that added lift convention and
+verify the new composition independently. The old inverse moments remain valid
+for their originally arbitrary orientation. Corrected x/y vector signs and
+inherited scalar invariants are versioned explicitly; physical lift/attitude
+tracking, actuator allocation and aerodynamic laws remain unidentified.

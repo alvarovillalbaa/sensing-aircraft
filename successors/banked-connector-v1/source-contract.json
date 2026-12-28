@@ -1,0 +1,49 @@
+{
+  "derivation": "New analytic logcos heading, tan energy primitives, triangular/trapezoidal bank schedules and symmetric constructive path are derived here, not quoted as an existing FAA/NASA path algorithm. No shortest-path or physical-optimality theorem is claimed.",
+  "limits": "Old fitted/hypothetical polar coefficients are not calibrated by geometric closure. The new bankrate is an authored kinematic constraint; no measured roll acceleration/torque, aircraft control or operating authority.",
+  "method_sources": [
+    {
+      "inspected_date": "2026-11-17",
+      "locator": "Chapter10,p10-2: level-turn vertical/horizontal lift and bank/load/stall relationships",
+      "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/11_afh_ch10.pdf"
+    },
+    {
+      "inspected_date": "2026-11-17",
+      "locator": "Cdi=CL^2/(pi*AR*e), shared wing reference area",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/"
+    }
+  ],
+  "native_catalog_sha256": "ab8ff87af88916b1a42fa94eb758f172167ff4d5d2d2095fae53065c87f0fd0f",
+  "new_authored_inputs": {
+    "altitude_m": 100,
+    "bank_rate_cap_rad_s": 0.3,
+    "family_alpha_range_rad": [
+      0,
+      3.141592653589793
+    ],
+    "overlap": 0.3
+  },
+  "producer": "AE01 sustained-turn artifact exchange, no code import",
+  "producer_files": {
+    "freeze.json": "1b4c3775cf38262fb704612084abde7f7d2096a3b9885b0866d34f2262787960",
+    "inputs.json": "4b4520f4b87a002c412a2a339aba02b10a664e2761c2b85ea57d2759a354031b",
+    "results/independent.json": "c67cf0db8d0c67fa28f374273018391984e67b972db863641d1e39e8e19fb0ef",
+    "results/study.json": "348d642e68573e3a11065c11d38eb1816c66ab81d5ce02c1c611747807e79a93"
+  },
+  "producer_schema_id": "ae01/coordinated-turn-study/1.0.0",
+  "rights": "Selected factual equations and citations only; no copied page/image/PDF and no blanket source/code license assignment.",
+  "schema_id": "ae01/banked-connector-source/1.0.0",
+  "source_input_semantics": "All144source cases retained in exact order. A source-supported interval selects its arithmetic midpoint; negatives select no speed and cannot call the connector. Copy complete source parameters/design and canonical source-case hash.",
+  "units": {
+    "bank_heading": "rad",
+    "bank_rate": "rad/s",
+    "bus_power": "W",
+    "density": "kg/m3",
+    "energy": "Wh",
+    "force": "N",
+    "mass": "kg",
+    "speed": "m/s",
+    "time": "s",
+    "x_y_spacing_radius": "m"
+  }
+}

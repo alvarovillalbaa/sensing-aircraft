@@ -1,0 +1,10 @@
+{
+  "version": "ae01/attitude-inertia/1.0.0",
+  "predecessor": "ae01/smooth-bank/1.0.0",
+  "reason": "Finite bank acceleration alone does not determine the net resultant moments or distinguish signed rotational work from positive work and electrical consumption.",
+  "new_scope": "Inverse prescribed-attitude dynamics under two authored principal-inertia distributions. Preserve source paths and exclusions; use body Euler moments, independent inertial angular-momentum differentiation and separate work ledgers.",
+  "parent_changed": false,
+  "parent_propulsion_energy_modified": false,
+  "all_earlier_first_and_failed_outcomes_preserved": true,
+  "postseal_corrections": []
+}

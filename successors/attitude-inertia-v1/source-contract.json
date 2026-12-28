@@ -1,0 +1,245 @@
+{
+  "files": {
+    "component_cards/catalog.json": {
+      "bytes": 8722,
+      "sha256": "ab8ff87af88916b1a42fa94eb758f172167ff4d5d2d2095fae53065c87f0fd0f"
+    },
+    "docs/results/2026/11-18/smooth-bank-verification.json": {
+      "bytes": 29052,
+      "sha256": "7202f28800c9787fd1f7fdf2ced0076f3e3bc51149498bccc1ae1c74650f1ff2"
+    },
+    "environment.json": {
+      "bytes": 209,
+      "sha256": "5afe6b3d89a25dda1f348bf0db89a5b45fc8e222b4976dfaa4a17c92962c9539"
+    },
+    "experiments/main-freeze.json": {
+      "bytes": 1573,
+      "sha256": "b161595d4a2ca67efd0674027274c620cdd51881d0dbcd710620b61c8c7030c2"
+    },
+    "experiments/main-protocol.json": {
+      "bytes": 3272,
+      "sha256": "15e4bac272f1aabb63bbb61f66a9441b9bb1b6b900294d9132ba2a457251d508"
+    },
+    "missions/main.json.gz": {
+      "bytes": 5560,
+      "sha256": "ab70fb81af0ed6936c122dc0e1d6533cf24acc8fb71efeb609c245169fa4283f"
+    },
+    "scripts/analyze.py": {
+      "bytes": 8414,
+      "sha256": "db18d9d7cbb88a1cac44f472d2712c9ac3cd9f565bce95ee23776dd4691429ca"
+    },
+    "scripts/study.py": {
+      "bytes": 6865,
+      "sha256": "52c6a54971c8a789d79b08fc72095ed4769850e81cd77d04afdf994aab64fea3"
+    },
+    "scripts/verify.py": {
+      "bytes": 4477,
+      "sha256": "6c059941a92ce8b85f7d5678668a7de8371df01a44862de64b431cc2aa3e839e"
+    },
+    "src/sensing_aircraft/__init__.py": {
+      "bytes": 267,
+      "sha256": "7027cc50e31f1a43f6c57a78cc86f1c7877660db81b01e64db3b70fab8cc4bab"
+    },
+    "src/sensing_aircraft/__main__.py": {
+      "bytes": 48,
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+    },
+    "src/sensing_aircraft/cards.py": {
+      "bytes": 4719,
+      "sha256": "5408d210eb2020a2e65fb3d8972e0fc5136f18924568d2c9bc89a6dedbb502f0"
+    },
+    "src/sensing_aircraft/cli.py": {
+      "bytes": 784,
+      "sha256": "9b842e4f6e46752bf134ce12ad732c1904d487d3693969dd046675d0eff0afe8"
+    },
+    "src/sensing_aircraft/model.py": {
+      "bytes": 14565,
+      "sha256": "a319c3774e946524b3869ace2c34b5188c7572302704ffff40390abe5fa673ac"
+    },
+    "src/sensing_aircraft/optimization.py": {
+      "bytes": 2488,
+      "sha256": "8b183738c95e6e0cd441e0fc78fe521b6cfca70195a267b547df800eb44db803"
+    },
+    "successors/banked-connector-v1.0.1/README.md": {
+      "bytes": 2828,
+      "sha256": "f508ff443c49bccd0a7733ba9a9a596194fed4c3b8e655235e2d014cb10299a1"
+    },
+    "successors/banked-connector-v1.0.1/connector.py": {
+      "bytes": 7372,
+      "sha256": "6d561c02e723abf16a1f8961a6608a2b9f2d1e79af3f81547486b8c0c17d828b"
+    },
+    "successors/banked-connector-v1.0.1/freeze.json": {
+      "bytes": 861,
+      "sha256": "76d64eb0e54604306e004b4c3e40d9e4ec38d22250dbcabb830b24cf87435d1d"
+    },
+    "successors/banked-connector-v1.0.1/independent.py": {
+      "bytes": 14016,
+      "sha256": "309c6de1941f96d33f434b359209936f2c9cefa2dc25e542ebe528839d628af0"
+    },
+    "successors/banked-connector-v1.0.1/inputs.json": {
+      "bytes": 149165,
+      "sha256": "b857a33735d35a11ee2c4e3eedce146d5c4127d145ef35a5513fafcf8c18f2ab"
+    },
+    "successors/banked-connector-v1.0.1/protocol.json": {
+      "bytes": 4751,
+      "sha256": "025c6e354dfcd6aec89b0c9fbd0e474b9fc37b4bd476bc739bca90661a73b056"
+    },
+    "successors/banked-connector-v1.0.1/reference.md": {
+      "bytes": 3294,
+      "sha256": "aa6e9bbea79abc6028dce5fccf6c529c91d471de222537334c0f293cd85ac1a1"
+    },
+    "successors/banked-connector-v1.0.1/results/claim.json": {
+      "bytes": 152,
+      "sha256": "653484586f88d548bfe1b48d2be9a3cdaa4682faaa21e665ff7e001088d23d58"
+    },
+    "successors/banked-connector-v1.0.1/results/independent-claim.json": {
+      "bytes": 504,
+      "sha256": "ba4617f1de71e9fd06d9cc5b093f8b1fc2598802ae192838412b4fffb66c695b"
+    },
+    "successors/banked-connector-v1.0.1/results/independent.json": {
+      "bytes": 45003,
+      "sha256": "f7e1ee4046bd4221dfb290a942d40728ebf5849933c3756ed2452373a5364c9c"
+    },
+    "successors/banked-connector-v1.0.1/results/study.json": {
+      "bytes": 340668,
+      "sha256": "7c2b9f175595bfe5dc9c48050cfd7d27d000ac8dd0c03a1bb003c367e6e761a8"
+    },
+    "successors/banked-connector-v1.0.1/results/study.json.artifact.json": {
+      "bytes": 1697,
+      "sha256": "5eb2a13fbfdbeeefc052e3a6749b96fecfecac80b359bd1cf1d5b415de4d17f7"
+    },
+    "successors/banked-connector-v1.0.1/source-contract.json": {
+      "bytes": 3148,
+      "sha256": "09414e7b2e3834c8f41f52a80ba7769be5c660498f7b0d4cd9945e8973edc1a1"
+    },
+    "successors/banked-connector-v1.0.1/study.py": {
+      "bytes": 5830,
+      "sha256": "8099df1a85972c22e5fa9d19c809d8432c728a81d45653d0fb3a546f3a3a4609"
+    },
+    "successors/banked-connector-v1.0.1/tests/test_connector.py": {
+      "bytes": 5021,
+      "sha256": "59d8f772cc72e9144a1cec837b2a8c7429df5ea35f29a9eb7cb1cf99cbd7f310"
+    },
+    "successors/coordinated-turn-v1/README.md": {
+      "bytes": 1755,
+      "sha256": "136a4277b1b1c92b96f529f7181d5d6ba0682af9b50e28d44236b02e964ec836"
+    },
+    "successors/coordinated-turn-v1/freeze.json": {
+      "bytes": 769,
+      "sha256": "1b4c3775cf38262fb704612084abde7f7d2096a3b9885b0866d34f2262787960"
+    },
+    "successors/coordinated-turn-v1/independent.py": {
+      "bytes": 11172,
+      "sha256": "9cf9efcfbc8367ad54eacd2005d3f524cbf6e99f67eb20448af8bef05a051dd2"
+    },
+    "successors/coordinated-turn-v1/inputs.json": {
+      "bytes": 104956,
+      "sha256": "4b4520f4b87a002c412a2a339aba02b10a664e2761c2b85ea57d2759a354031b"
+    },
+    "successors/coordinated-turn-v1/protocol.json": {
+      "bytes": 2681,
+      "sha256": "a73e0c0d3e895ec68da017f4e8987417a8a96550833f8e180c4fcb1d2ae82604"
+    },
+    "successors/coordinated-turn-v1/results/claim.json": {
+      "bytes": 152,
+      "sha256": "8945ef7105598387e3ceea298a9055ed03c9846dd0ebf5d6560577384e02cb86"
+    },
+    "successors/coordinated-turn-v1/results/independent-claim.json": {
+      "bytes": 504,
+      "sha256": "c254c037255f253a165bde8b19fbb7a6bb96a0bf424897783011c3035d7345d4"
+    },
+    "successors/coordinated-turn-v1/results/independent.json": {
+      "bytes": 10251,
+      "sha256": "c67cf0db8d0c67fa28f374273018391984e67b972db863641d1e39e8e19fb0ef"
+    },
+    "successors/coordinated-turn-v1/results/study.json": {
+      "bytes": 658050,
+      "sha256": "348d642e68573e3a11065c11d38eb1816c66ab81d5ce02c1c611747807e79a93"
+    },
+    "successors/coordinated-turn-v1/results/study.json.artifact.json": {
+      "bytes": 1441,
+      "sha256": "b31d084a960c1deef4e3d9691fdf4d8ca6f397dc8fbbbda206856bcc674ca6ed"
+    },
+    "successors/coordinated-turn-v1/source-contract.json": {
+      "bytes": 2587,
+      "sha256": "2a97024cf75333542c2dcd840bf92b8c6bafdfe13db9cf8350459050a003bfde"
+    },
+    "successors/coordinated-turn-v1/study.py": {
+      "bytes": 5473,
+      "sha256": "b89419759ba9fe4d1d5463d3c0001f7dfeea800ac36c25e9ae2998d2187cd4d5"
+    },
+    "successors/coordinated-turn-v1/tests/test_turn.py": {
+      "bytes": 5795,
+      "sha256": "69030ca368ecb15033102fd776b526f1caa6f8d32813ab0abc2d1ddb607fb455"
+    },
+    "successors/coordinated-turn-v1/turn.py": {
+      "bytes": 6318,
+      "sha256": "307d4115e1b5d1122ddbdc2db70baaabc6805136322098f50beb8f75ce21872b"
+    },
+    "successors/smooth-bank-v1/README.md": {
+      "bytes": 2564,
+      "sha256": "9a35fbcd4c4418a1f0fb48143eee2b9e2356d691559bc71d77b088966f3cb5c8"
+    },
+    "successors/smooth-bank-v1/audit.py": {
+      "bytes": 12891,
+      "sha256": "1f22e59036a261f97f81608d9667b45ed8b3eaa47d879513e95ffbe34298aa5c"
+    },
+    "successors/smooth-bank-v1/connector.py": {
+      "bytes": 9489,
+      "sha256": "5eeaac42f17bd7131bc90e8ec8d4dc9010cbae2997ac37d625074cc09689f7f8"
+    },
+    "successors/smooth-bank-v1/development.json": {
+      "bytes": 928,
+      "sha256": "06c3f52cfd121dcf0f92e51f7da25721247179b98caf86152a900942bf1edd58"
+    },
+    "successors/smooth-bank-v1/deviation.json": {
+      "bytes": 605,
+      "sha256": "eecc0c86ed3f495c1cd3eb4c53d619d0f224f481d0c7868de4584de753f00503"
+    },
+    "successors/smooth-bank-v1/freeze.json": {
+      "bytes": 884,
+      "sha256": "60f7537ee5cc01d57bd8f52fd4fc769c0b2056c41939acc14e8ff6c5a12c6112"
+    },
+    "successors/smooth-bank-v1/protocol.json": {
+      "bytes": 2449,
+      "sha256": "9fe0032717e2b51e602b670dcf36bcc7705c0b8e03f63e4df52d225eafbf2c72"
+    },
+    "successors/smooth-bank-v1/reference.md": {
+      "bytes": 4552,
+      "sha256": "e3f296174cf5dca7811a77536490a127c850f84d90adecc8c0222e90e2fdc2ee"
+    },
+    "successors/smooth-bank-v1/results/first-attempt.json": {
+      "bytes": 124,
+      "sha256": "60729f8d4654310354f09094f56e261f248c2d9ef17b8d9acbdacaa8d1db89b5"
+    },
+    "successors/smooth-bank-v1/results/first-audit-attempt.json": {
+      "bytes": 184,
+      "sha256": "2fe5079cb207b9b55167aa509993ef57e965446004d1e443aaac87941844e2ef"
+    },
+    "successors/smooth-bank-v1/results/independent.json": {
+      "bytes": 106285,
+      "sha256": "cbc4d0f736ad22eacada614ac152a6cafa145f43dafa398cf0649c976559b32d"
+    },
+    "successors/smooth-bank-v1/results/study.json": {
+      "bytes": 764589,
+      "sha256": "61133e8ff82ae9ff873135e58d901bc4428365ea2f7acc3fee327f5cf1648363"
+    },
+    "successors/smooth-bank-v1/source-contract.json": {
+      "bytes": 7345,
+      "sha256": "72aaea962b93aa5413088b2f72124d753ad5bc7f612ce6c1fb475424edafe6e6"
+    },
+    "successors/smooth-bank-v1/study.py": {
+      "bytes": 7604,
+      "sha256": "176755b69c0b5aadd359456bd71ba4f24b365a035d1ef5fda0d74e90f0048a97"
+    },
+    "successors/smooth-bank-v1/tests/unit/test_smooth.py": {
+      "bytes": 5681,
+      "sha256": "55c9d77225998226b94b142c7a813bd637c23e9d5c9cec419cacb701cfe49b38"
+    },
+    "tests/unit/test_model.py": {
+      "bytes": 6449,
+      "sha256": "60fa99d328c60a7e4445d733b9ab1cc1fd89cf95dffe2f5518f2e06acd1b0687"
+    }
+  },
+  "scope": "Exact smooth-bank paths,first audit,scientific source tree and transitive original closure. No primary dynamics imported from prior stages."
+}

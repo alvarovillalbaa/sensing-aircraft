@@ -1,0 +1,251 @@
+{
+  "study": "ae01/strip-center-error/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "be38a4a199e6d84549809777dcabaff1a914d2166af184da7ebda4b33196fa74",
+  "parent_terrain_receipt": {
+    "path": "docs/results/2026/11-27/lipschitz-strip-coverage-verification.json",
+    "sha256": "a07d0bdc272962da8ed34dc26fd376f3f0e6a59efe1b7c18a85832610b0748d8"
+  },
+  "producer_exchange": {
+    "payload": {
+      "path": "drone-coordination/successors/tracking-tube-v1/cards.json",
+      "sha256": "b6cf1ab66e1aeecaf02038cbd56e2330e49dfc8f9f13bbe939a21a99d0c841a8"
+    },
+    "artifact": {
+      "path": "drone-coordination/docs/results/2026/11-18/tracking-tube-cards.artifact.json",
+      "sha256": "3ff51dcf0a1b66aeb78df7294ca16a87ac9483eb885df428dbb8286ab779e844"
+    },
+    "receipt": {
+      "path": "drone-coordination/docs/results/2026/11-18/tracking-tube-verification.json",
+      "sha256": "5b04475d5d23ccd5081a3fce1442702fdcb4c6c5e80a7f4338a010a50b226aff"
+    },
+    "project_id": "AE-04",
+    "producer_version": "1.0.0",
+    "producer_revision": "sha256:44fa6762172f61d5d29c02d3bbe1207dc3c20fbcba001897963220e82b08efec",
+    "payload_schema": "urn:ae04:tracking-tube:cards:1.0.0",
+    "used_quantity": "Euclidean position radius",
+    "consumer_units": "m cross-track",
+    "evidence_class": "synthetic_fixture"
+  },
+  "primary": {
+    "allowance_reaches_1m": 18,
+    "allowance_slope": "1/10",
+    "by_slope": {
+      "0": {
+        "large": {
+          "more_strips": 7,
+          "statuses": {
+            "certified": 36
+          },
+          "strip_total": 346,
+          "zero_error_total_on_same_pairs": 339
+        },
+        "medium": {
+          "more_strips": 1,
+          "statuses": {
+            "certified": 36
+          },
+          "strip_total": 340,
+          "zero_error_total_on_same_pairs": 339
+        },
+        "nominal": {
+          "more_strips": 0,
+          "statuses": {
+            "certified": 36
+          },
+          "strip_total": 339,
+          "zero_error_total_on_same_pairs": 339
+        },
+        "small": {
+          "more_strips": 0,
+          "statuses": {
+            "certified": 36
+          },
+          "strip_total": 339,
+          "zero_error_total_on_same_pairs": 339
+        }
+      },
+      "1/10": {
+        "large": {
+          "more_strips": 18,
+          "statuses": {
+            "certified": 36
+          },
+          "strip_total": 453,
+          "zero_error_total_on_same_pairs": 434
+        },
+        "medium": {
+          "more_strips": 5,
+          "statuses": {
+            "certified": 36
+          },
+          "strip_total": 439,
+          "zero_error_total_on_same_pairs": 434
+        },
+        "nominal": {
+          "more_strips": 0,
+          "statuses": {
+            "certified": 36
+          },
+          "strip_total": 434,
+          "zero_error_total_on_same_pairs": 434
+        },
+        "small": {
+          "more_strips": 1,
+          "statuses": {
+            "certified": 36
+          },
+          "strip_total": 435,
+          "zero_error_total_on_same_pairs": 434
+        }
+      },
+      "11/50": {
+        "large": {
+          "more_strips": 16,
+          "statuses": {
+            "certified": 24,
+            "terrain_reaches_camera_datum": 12
+          },
+          "strip_total": 337,
+          "zero_error_total_on_same_pairs": 314
+        },
+        "medium": {
+          "more_strips": 5,
+          "statuses": {
+            "certified": 24,
+            "terrain_reaches_camera_datum": 12
+          },
+          "strip_total": 319,
+          "zero_error_total_on_same_pairs": 314
+        },
+        "nominal": {
+          "more_strips": 0,
+          "statuses": {
+            "certified": 24,
+            "terrain_reaches_camera_datum": 12
+          },
+          "strip_total": 314,
+          "zero_error_total_on_same_pairs": 314
+        },
+        "small": {
+          "more_strips": 0,
+          "statuses": {
+            "certified": 24,
+            "terrain_reaches_camera_datum": 12
+          },
+          "strip_total": 314,
+          "zero_error_total_on_same_pairs": 314
+        }
+      },
+      "9/50": {
+        "large": {
+          "more_strips": 20,
+          "statuses": {
+            "certified": 36
+          },
+          "strip_total": 737,
+          "zero_error_total_on_same_pairs": 672
+        },
+        "medium": {
+          "more_strips": 14,
+          "statuses": {
+            "certified": 36
+          },
+          "strip_total": 689,
+          "zero_error_total_on_same_pairs": 672
+        },
+        "nominal": {
+          "more_strips": 0,
+          "statuses": {
+            "certified": 36
+          },
+          "strip_total": 672,
+          "zero_error_total_on_same_pairs": 672
+        },
+        "small": {
+          "more_strips": 3,
+          "statuses": {
+            "certified": 36
+          },
+          "strip_total": 675,
+          "zero_error_total_on_same_pairs": 672
+        }
+      }
+    },
+    "maximum_passing_allowance_mm": 1000,
+    "minimum_maximum_passing_allowance_mm": 19,
+    "positive_radius_role_requiring_one_extra_at_0.05m": {
+      "world_id": 1017,
+      "family": "patchwork",
+      "sensor": "hypothetical-RGB",
+      "strips_before": 14,
+      "strips_after": 15,
+      "passing_mm": 19,
+      "excluded_mm": 20
+    },
+    "source_layout_camera_pairs": 36,
+    "producer_position_radii_m": {
+      "large": "1",
+      "medium": "1/4",
+      "nominal": "0",
+      "small": "1/20"
+    }
+  },
+  "checks": {
+    "native_unit_tests": 19,
+    "focused_tests_per_isolated_runtime": 3,
+    "native_candidate_checks": 7776,
+    "native_outcome_checks": 5184,
+    "native_independent_Decimal_intervals": 1012824,
+    "independent_audit": {
+      "adjacent_extreme_pairs_checked": 7325,
+      "inherited_domain_refusals_checked": 48,
+      "layouts_checked": 582,
+      "polygon_limits_checked": 13854,
+      "same_count_allowances_checked": 36,
+      "status": "PASS",
+      "study_sha256": "3acf80f5b1daaef125321fb3e140c4dc73a4c0377b795f9fafd4f9ce7a9ec2a5"
+    },
+    "isolated_stage": {
+      "audit_runtime": "3.12.14",
+      "byte_identical_replay": true,
+      "denial_probes": [
+        "socket creation",
+        "DNS",
+        "original workspace read",
+        "write",
+        "directory creation"
+      ],
+      "duplicated_payload_bytes": 0,
+      "file_count": 41,
+      "gitless": true,
+      "independent_audit": true,
+      "logical_bytes": 7937642,
+      "method": "Same-volume hard links under a write-denying Python audit hook",
+      "producer_files": [
+        "drone-coordination/docs/results/2026/11-18/tracking-tube-cards.artifact.json",
+        "drone-coordination/docs/results/2026/11-18/tracking-tube-verification.json",
+        "drone-coordination/successors/tracking-tube-v1/cards.json"
+      ],
+      "replay_runtime": "3.11.16",
+      "source_and_staged_sha256_verified": true,
+      "status": "PASS",
+      "tamper_refusals": [
+        "wrong freeze pin",
+        "wrong study pin",
+        "changed first attempt",
+        "changed AE-04 position cards",
+        "center outside the map"
+      ]
+    }
+  },
+  "evidence_boundary": "Authored AE-04 position radii applied to modeled AE-01 cross-track overlap, with bounded independent offsets and anchored Lipschitz terrain. Actual tracking, image reconstruction, flight dynamics, power and field performance remain unverified.",
+  "files_sha256": {
+    "successors/strip-center-error-v1/freeze.json": "be38a4a199e6d84549809777dcabaff1a914d2166af184da7ebda4b33196fa74",
+    "successors/strip-center-error-v1/results/first-attempt.json": "f84023b73d890f1cca841745e886bd9d8fbc20a0d9d58036efc2020e1ee79ab1",
+    "successors/strip-center-error-v1/results/study.json": "3acf80f5b1daaef125321fb3e140c4dc73a4c0377b795f9fafd4f9ce7a9ec2a5",
+    "successors/strip-center-error-v1/results/audit.json": "6c4460b22863ba26c025096fff994bd02702b2d0cfd28f558ab0a7e3d70443df",
+    "successors/strip-center-error-v1/results/export-manifest.json": "6c38ea50ffa9975372b8c642f694b5e972fd6553ccbe9e3f211c4e07bd25b374",
+    "docs/results/2026/11-28/strip-center-error-findings.md": "d1fdb90a632c6ad19f11e9fe26efdc4a455a137a14dac55249e9a734a5d2b71a"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "schema": "ae01-continuous-power-verification-v1",
+  "observed_on": "2026-11-16",
+  "classification": "Post-outcome analytic correction; T2 fixtures; zero measured aircraft",
+  "version": "1.0.0",
+  "source_and_artifact_sha256": {
+    "successors/continuous-power-v1/power_envelope.py": "33d0845c6e25b03488793696fa5554adc16d07cfec724c30e0cd9b20f23bba05",
+    "successors/continuous-power-v1/protocol.json": "6b7d847937f1eaef7c1658b72f0eeece2888018653a42837b0da9a85d6e83c90",
+    "successors/continuous-power-v1/diagnose.py": "3e776d5f411e1cc7b7615a892e1d598b14547f359ec3221091e5818524e2cb90",
+    "successors/continuous-power-v1/tests/test_power_envelope.py": "8d9dc069170c5e232747cb37f0722465bbf496b774fb891b025fad8f96763e3d",
+    "successors/continuous-power-v1/results/counterexample.json": "56714233cc9cc68940d88a7fce00fc17b7ebcf69d125c1ae198eca55b9f925c0",
+    "experiments/main-freeze.json": "b161595d4a2ca67efd0674027274c620cdd51881d0dbcd710620b61c8c7030c2",
+    "results/main/study.json.gz": "fb0b74508ac8cff315f57dd234eac9d8df71270ad5a601e1968d07776ce412f5",
+    "results/pilot/source.tar.gz": "e57fb73531cf4b768e38f4c1e7d5d4d56213584757d66efe2740f8f20daf154e"
+  },
+  "checks": {
+    "successor_unit_tests": {
+      "status": "PASS",
+      "tests": 13,
+      "command": "PYTHONPATH=src:successors/continuous-power-v1 python3.12 -B -m unittest discover -s successors/continuous-power-v1/tests"
+    },
+    "legacy_unit_tests": {
+      "status": "PASS",
+      "tests": 19,
+      "command": "PYTHONPATH=src python3.12 -B -m unittest discover -s tests/unit"
+    },
+    "main_freeze": {
+      "status": "PASS",
+      "entries": 14,
+      "exact_scientific_file_set": true
+    },
+    "main_exact_replay": {
+      "status": "PASS",
+      "scenarios": 162,
+      "candidate_evaluations": 7776,
+      "scheduled_outcomes": 5184,
+      "selected_design_refinements": 430,
+      "synthetic_worlds": 18
+    },
+    "original_pilot_exact_replay": {
+      "status": "PASS",
+      "source": "results/pilot/source.tar.gz",
+      "temporary_export_removed": true,
+      "scenarios": 12,
+      "candidate_evaluations": 576,
+      "scheduled_outcomes": 384,
+      "selected_design_refinements": 36,
+      "synthetic_worlds": 3
+    },
+    "legacy_independent_verifier": {
+      "status": "PASS",
+      "candidate_evaluations": 7776,
+      "scheduled_outcomes": 5184,
+      "decimal_intervals": 1012824,
+      "maximum_normalized_mass_residual": 1.6868242160484454e-16,
+      "maximum_normalized_energy_residual": 1.4405179163397994e-15
+    },
+    "counterexample": {
+      "status": "PASS",
+      "runs": 4,
+      "step_s": 4.932873668387881,
+      "legacy_sampled_peak_W": 230.69097598562007,
+      "analytic_peak_W": 235.16386472202413,
+      "declared_maximum_W": 232.9274203538221,
+      "legacy_status": "feasible",
+      "screened_status": "infeasible",
+      "all_step_sizes_same_analytic_peak": true
+    }
+  },
+  "initial_diagnostic": {
+    "command": "check_freeze('pilot') against current source",
+    "status": "REJECTED",
+    "error": "ValueError: frozen input changed: scripts/study.py",
+    "explanation": "The documented historical pilot predates deterministic storage compression. Current main source is not its source binding.",
+    "resolution": "Original pilot source and its uncompressed outcomes were replayed from the retained 14-member source archive; no freeze was edited."
+  },
+  "proof_limits": [
+    "No corrected optimizer selection/frontier or historical outcome rewrite",
+    "Energy and mass are unchanged legacy ledgers",
+    "Lumped climb and warmup have no modeled instantaneous power shape",
+    "No empirical aircraft, material, propeller, flight or operating qualification",
+    "No fresh installation, hosted CI or publication"
+  ],
+  "environment": "Existing Python 3.12; no dependency/environment installation, provider or purchased spend"
+}

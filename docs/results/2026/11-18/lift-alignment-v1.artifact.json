@@ -1,0 +1,39 @@
+{
+  "artifact_id": "ae01-lift-aligned-attitude-v1",
+  "artifact_type": "LiftAlignedAttitudeCompositionAudit",
+  "evidence_class": "derived",
+  "limitations": [
+    "Force-aligned prescribed attitude only,under explicit forward-left-up and +body-z lift assumptions;no identified physical aircraft alignment or solved control/tracking problem.",
+    "The old prescribed-attitude calculations remain valid for their stated arbitrary orientation. Its composition with +body-z lift is what fails at nonzero bank;old source and first outcomes remain immutable.",
+    "Corrected x/y vector signs and invariant scalar ledgers follow from C=diag(-1,-1,1),constant diagonal inertia and the fixed source heading rule. No new integration of inherited work or independent confirmation.",
+    "Analytic force identities hold continuously in the declared model. Finite numerical probes are controls,not formal proofs,physical error bounds or continuous capacity qualification.",
+    "Sampled moment/power maxima remain sampled. Actuator electrical energy stays null;no addition to source propulsion energy or whole-mission reranking.",
+    "No angle-of-attack/lift law,aerodynamic/rotor moment,actuator allocation,inertia identification,stability,flexibility or empirical calibration is supplied.",
+    "All reused cases are exposed;no new observation,holdout,physical flight,hardware action or operating authority follows.",
+    "No installation,dependency,environment,current copied source export,fresh-install proof,publication or recovered-laptop merge. Storage Guard remains binding.",
+    "FND validates structure/integrity,not actual aerodynamic alignment,actuator performance or flight authority."
+  ],
+  "payload_path": "successors/lift-aligned-attitude-v1/results/independent.json",
+  "payload_schema": "ae01/lift-aligned-attitude-audit/1.0.0",
+  "payload_sha256": "9b07a3b65c5809235170c2df0a885003b098e375ad7c2107d8a4604c7fdb4321",
+  "producer_version": "1.0.0",
+  "project_id": "AE-01",
+  "provenance": {
+    "created_at": "2026-11-18T09:53:30.235251+00:00",
+    "parent_artifact_ids": [
+      "ae01-attitude-inertia-v1"
+    ],
+    "producer_revision": "sha256:a12a2617d95fae2cde30528ba40bb9038d79fcc6c633daf38c7c9bc2fe4403dd",
+    "source_refs": [
+      "urn:sha256:9e799a5b99e512b5efd9db7e86637460521b6e5d4b494bc61039aa03a468cf84",
+      "urn:sha256:a06cf8e21d8f5b8664b888ce5fc828f4a579a43b04dd618a331cbf7220547f12"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "angular_rate": "rad/s",
+    "force": "N",
+    "moment": "N m",
+    "work": "J"
+  }
+}

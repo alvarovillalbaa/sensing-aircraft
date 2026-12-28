@@ -1,0 +1,91 @@
+{
+  "checks": [
+    {
+      "denied": true,
+      "mutation": "scheduled_row_removed",
+      "structured_errors": [
+        "complete denominator"
+      ]
+    },
+    {
+      "denied": true,
+      "mutation": "source_digest_forged",
+      "structured_errors": [
+        "design00-R35/0.15/compact:ordered bound input"
+      ]
+    },
+    {
+      "denied": true,
+      "mutation": "case_identity_forged",
+      "structured_errors": [
+        "design00-R35/0.15/compact:ordered bound input"
+      ]
+    },
+    {
+      "denied": true,
+      "mutation": "profile_identity_forged",
+      "structured_errors": [
+        "design00-R35/0.15/compact:ordered bound input"
+      ]
+    },
+    {
+      "denied": true,
+      "mutation": "source_exclusion_promoted",
+      "structured_errors": [
+        "design00-R15/0.15/compact:source exclusion"
+      ]
+    },
+    {
+      "denied": true,
+      "mutation": "acceleration_identity_forged",
+      "structured_errors": [
+        "design00-R35/0.15/compact:ordered bound input"
+      ]
+    },
+    {
+      "denied": true,
+      "mutation": "inertia_assignment_forged",
+      "structured_errors": [
+        "design00-R35/0.15/compact:inertia binding"
+      ]
+    },
+    {
+      "denied": true,
+      "mutation": "electrical_energy_invented",
+      "structured_errors": [
+        "design00-R35/0.15/compact:null electrical port"
+      ]
+    },
+    {
+      "denied": true,
+      "mutation": "identified_electrical_port_promoted",
+      "structured_errors": [
+        "report interpretation"
+      ]
+    },
+    {
+      "denied": true,
+      "mutation": "physical_validation_promoted",
+      "structured_errors": [
+        "report interpretation"
+      ]
+    },
+    {
+      "denied": true,
+      "mutation": "parent_propulsion_modified",
+      "structured_errors": [
+        "design00-R35/0.15/compact:null electrical port"
+      ]
+    },
+    {
+      "denied": true,
+      "mutation": "flight_authority_promoted",
+      "structured_errors": [
+        "report interpretation"
+      ]
+    }
+  ],
+  "negative_payloads": 12,
+  "scope": "Complete576-row source identity,inertia assignment and evidence/energy-port interpretation admission. Dynamics/variation controls disabled only for these structural negatives;full first audit includes them. No input-provider narrowing,source mutation or expected-report cache.",
+  "status": "PASS"
+}

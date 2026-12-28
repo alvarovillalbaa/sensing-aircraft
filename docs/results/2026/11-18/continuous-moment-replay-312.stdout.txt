@@ -1,0 +1,17 @@
+{"jobs_completed": 64, "scheduled": 1072}
+{"jobs_completed": 128, "scheduled": 1072}
+{"jobs_completed": 192, "scheduled": 1072}
+{"jobs_completed": 256, "scheduled": 1072}
+{"jobs_completed": 320, "scheduled": 1072}
+{"jobs_completed": 384, "scheduled": 1072}
+{"jobs_completed": 448, "scheduled": 1072}
+{"jobs_completed": 512, "scheduled": 1072}
+{"jobs_completed": 576, "scheduled": 1072}
+{"jobs_completed": 640, "scheduled": 1072}
+{"jobs_completed": 704, "scheduled": 1072}
+{"jobs_completed": 768, "scheduled": 1072}
+{"jobs_completed": 832, "scheduled": 1072}
+{"jobs_completed": 896, "scheduled": 1072}
+{"jobs_completed": 960, "scheduled": 1072}
+{"jobs_completed": 1024, "scheduled": 1072}
+{"status": "PASS", "file": "study.json", "sha256": "f16f6c8beef49828c2ad6b549f525ff575751f1950df8dd5eec09abec9d48600", "bytes": 3791604}

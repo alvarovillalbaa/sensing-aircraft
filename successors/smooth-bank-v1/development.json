@@ -1,0 +1,16 @@
+{
+  "version": "ae01/smooth-bank/1.0.0",
+  "stage": "preseal artificial controls only",
+  "unit_controls_per_runtime": 26,
+  "runtimes": ["Python3.12.14", "Python3.11.16"],
+  "unit_failures_observed": 0,
+  "registered_288_row_study_evaluated_before_seal": false,
+  "preseal_changes": [
+    "Implemented monotone quintic bank transitions, exact rational extrema admission and independent alternate-basis RK4.",
+    "Preserved the full source matrix and explicit source exclusions; fixed the parent denominator guard before first unit execution.",
+    "Kept source aircraft, speeds, spacings, bank rate, family and numerical tolerances matched to prior work where applicable. Added explicit energy quadrature refinement and two authored acceleration caps."
+  ],
+  "physical_data_or_holdout_added": false,
+  "installations_or_new_environments": 0,
+  "current_source_export_and_fresh_install": "not executed; Storage Guard fails"
+}

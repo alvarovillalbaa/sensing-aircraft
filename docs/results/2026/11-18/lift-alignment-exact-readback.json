@@ -1,0 +1,11 @@
+{
+  "CSV_cells_matched": 76608,
+  "CSV_rows": 4608,
+  "exact_rational_predicates": 34789,
+  "held_bank_sign_changes": 384,
+  "inherited_scalar_packets": 4488,
+  "phase_rows": 4032,
+  "physical_uncertainty_or_continuous_capacity_bounds": false,
+  "scalar_work_reintegrated": false,
+  "status": "PASS"
+}

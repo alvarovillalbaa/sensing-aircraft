@@ -1,0 +1,31 @@
+{
+  "artifact_bytes": 1697,
+  "artifact_sha256": "5eb2a13fbfdbeeefc052e3a6749b96fecfecac80b359bd1cf1d5b415de4d17f7",
+  "base3_11_optional_FND_not_executed": true,
+  "payload_sha256": "7c2b9f175595bfe5dc9c48050cfd7d27d000ac8dd0c03a1bb003c367e6e761a8",
+  "physical_validation": false,
+  "recorded_at": "2026-11-17T09:30:09.147841+00:00",
+  "runtime": "existing Python3.12.14 validator environment; no installs",
+  "schema": "ae01-banked-connector-FND-v1.0.1",
+  "status": "PASS_ENVELOPE_ONLY",
+  "tamper_denials": [
+    {
+      "codes": [
+        "payload.digest"
+      ],
+      "field": "payload_sha256"
+    },
+    {
+      "codes": [
+        "path.unauthorized"
+      ],
+      "field": "payload_path"
+    },
+    {
+      "codes": [
+        "schema.enum"
+      ],
+      "field": "evidence_class"
+    }
+  ]
+}

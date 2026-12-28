@@ -1,0 +1,18 @@
+{
+  "version": "ae01/attitude-inertia/1.0.0",
+  "stage": "preseal artificial controls only",
+  "unit_controls_per_runtime": 29,
+  "runtimes": ["Python3.12.14", "Python3.11.16"],
+  "observed_runs": "The initial28-control suite passed on3.12. An additional large-bank work/refinement control then passed with the29-control suite on both runtimes.",
+  "unit_failures_observed": 0,
+  "registered_576_row_study_evaluated_before_seal": false,
+  "preseal_changes": [
+    "Separated net body moment from an unidentified actuator/electrical port.",
+    "Added independent matrix angular-momentum differentiation, alternate-basis kinetic-energy variation and an exact roll-only primitive.",
+    "Retained sampled maxima as sampled quantities and kept signed,positive and negative work separate.",
+    "Added explicit connector power/energy aggregation and large-bank artificial controls before seal."
+  ],
+  "new_observations_or_holdout": false,
+  "new_environments_or_dependencies": 0,
+  "current_source_export_and_fresh_install": "not executed; Storage Guard fails"
+}

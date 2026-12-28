@@ -1,0 +1,42 @@
+{
+  "version": "ae01/attitude-inertia/1.0.0",
+  "status": "predeclared_exploratory_protocol",
+  "question": "What resultant moments and signed/positive/negative rotational work follow from prescribed smooth-bank attitude under explicit hypothetical diagonal inertia?",
+  "parent_rows": 288,
+  "inertia_profiles": [
+    {"id": "compact", "squared_radii_m2": ["0.02", "0.07", "0.08"]},
+    {"id": "spanwise", "squared_radii_m2": ["0.12", "0.03", "0.14"]}
+  ],
+  "scheduled_rows": 576,
+  "scheduled_admitted_histories": 456,
+  "source_excluded_slots": 120,
+  "orientation": "Active body-to-inertial Rz(heading)*Rx(bank),zero pitch,principal body axes about center of mass.",
+  "primary_Simpson_subintervals": [512, 1024],
+  "independent_energy_variation_subintervals": [1024, 2048],
+  "independent_frame_nodes_per_phase": 9,
+  "gates": {
+    "frame_angular_rate_rad_s": 1e-12,
+    "frame_angular_acceleration_rad_s2": 1e-12,
+    "frame_moment_Nm": 1e-11,
+    "frame_kinetic_energy_J": 1e-12,
+    "instantaneous_power_identity_W": 1e-12,
+    "signed_phase_work_J": 1e-8,
+    "signed_connector_work_J": 1e-7,
+    "positive_negative_work_refinement_J": 1e-5,
+    "independent_work_variation_J": 1e-5,
+    "independent_connector_work_variation_J": 1e-4
+  },
+  "maximum_report_bytes": 16777216,
+  "case_selection": "All288 pinned smooth-bank rows in original order under both exact authored inertia profiles. Source cases,paths,exclusions and exposures unchanged. No new fit,measurement or holdout.",
+  "limits": [
+    "Prescribed rigid-body attitude about center of mass,not a solved controlled flight,stability result or feasible actuator trajectory.",
+    "Both inertia distributions are authored sensitivities scaling the hypothetical source mass,not identified aircraft inertias,physical uncertainty intervals or material qualification.",
+    "Net external moment includes inertial and gyroscopic contributions. It is not assigned to any control surface,propeller,motor or other actuator.",
+    "Signed rotational work,positive work and negative work are distinct. Zero signed work does not imply zero electrical or positive mechanical work.",
+    "Actuator electrical energy remains null. No unqualified addition to the parent's quasi-steady bus ledger or whole-mission reoptimization is allowed.",
+    "Finite-grid moment/power maxima are sampled lower estimates of continuous maxima,not capacity bounds. Simpson/variation and frame agreement are numerical controls,not formal enclosures or empirical validation.",
+    "No aerodynamic moment,damping,rotor spin momentum,off-diagonal inertia,flexibility,control allocation,servo mechanism or energy recovery model is identified.",
+    "All source cases and earlier failures are exposed and immutable;no new observation,holdout,physical calibration,flight or operating authority follows.",
+    "No installation,dependency,environment,current copied source export,fresh-install proof,publication or recovered-laptop merge. Storage Guard remains binding."
+  ]
+}

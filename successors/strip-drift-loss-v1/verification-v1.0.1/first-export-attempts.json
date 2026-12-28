@@ -1,0 +1,9 @@
+{
+  "scientific_freeze_sha256": "6408d8f179498bd4ddf661d76f66cc3f2b5111ad4c096f49f4b911ed2510b0d2",
+  "scientific_capture_sha256": "e6295dbf2b5b5f98c165ab375f0941ae999fa62c9fa3177e58eb26534c3341a4",
+  "attempts": [
+    {"result": "logical_size_refusal", "logical_limit_mib": 28, "stage_created": false},
+    {"result": "audit_subprocess_timeout", "audit_timeout_s": 600, "logical_limit_mib": 36,
+     "byte_identical_replay": "PASS", "audit_result_emitted": false}
+  ]
+}

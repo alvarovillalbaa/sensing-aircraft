@@ -1,0 +1,159 @@
+{
+  "AE01_registry_preserves_other_fields_and_evidence": true,
+  "Markdown_targets_checked_before_owner_receipt": 142,
+  "git_diff_checks": [
+    {
+      "exit_code": 0,
+      "repository": "research-contracts",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "decision-runtime",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "solar-capture",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "storage-density",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "energy-orchestration",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "thermal-efficiency",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "demand-flexibility",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "sensing-aircraft",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "civilian-air-taxi",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "propulsion-architectures",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "drone-coordination",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "propulsion-durability",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "coupled-flight-validation",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "reflight-inspection",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "propellant-management",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "evaluation-lab",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "factuality-uncertainty",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "data-feedback",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "objectives-oversight",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "context-memory",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "photonic-agents",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "nanochat",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "low-level-code-exploration",
+      "stderr": "",
+      "stdout": ""
+    },
+    {
+      "exit_code": 0,
+      "repository": "distilroberta-finetuned-financial-news-sentiment-analysis",
+      "stderr": "",
+      "stdout": ""
+    }
+  ],
+  "navigation_edits": [
+    "README.md",
+    "research-workspace.json",
+    "sensing-aircraft/README.md"
+  ],
+  "one_pending_target": "sensing-aircraft/docs/results/2026/11-18/continuous-moment-verification.json",
+  "prior_raw_bindings": 2843,
+  "prior_raw_bindings_unchanged": 2840,
+  "status": "PASS"
+}

@@ -1,0 +1,16 @@
+{
+  "study": "ae01/strip-drift-loss/1.0.0",
+  "shared_offset_receipt_sha256": "bb04d2fd17bcc9cdca90e61e7704f64b030ed7198edd1dcda98e9e791e413243",
+  "slope_tokens": ["0", "1/10", "9/50", "11/50"],
+  "step_fractions_of_maximum": ["0", "1/4", "1/2", "1"],
+  "maximum_missing_passes": [0, 1, 2],
+  "primary_slope": "1/10",
+  "primary_card": "large",
+  "maximum_component_strips": 128,
+  "step_grid_mm": 1,
+  "cohort": "Keep all 36 inherited layout-camera pairs, all four slopes and all four modeled absolute cross-track radii. Keep the same terrain profile, overlap, camera roll and edge guarantees.",
+  "model": "A plan consists of sorted nominal centers and may repeat a lane. The offset of each scheduled pass remains inside the inherited absolute radius. The difference between offsets at consecutive scheduled indices is bounded by the selected drift. Up to the registered number of arbitrary captures can be missing. Missing capture indices remain in the drift clock. Every consecutive surviving pair must meet both overlap conditions and both map edges must remain covered.",
+  "primary": "Find the exact minimum scheduled pass count including redundancy. Check no-loss parity with the inherited shared-offset model whenever the pairwise sets match. Retain all domain refusals.",
+  "secondary": "For the 1 m absolute radius and 10 percent slope, find the largest whole-millimetre adjacent drift preserving the error-free minimum with the same loss allowance. Retain the next failing millimetre unless the entire bounded domain passes, or the boundary already fails at zero drift.",
+  "proof": "For k possible losses, the k+1 residue subsequences give lower bounds at index spacing k+1. Repeating each center k+1 times attains that bound. The audit checks the exact pairwise overlap at terrain-polygon breakpoints and that duplicates at every active center remain admissible."
+}

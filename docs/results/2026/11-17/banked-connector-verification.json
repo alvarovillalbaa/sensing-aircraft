@@ -1,0 +1,1096 @@
+{
+  "bound_file_bytes": 5761907,
+  "bound_file_count": 163,
+  "checks": {
+    "105_native_prior_files_hash_bytes_string_ns_unchanged": true,
+    "FND_envelopes": 1,
+    "FND_existing_3_12_only": true,
+    "FND_tamper_denials": 3,
+    "base3_11_FND_not_executed": true,
+    "both_versions18_sealed_scientific_files_hash_bytes_string_ns_unchanged": true,
+    "corrected_authored_tests_per_runtime": 11,
+    "eight_exact_report_replays_expected_original_failure_and_corrected_success": true,
+    "git_diff_check_exit": 0,
+    "native_independent_intervals": 1012824,
+    "native_tests": 19,
+    "new_Python_AST": 8,
+    "new_text_whitespace_files": 44,
+    "observed_runtimes": [
+      "3.12.14",
+      "3.11.16"
+    ],
+    "original14_files_hash_bytes_string_ns_unchanged": true,
+    "original_authored_tests_per_runtime": 10,
+    "replay28_files_hash_bytes_string_ns_unchanged": true,
+    "strict_new_JSON_files": 31
+  },
+  "classification": "Corrective replay of exposed synthetic conditions; no independent new measured confirmation.",
+  "correction": {
+    "all_numerical_tolerances_unchanged": true,
+    "independent_scientific_checker_byte_identical": true,
+    "original_max_micro_hold_s": 9.717667399384679e-16,
+    "original_source_and_first_outputs_overwritten": false,
+    "quadrature_bisection_budgets_unchanged": true,
+    "source_inputs_byte_identical": true,
+    "triangular_hold_exact_zero": true
+  },
+  "counts": {
+    "families": {
+      "right-left-left-right-loop": 106,
+      "two-left-turns-with-straight": 8
+    },
+    "source_negative_is_universal_no_path": false,
+    "source_not_admitted": 30,
+    "source_slots": 144,
+    "verified_paths": 114
+  },
+  "descriptive_model_comparison": {
+    "energy_ratio_range": [
+      1.0156287356116922,
+      2.3983639103847465
+    ],
+    "global_optimality_or_unavoidable_penalty": false,
+    "length_ratio_range": [
+      1.077146912244612,
+      2.49589285827146
+    ]
+  },
+  "file_key_base": "RESEARCH workspace",
+  "file_records": {
+    "research-contracts/src/research_contracts/__init__.py": {
+      "bytes": 224,
+      "mtime_ns": "1793224985311595463",
+      "sha256": "bc1a9cf71ab0503b2932fd316280877e982161b54762091266c8cb7a3951a89a"
+    },
+    "research-contracts/src/research_contracts/__main__.py": {
+      "bytes": 48,
+      "mtime_ns": "1793224985352357477",
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+    },
+    "research-contracts/src/research_contracts/cli.py": {
+      "bytes": 3088,
+      "mtime_ns": "1793225139404070866",
+      "sha256": "dc0bea44f6537735a8bfdd564c674736609a212d3ccc16e2633650b9bc912a07"
+    },
+    "research-contracts/src/research_contracts/schemas/artifact.schema.json": {
+      "bytes": 1754,
+      "mtime_ns": "1793224855785664445",
+      "sha256": "529222f78c2e1d3d7ad97aac744f76381a9936810ad8e61789c09ee7b9e12986"
+    },
+    "research-contracts/src/research_contracts/schemas/common.schema.json": {
+      "bytes": 3991,
+      "mtime_ns": "1793224855785928489",
+      "sha256": "b075858254a8a19207b18a48d5c6879a8b779a39eaf5aa52d0c550dd7005985b"
+    },
+    "research-contracts/src/research_contracts/schemas/dataset.schema.json": {
+      "bytes": 4038,
+      "mtime_ns": "1793224855786359993",
+      "sha256": "f60816219ef12fab43da9af1baf555f04b0e387e00efd404a54f13ddfd0dd197"
+    },
+    "research-contracts/src/research_contracts/schemas/decision-request.schema.json": {
+      "bytes": 3194,
+      "mtime_ns": "1793224855786658995",
+      "sha256": "9e6219d64b237e3bfe29ae849554c0be64c38fc3c4cc9f655bebed8c8e31392c"
+    },
+    "research-contracts/src/research_contracts/schemas/decision-response.schema.json": {
+      "bytes": 3564,
+      "mtime_ns": "1793224855786954289",
+      "sha256": "bdfcccc1ae3450f0edd341453d02df5a52a7d7a9f586655ec9cb8f80a3da711e"
+    },
+    "research-contracts/src/research_contracts/schemas/experiment.schema.json": {
+      "bytes": 5266,
+      "mtime_ns": "1793224855787229375",
+      "sha256": "40e5e502f853bd038ccf568271bd5860fbef5d344e34414aa02a4da0542adc3f"
+    },
+    "research-contracts/src/research_contracts/schemas/result.schema.json": {
+      "bytes": 4802,
+      "mtime_ns": "1793224855787487294",
+      "sha256": "ea643f98d2f7012d2ea306d208ac071060fdae766673a7b75b50559c937ad51b"
+    },
+    "research-contracts/src/research_contracts/schemas/trace-event.schema.json": {
+      "bytes": 1917,
+      "mtime_ns": "1793224855787657712",
+      "sha256": "d47ad25bc6cdb82fcec7331c235b05fb8a1d5a8a2909c6b7e5734d61ef930436"
+    },
+    "research-contracts/src/research_contracts/validator.py": {
+      "bytes": 22380,
+      "mtime_ns": "1793225245095549201",
+      "sha256": "d4ea2e97d3104d800ae55299f56425086a97dd0418731ed63eeb6645edb7c8be"
+    },
+    "sensing-aircraft/.gitattributes": {
+      "bytes": 30,
+      "mtime_ns": "1793793379827076196",
+      "sha256": "59bfe193c712e66749ee7c9f055a429e3eebf544205ceadf7f8feefb5d886479"
+    },
+    "sensing-aircraft/.gitignore": {
+      "bytes": 55,
+      "mtime_ns": "1793793153520671353",
+      "sha256": "7f50ee64624532925cea0c0f2f4b96956666f83ce330605c0143629a0619049a"
+    },
+    "sensing-aircraft/AGENTS.md": {
+      "bytes": 739,
+      "mtime_ns": "1793793153487605862",
+      "sha256": "84f5e0b60bd8f15f1610ee712f652497b9de947707eaf5bff158ba529bd17c73"
+    },
+    "sensing-aircraft/README.md": {
+      "bytes": 3997,
+      "mtime_ns": "1794907975096250483",
+      "sha256": "7fdbaf08e472991c911280b960606e51f2ab70b64a0bb02f072a4dbf801e860a"
+    },
+    "sensing-aircraft/component_cards/catalog.json": {
+      "bytes": 8722,
+      "mtime_ns": "1793793369180643490",
+      "sha256": "ab8ff87af88916b1a42fa94eb758f172167ff4d5d2d2095fae53065c87f0fd0f"
+    },
+    "sensing-aircraft/docs/references/acceptance.md": {
+      "bytes": 3867,
+      "mtime_ns": "1793794180599493639",
+      "sha256": "798d802172fc68554a6dffcf807abbc770537be413b6c23aec8938502c325de2"
+    },
+    "sensing-aircraft/docs/references/model.md": {
+      "bytes": 6221,
+      "mtime_ns": "1794907975115832677",
+      "sha256": "94beefb7cd7aae9016e291e49550f89b7e28663568e16ac2718426adc08b2cd2"
+    },
+    "sensing-aircraft/docs/release-status.json": {
+      "bytes": 691,
+      "mtime_ns": "1793794480132578749",
+      "sha256": "560ad8f5c62e16df8960d9cdd2d3a52f1ca185568ad4aa74d596e34c81ba04db"
+    },
+    "sensing-aircraft/docs/results/2026/11-04/completion-audit.json": {
+      "bytes": 4512,
+      "mtime_ns": "1793794327541746013",
+      "sha256": "ad311859ab9921c4c08d327cd4b39bc542bd6c4eac4ada73a5d7082354a72bdf"
+    },
+    "sensing-aircraft/docs/results/2026/11-04/contracts.json": {
+      "bytes": 152,
+      "mtime_ns": "1793794181502036848",
+      "sha256": "391a12c32b203a09010ca40b6e9ba75406146d71a981c73949a7ff2400ef2661"
+    },
+    "sensing-aircraft/docs/results/2026/11-04/pilot-decision.json": {
+      "bytes": 1199,
+      "mtime_ns": "1793793591538907958",
+      "sha256": "f74b41ecaad6a19b2028ac80370aa8c036bcdb93de56c03e99055375837274fa"
+    },
+    "sensing-aircraft/docs/results/2026/11-04/pilot-storage.json": {
+      "bytes": 347,
+      "mtime_ns": "1793793516796787125",
+      "sha256": "a9b69500af26836367e5264963e701c437251157d6e5a0fc427e69caad007a23"
+    },
+    "sensing-aircraft/docs/results/2026/11-04/publication.json": {
+      "bytes": 1977,
+      "mtime_ns": "1793794480098323717",
+      "sha256": "e98feeb7435c63ca4f8fd5a74a12402e8f005c47dc2238f6ac21b9b86dc1a6e4"
+    },
+    "sensing-aircraft/docs/results/2026/11-04/source-export-attempt1.json": {
+      "bytes": 487,
+      "mtime_ns": "1793794105952459320",
+      "sha256": "9d39513df10c38ef688852d4c52896c9bac488f75afea61cdc093e4836a793fd"
+    },
+    "sensing-aircraft/docs/results/2026/11-04/source-export-attempt2.json": {
+      "bytes": 675,
+      "mtime_ns": "1793794180796054333",
+      "sha256": "383b39f37c59d05a1e9bcc1d1e69f1e44c207143c728fdba564e38199be1f6db"
+    },
+    "sensing-aircraft/docs/results/2026/11-04/source-export.json": {
+      "bytes": 8158,
+      "mtime_ns": "1793794191754548032",
+      "sha256": "74ec1c5dec9b223a8cd066ab55fd86ffce51e394134172d1cd7337a6dabd49fd"
+    },
+    "sensing-aircraft/docs/results/2026/11-04/verification.json": {
+      "bytes": 538,
+      "mtime_ns": "1793793967603675353",
+      "sha256": "bf0714651c0ed8e99450ecbf4bbc8dd71c70d90d0b43fd61358652ca3e8298ef"
+    },
+    "sensing-aircraft/docs/results/2026/11-17/banked-connector-authored-test-claim.json": {
+      "bytes": 104,
+      "mtime_ns": "1794906981150647789",
+      "sha256": "53b957ce94677091ae7135913d8f44176a081089dd8a7bb22e7aabe19a21a7d0"
+    },
+    "sensing-aircraft/docs/results/2026/11-17/banked-connector-development-v1.json": {
+      "bytes": 1361,
+      "mtime_ns": "1794906981752307431",
+      "sha256": "8694774103eddfd0b29d81ec4f31d8c5db5cb1683c071759d52270815e305dd8"
+    },
+    "sensing-aircraft/docs/results/2026/11-17/banked-connector-first-capture.json": {
+      "bytes": 4118,
+      "mtime_ns": "1794907268846050860",
+      "sha256": "4c50ec094872c29930f9ddcbc90d43f165932a2f7958ff4cceb77d446666e7a8"
+    },
+    "sensing-aircraft/docs/results/2026/11-17/banked-connector-native-baseline.json": {
+      "bytes": 22275,
+      "mtime_ns": "1794906152431112108",
+      "sha256": "b5743183fc3770e746dc3a251690e62a09dc1e9f361bdf04fc185f90d901efad"
+    },
+    "sensing-aircraft/docs/results/2026/11-17/banked-connector-original-preservation.json": {
+      "bytes": 2870,
+      "mtime_ns": "1794907442758607182",
+      "sha256": "62818e152324e3537f2316b9ca20434918c2d1bfd6675b9eaf8b7f64df4a0d86"
+    },
+    "sensing-aircraft/docs/results/2026/11-17/banked-connector-replay.json": {
+      "bytes": 182001,
+      "mtime_ns": "1794907666604254317",
+      "sha256": "0a1c3c6f6d39330b6e0d2bc5b95825abb1acf2aee45515891b6cbef0e0f7ebe0"
+    },
+    "sensing-aircraft/docs/results/2026/11-17/banked-connector-seal.json": {
+      "bytes": 1930,
+      "mtime_ns": "1794907221230993248",
+      "sha256": "648dd97f811db259745f583b5adf4e85509881d732c37712f1fd51ff93c753c8"
+    },
+    "sensing-aircraft/docs/results/2026/11-17/banked-connector-storage.json": {
+      "bytes": 814,
+      "mtime_ns": "1794908070332721731",
+      "sha256": "25b5e94bb80dfef17bcbe8f2c111ab168d1d6456128267cfe1ccf131f4b78d3c"
+    },
+    "sensing-aircraft/docs/results/2026/11-17/banked-connector-v1-diagnosis.json": {
+      "bytes": 19839,
+      "mtime_ns": "1794907380098010265",
+      "sha256": "4effefacdbde4567ed2a699c69b1b5bb124265c50498aaa5fdb52e34f23fe920"
+    },
+    "sensing-aircraft/docs/results/2026/11-17/banked-connector-v1.0.1-development.json": {
+      "bytes": 1223,
+      "mtime_ns": "1794907486240599788",
+      "sha256": "09b6fa87fa034b85764156e802fb8bf28a10d2a5c5626a097ca52d7bb640ba68"
+    },
+    "sensing-aircraft/docs/results/2026/11-17/banked-connector-v1.0.1-findings.md": {
+      "bytes": 5376,
+      "mtime_ns": "1794907975067078049",
+      "sha256": "5ca2c1a7a3898c757ec3888358dac803b7527bbc71458e819a90810120343145"
+    },
+    "sensing-aircraft/docs/results/2026/11-17/banked-connector-v1.0.1-first-capture.json": {
+      "bytes": 793,
+      "mtime_ns": "1794907580366211071",
+      "sha256": "caec3df054ebc9d105a225b713387c5a95c3fb99e8a2248ba96862d4334d1bc9"
+    },
+    "sensing-aircraft/docs/results/2026/11-17/banked-connector-v1.0.1-fnd.json": {
+      "bytes": 805,
+      "mtime_ns": "1794907809148845250",
+      "sha256": "5aac598a11138005331b25cbb1ec57faf08ad7020a226e37b9de70ec41cdf0d0"
+    },
+    "sensing-aircraft/docs/results/2026/11-17/banked-connector-v1.0.1-seal.json": {
+      "bytes": 1841,
+      "mtime_ns": "1794907547908696966",
+      "sha256": "7c21fba7eb839c36522d8e8693d42a1a8c0b64a2b32532fef1099dab87531f9d"
+    },
+    "sensing-aircraft/docs/results/2026/11-17/banked-connector-v1.0.1-summary.json": {
+      "bytes": 79647,
+      "mtime_ns": "1794907747557585387",
+      "sha256": "cd5b625a9692febc6d0fc7fc27f2ef828535ffb7eec51a80c5fe1264ee4425e6"
+    },
+    "sensing-aircraft/docs/results/2026/11-17/coordinated-turn-development-v1.json": {
+      "bytes": 1075,
+      "mtime_ns": "1794904911495472840",
+      "sha256": "73f09b52182532c2e8a1245fe61695cbe4850427ad2f94b1587489122bfaf86b"
+    },
+    "sensing-aircraft/docs/results/2026/11-17/coordinated-turn-development-v2.json": {
+      "bytes": 1226,
+      "mtime_ns": "1794905038485797695",
+      "sha256": "9acca6d1463ff881fa1052b3548bdbf5123ad5a0e3d99266695af3c399207381"
+    },
+    "sensing-aircraft/docs/results/2026/11-17/coordinated-turn-first-capture.json": {
+      "bytes": 836,
+      "mtime_ns": "1794905114243676939",
+      "sha256": "cfad52959d7e241c159b82dab3c423cda5bda503766c9754dc3377001b144a61"
+    },
+    "sensing-aircraft/docs/results/2026/11-17/coordinated-turn-fnd.json": {
+      "bytes": 783,
+      "mtime_ns": "1794905252073327216",
+      "sha256": "6bd521f19587fa8fc997194e3673bd0bc31293f5eb43351e5f7035d456919e50"
+    },
+    "sensing-aircraft/docs/results/2026/11-17/coordinated-turn-native-baseline.json": {
+      "bytes": 16962,
+      "mtime_ns": "1794904476284965496",
+      "sha256": "9073b11a09aaed94508c26e082b3db90b136b4be10366e02e867dfe622e76670"
+    },
+    "sensing-aircraft/docs/results/2026/11-17/coordinated-turn-replay.json": {
+      "bytes": 27200,
+      "mtime_ns": "1794905191795567410",
+      "sha256": "a5592fd031554b8bae382cf3ec2caf9105b29e470a72809c5d4e2a314ac5907d"
+    },
+    "sensing-aircraft/docs/results/2026/11-17/coordinated-turn-seal.json": {
+      "bytes": 1643,
+      "mtime_ns": "1794905088739458975",
+      "sha256": "673b9ccb3d05707d42dd8c06e917c1e6af9cf3cd415a44fb141f328a5ec5969f"
+    },
+    "sensing-aircraft/docs/results/2026/11-17/coordinated-turn-summary-v2.json": {
+      "bytes": 256059,
+      "mtime_ns": "1794905251719048784",
+      "sha256": "de2ae1575938593aae15e76a5dda6b08e83e352166f00230e5e21f4b079bd50d"
+    },
+    "sensing-aircraft/docs/results/2026/11-17/coordinated-turn-summary.json": {
+      "bytes": 260838,
+      "mtime_ns": "1794905191807650805",
+      "sha256": "9559524d90cf31ad78340bba99b04b2baf08271969cc3eaade0cb20e991dc38c"
+    },
+    "sensing-aircraft/docs/results/2026/11-17/coordinated-turn-v1-findings.md": {
+      "bytes": 5406,
+      "mtime_ns": "1794905346971551104",
+      "sha256": "a920eaf9b36f8baa84f59863edd9a35ced6d783ac6ef243f64027d00e1eaa9b7"
+    },
+    "sensing-aircraft/docs/results/2026/11-17/coordinated-turn-verification.json": {
+      "bytes": 44622,
+      "mtime_ns": "1794905475368559850",
+      "sha256": "8a4c109269093a43943eddf2614fa784eeb9fa9e4b9f56517238295e44a8c6ec"
+    },
+    "sensing-aircraft/docs/sources/01-research-method.md": {
+      "bytes": 11433,
+      "mtime_ns": "1793793369179632501",
+      "sha256": "4b81599ed7548e9200e8efd3319737c00a8a6ad8f9478b28cfb0787c1cd59d8e"
+    },
+    "sensing-aircraft/docs/sources/03-execution-plan.md": {
+      "bytes": 7020,
+      "mtime_ns": "1793793369180023721",
+      "sha256": "53847ec5dfab0ce285f18b45ec6d4ddf0dfa150ff4a448a9abf910d7a1d08945"
+    },
+    "sensing-aircraft/docs/sources/AE-01-sensing-aircraft.md": {
+      "bytes": 11592,
+      "mtime_ns": "1793793369178839853",
+      "sha256": "3feae1dc2521ec350d18c6154763881edd442b7a8c6510a5ef441fb6f9cb6693"
+    },
+    "sensing-aircraft/docs/sources/provenance.json": {
+      "bytes": 1307,
+      "mtime_ns": "1793793369185889814",
+      "sha256": "49345f2136d225b1af6cf837df670132cb18b4bd79bb53f3d5d41287fa02ef42"
+    },
+    "sensing-aircraft/environment.json": {
+      "bytes": 209,
+      "mtime_ns": "1793793369184894826",
+      "sha256": "5afe6b3d89a25dda1f348bf0db89a5b45fc8e222b4976dfaa4a17c92962c9539"
+    },
+    "sensing-aircraft/examples/evaluate.json": {
+      "bytes": 12659,
+      "mtime_ns": "1793793369182221079",
+      "sha256": "2dd8913a07a2814945352be4e61552e48c4393f78c75d673cd3dfecb85e1c856"
+    },
+    "sensing-aircraft/examples/optimize.json": {
+      "bytes": 12490,
+      "mtime_ns": "1793793369181476640",
+      "sha256": "eb175ec1926daa3fe63dc874da7bc065da5c7d4182b28f29cabee0128dc1daf4"
+    },
+    "sensing-aircraft/examples/trajectory.json": {
+      "bytes": 41404,
+      "mtime_ns": "1793793369184452646",
+      "sha256": "4df518f5a523f84581ac65b229ab9e1002ef682f4c870ac454a134e324dc8bde"
+    },
+    "sensing-aircraft/examples/vehicle-mission-cards.json": {
+      "bytes": 91438,
+      "mtime_ns": "1793794181186487763",
+      "sha256": "6f68b816c6507cc4dd0f39840ea840a830d91b60b6f00e8ace0b70683ae8645e"
+    },
+    "sensing-aircraft/experiments/main-freeze.json": {
+      "bytes": 1573,
+      "mtime_ns": "1793793781290605405",
+      "sha256": "b161595d4a2ca67efd0674027274c620cdd51881d0dbcd710620b61c8c7030c2"
+    },
+    "sensing-aircraft/experiments/main-protocol.json": {
+      "bytes": 3272,
+      "mtime_ns": "1793793780861433345",
+      "sha256": "15e4bac272f1aabb63bbb61f66a9441b9bb1b6b900294d9132ba2a457251d508"
+    },
+    "sensing-aircraft/experiments/pilot-freeze.json": {
+      "bytes": 1291,
+      "mtime_ns": "1793793380102444790",
+      "sha256": "54f2d326c814d88c4e885cb2112650c8abdccfa41cb0a260d192b69aa1f401b6"
+    },
+    "sensing-aircraft/experiments/pilot-protocol.json": {
+      "bytes": 807,
+      "mtime_ns": "1793793369185140958",
+      "sha256": "1563865870bc7bfb98a41dba92a9504f953aba8535e04176d504ddf5ad3f754e"
+    },
+    "sensing-aircraft/missions/main.json.gz": {
+      "bytes": 5560,
+      "mtime_ns": "1793793709587313476",
+      "sha256": "ab70fb81af0ed6936c122dc0e1d6533cf24acc8fb71efeb609c245169fa4283f"
+    },
+    "sensing-aircraft/missions/pilot.json.gz": {
+      "bytes": 1062,
+      "mtime_ns": "1793793709566045486",
+      "sha256": "209d05fbaeac79437848fa3e7f25ea967a7a7bacd9971f24497565abb25e7bc6"
+    },
+    "sensing-aircraft/pyproject.toml": {
+      "bytes": 396,
+      "mtime_ns": "1793793153550975804",
+      "sha256": "3cf56c552b86304f817f2f7851e1251ba6c2c1c6f6182dabce2f1695b7525dc2"
+    },
+    "sensing-aircraft/reports/main/analysis.json": {
+      "bytes": 5300,
+      "mtime_ns": "1793793816388045875",
+      "sha256": "9552a70b05b2d8cc13c617adfe4a9dc894a20970ad1d08d19c601fb2abee53ca"
+    },
+    "sensing-aircraft/reports/main/comparison.csv": {
+      "bytes": 624265,
+      "mtime_ns": "1793793816388329754",
+      "sha256": "c9c9330360ff094ffd2c3757b709c9d0ace33c39850db2e303ec6835ed5428eb"
+    },
+    "sensing-aircraft/reports/main/distributions.json": {
+      "bytes": 17743,
+      "mtime_ns": "1793793966944471508",
+      "sha256": "1f864a2211295213727894b72725990c706a7099acc9b3eca138649199b18cee"
+    },
+    "sensing-aircraft/reports/main/frontier.csv": {
+      "bytes": 26647,
+      "mtime_ns": "1793793816389137808",
+      "sha256": "de33958fe89db533474656c9d5c8221e8fc1d91ca5d57aa36fbb1cb0e077ba34"
+    },
+    "sensing-aircraft/reports/main/frontier.svg": {
+      "bytes": 18716,
+      "mtime_ns": "1793793816389334311",
+      "sha256": "dc6406e09af93261ba7498316cf8e5511f7d01f97c5e20955860fa25ad96a442"
+    },
+    "sensing-aircraft/reports/main/sensitivity.svg": {
+      "bytes": 723,
+      "mtime_ns": "1793793816389522731",
+      "sha256": "3f2f242c2a38f95e401e71efecb267274aa676f0c6be409440cf53ba0db0d535"
+    },
+    "sensing-aircraft/reports/pilot/analysis.json": {
+      "bytes": 4722,
+      "mtime_ns": "1793793781029550982",
+      "sha256": "5e701fc46beb5791b48960b8d584b1e76c4230ec7bb7c451eaf41897dc41014a"
+    },
+    "sensing-aircraft/reports/pilot/comparison.csv": {
+      "bytes": 43289,
+      "mtime_ns": "1793793781029887945",
+      "sha256": "4b0a0bd5dbbd67983aa015e5551c4dd2215a3f32839ce12e911b9c0ef0ba5a46"
+    },
+    "sensing-aircraft/reports/pilot/frontier.csv": {
+      "bytes": 1866,
+      "mtime_ns": "1793793781030335452",
+      "sha256": "f920e4e44dbb8be2c5b9a934733fab0eae5bf4f74417137a98bb66600c2c5906"
+    },
+    "sensing-aircraft/reports/pilot/frontier.svg": {
+      "bytes": 1916,
+      "mtime_ns": "1793793781030506871",
+      "sha256": "4e4bf0e5adcab44fbeb535e30f99ad6c0175b30046416786c0aa4718e518bcc1"
+    },
+    "sensing-aircraft/reports/pilot/sensitivity.svg": {
+      "bytes": 723,
+      "mtime_ns": "1793793781030675082",
+      "sha256": "0004f9c9e66bb6ce1504e55298ac967412f1ebe438f870c6267212dca3c5545f"
+    },
+    "sensing-aircraft/reports/thesis.md": {
+      "bytes": 9104,
+      "mtime_ns": "1793794180568901091",
+      "sha256": "97d515a112eeac9c3af369a5ff3f7a3b23039e485b15781c0644fff7d8369be1"
+    },
+    "sensing-aircraft/results/contracts/analysis.artifact.json": {
+      "bytes": 1084,
+      "mtime_ns": "1793794181187657323",
+      "sha256": "e38870e5c9e270477c925c18433f3250ff643881bf8da99b8ed6c89cf6700888"
+    },
+    "sensing-aircraft/results/contracts/bundle.json": {
+      "bytes": 19644,
+      "mtime_ns": "1793794181189896607",
+      "sha256": "2ac1d7a8a3daa7f6499b7906c47174ffd4aeedaff73ef8c90affc18822fcac44"
+    },
+    "sensing-aircraft/results/contracts/catalog.artifact.json": {
+      "bytes": 1083,
+      "mtime_ns": "1793794181187268358",
+      "sha256": "22a0d1fd5fd1c0913135baf93f3f5ecd608bd891326dfed1774a32e265355e04"
+    },
+    "sensing-aircraft/results/contracts/dataset.json": {
+      "bytes": 7186,
+      "mtime_ns": "1793794181188245998",
+      "sha256": "9cf19e847be611299410947dbf500a468d4beb9967545938dc2b6714bbbd82df"
+    },
+    "sensing-aircraft/results/contracts/experiment.json": {
+      "bytes": 9852,
+      "mtime_ns": "1793794181188648879",
+      "sha256": "d9a95854ad7f2901cbb06678324c18719859d3a652d4bb16d64059c3df8db20a"
+    },
+    "sensing-aircraft/results/contracts/fixed.result.json": {
+      "bytes": 1268,
+      "mtime_ns": "1793794181188907800",
+      "sha256": "aea6c4120fe635233add1f048aca012bcd071ad163c1fef4309082f6d33c03fd"
+    },
+    "sensing-aircraft/results/contracts/joint.result.json": {
+      "bytes": 1196,
+      "mtime_ns": "1793794181189457142",
+      "sha256": "15d555f447f68fd43ad498942af97f36774e789ec3e966fa5b7614f8dbcdfe56"
+    },
+    "sensing-aircraft/results/contracts/missions-main.artifact.json": {
+      "bytes": 1093,
+      "mtime_ns": "1793794181187003521",
+      "sha256": "131a670a41ccff5f929615eae601cdbbcf996a743d2d9dc9bd976fd4e7f99080"
+    },
+    "sensing-aircraft/results/contracts/sequential.result.json": {
+      "bytes": 1276,
+      "mtime_ns": "1793794181189266722",
+      "sha256": "ba253c159b5cf88b80aacdeb669007e635ea75d13556ffcf794218485a62a979"
+    },
+    "sensing-aircraft/results/contracts/study.artifact.json": {
+      "bytes": 1075,
+      "mtime_ns": "1793794181187471820",
+      "sha256": "a41250d5208b2ace3628adde16a72c17ab7c8eec235031291689189cdd6e18b7"
+    },
+    "sensing-aircraft/results/contracts/trajectory.artifact.json": {
+      "bytes": 1088,
+      "mtime_ns": "1793794181188007328",
+      "sha256": "b51e4fb2220cb7169d5eb3485ed4b02b65abb7cbdb135125f052456e97d2ff84"
+    },
+    "sensing-aircraft/results/contracts/vehicle-cards.artifact.json": {
+      "bytes": 1108,
+      "mtime_ns": "1793794181187835409",
+      "sha256": "bfc4e7ed2d81af5398496450c50e6fc63dd9cc99df3d5574782f0e79bdb62f85"
+    },
+    "sensing-aircraft/results/main/execution.json": {
+      "bytes": 429,
+      "mtime_ns": "1793793785802968360",
+      "sha256": "8a3eff3978acbe370a2222cda970b4f0dd95b1b721aa0581ec28054f0e5f980a"
+    },
+    "sensing-aircraft/results/main/study.json.gz": {
+      "bytes": 1240188,
+      "mtime_ns": "1793793784845240021",
+      "sha256": "fb0b74508ac8cff315f57dd234eac9d8df71270ad5a601e1968d07776ce412f5"
+    },
+    "sensing-aircraft/results/pilot/execution.json": {
+      "bytes": 425,
+      "mtime_ns": "1793793380503668992",
+      "sha256": "1df5de0207f7e9cf99571755deeaf7f03ce0895d83153d96ac98fd675da9403e"
+    },
+    "sensing-aircraft/results/pilot/source.tar.gz": {
+      "bytes": 112874,
+      "mtime_ns": "1793793516746064452",
+      "sha256": "e57fb73531cf4b768e38f4c1e7d5d4d56213584757d66efe2740f8f20daf154e"
+    },
+    "sensing-aircraft/results/pilot/study.json.gz": {
+      "bytes": 98337,
+      "mtime_ns": "1793793516793308126",
+      "sha256": "6cd98331d6db247548f52cfc5ad74b1ed868d2e8f1bd1f61231020f8f41182cb"
+    },
+    "sensing-aircraft/scripts/analyze.py": {
+      "bytes": 8414,
+      "mtime_ns": "1793793780631909942",
+      "sha256": "db18d9d7cbb88a1cac44f472d2712c9ac3cd9f565bce95ee23776dd4691429ca"
+    },
+    "sensing-aircraft/scripts/check_contracts.py": {
+      "bytes": 1702,
+      "mtime_ns": "1793793697453124639",
+      "sha256": "0ddde7baef69c3a64d34b0840adcdc4ea40bccb5cfaedab96a710caef19935db"
+    },
+    "sensing-aircraft/scripts/check_source_export.py": {
+      "bytes": 5879,
+      "mtime_ns": "1793794180538294043",
+      "sha256": "4c0bb88f1e36470a7811bbefe66d29a7dcd1efcc85f2e7a7bda51eb0fd3c3bda"
+    },
+    "sensing-aircraft/scripts/diagnostics.py": {
+      "bytes": 2373,
+      "mtime_ns": "1793793965369303374",
+      "sha256": "121c863a63a8833240b6de5b09d6fab4ec9264bb4e6401392ffe93db140c3238"
+    },
+    "sensing-aircraft/scripts/export.py": {
+      "bytes": 9457,
+      "mtime_ns": "1793794180506347891",
+      "sha256": "fb9cad4bb995b5e8bdc61a3fa718f40c5c4bb6d8abf57e68e81376029c2a4225"
+    },
+    "sensing-aircraft/scripts/study.py": {
+      "bytes": 6865,
+      "mtime_ns": "1793793780567597257",
+      "sha256": "52c6a54971c8a789d79b08fc72095ed4769850e81cd77d04afdf994aab64fea3"
+    },
+    "sensing-aircraft/scripts/verify.py": {
+      "bytes": 4477,
+      "mtime_ns": "1793793591315541602",
+      "sha256": "6c059941a92ce8b85f7d5678668a7de8371df01a44862de64b431cc2aa3e839e"
+    },
+    "sensing-aircraft/src/sensing_aircraft/__init__.py": {
+      "bytes": 267,
+      "mtime_ns": "1793793153640079644",
+      "sha256": "7027cc50e31f1a43f6c57a78cc86f1c7877660db81b01e64db3b70fab8cc4bab"
+    },
+    "sensing-aircraft/src/sensing_aircraft/__main__.py": {
+      "bytes": 48,
+      "mtime_ns": "1793793153790146687",
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+    },
+    "sensing-aircraft/src/sensing_aircraft/cards.py": {
+      "bytes": 4719,
+      "mtime_ns": "1793793153670137921",
+      "sha256": "5408d210eb2020a2e65fb3d8972e0fc5136f18924568d2c9bc89a6dedbb502f0"
+    },
+    "sensing-aircraft/src/sensing_aircraft/cli.py": {
+      "bytes": 784,
+      "mtime_ns": "1793793153760544008",
+      "sha256": "9b842e4f6e46752bf134ce12ad732c1904d487d3693969dd046675d0eff0afe8"
+    },
+    "sensing-aircraft/src/sensing_aircraft/model.py": {
+      "bytes": 14565,
+      "mtime_ns": "1793793368688061755",
+      "sha256": "a319c3774e946524b3869ace2c34b5188c7572302704ffff40390abe5fa673ac"
+    },
+    "sensing-aircraft/src/sensing_aircraft/optimization.py": {
+      "bytes": 2488,
+      "mtime_ns": "1793793153730384144",
+      "sha256": "8b183738c95e6e0cd441e0fc78fe521b6cfca70195a267b547df800eb44db803"
+    },
+    "sensing-aircraft/successors/banked-connector-v1.0.1/README.md": {
+      "bytes": 2828,
+      "mtime_ns": "1794907442967009108",
+      "sha256": "f508ff443c49bccd0a7733ba9a9a596194fed4c3b8e655235e2d014cb10299a1"
+    },
+    "sensing-aircraft/successors/banked-connector-v1.0.1/connector.py": {
+      "bytes": 7372,
+      "mtime_ns": "1794907442920098921",
+      "sha256": "6d561c02e723abf16a1f8961a6608a2b9f2d1e79af3f81547486b8c0c17d828b"
+    },
+    "sensing-aircraft/successors/banked-connector-v1.0.1/freeze.json": {
+      "bytes": 861,
+      "mtime_ns": "1794907547793676240",
+      "sha256": "76d64eb0e54604306e004b4c3e40d9e4ec38d22250dbcabb830b24cf87435d1d"
+    },
+    "sensing-aircraft/successors/banked-connector-v1.0.1/independent.py": {
+      "bytes": 14016,
+      "mtime_ns": "1794907442744115678",
+      "sha256": "309c6de1941f96d33f434b359209936f2c9cefa2dc25e542ebe528839d628af0"
+    },
+    "sensing-aircraft/successors/banked-connector-v1.0.1/inputs.json": {
+      "bytes": 149165,
+      "mtime_ns": "1794907442747309641",
+      "sha256": "b857a33735d35a11ee2c4e3eedce146d5c4127d145ef35a5513fafcf8c18f2ab"
+    },
+    "sensing-aircraft/successors/banked-connector-v1.0.1/protocol.json": {
+      "bytes": 4751,
+      "mtime_ns": "1794907485579360440",
+      "sha256": "025c6e354dfcd6aec89b0c9fbd0e474b9fc37b4bd476bc739bca90661a73b056"
+    },
+    "sensing-aircraft/successors/banked-connector-v1.0.1/reference.md": {
+      "bytes": 3294,
+      "mtime_ns": "1794907442750495521",
+      "sha256": "aa6e9bbea79abc6028dce5fccf6c529c91d471de222537334c0f293cd85ac1a1"
+    },
+    "sensing-aircraft/successors/banked-connector-v1.0.1/results/claim.json": {
+      "bytes": 152,
+      "mtime_ns": "1794907553441387160",
+      "sha256": "653484586f88d548bfe1b48d2be9a3cdaa4682faaa21e665ff7e001088d23d58"
+    },
+    "sensing-aircraft/successors/banked-connector-v1.0.1/results/independent-claim.json": {
+      "bytes": 504,
+      "mtime_ns": "1794907577915473742",
+      "sha256": "ba4617f1de71e9fd06d9cc5b093f8b1fc2598802ae192838412b4fffb66c695b"
+    },
+    "sensing-aircraft/successors/banked-connector-v1.0.1/results/independent.json": {
+      "bytes": 45003,
+      "mtime_ns": "1794907580365412468",
+      "sha256": "f7e1ee4046bd4221dfb290a942d40728ebf5849933c3756ed2452373a5364c9c"
+    },
+    "sensing-aircraft/successors/banked-connector-v1.0.1/results/study.json": {
+      "bytes": 340668,
+      "mtime_ns": "1794907555297375079",
+      "sha256": "7c2b9f175595bfe5dc9c48050cfd7d27d000ac8dd0c03a1bb003c367e6e761a8"
+    },
+    "sensing-aircraft/successors/banked-connector-v1.0.1/results/study.json.artifact.json": {
+      "bytes": 1697,
+      "mtime_ns": "1794907809146823484",
+      "sha256": "5eb2a13fbfdbeeefc052e3a6749b96fecfecac80b359bd1cf1d5b415de4d17f7"
+    },
+    "sensing-aircraft/successors/banked-connector-v1.0.1/source-contract.json": {
+      "bytes": 3148,
+      "mtime_ns": "1794907485599952575",
+      "sha256": "09414e7b2e3834c8f41f52a80ba7769be5c660498f7b0d4cd9945e8973edc1a1"
+    },
+    "sensing-aircraft/successors/banked-connector-v1.0.1/study.py": {
+      "bytes": 5830,
+      "mtime_ns": "1794907442745149026",
+      "sha256": "8099df1a85972c22e5fa9d19c809d8432c728a81d45653d0fb3a546f3a3a4609"
+    },
+    "sensing-aircraft/successors/banked-connector-v1.0.1/tests/test_connector.py": {
+      "bytes": 5021,
+      "mtime_ns": "1794907442946747853",
+      "sha256": "59d8f772cc72e9144a1cec837b2a8c7429df5ea35f29a9eb7cb1cf99cbd7f310"
+    },
+    "sensing-aircraft/successors/banked-connector-v1/README.md": {
+      "bytes": 2241,
+      "mtime_ns": "1794906471117193805",
+      "sha256": "a1ba92f004ab030eda9bd5a792d121304d57a97cc32015d9641885815acb3b07"
+    },
+    "sensing-aircraft/successors/banked-connector-v1/connector.py": {
+      "bytes": 7345,
+      "mtime_ns": "1794906622786854797",
+      "sha256": "d3185cb8fbaac6218182c7b41bf349257d877d981c22f6467d75772364c44626"
+    },
+    "sensing-aircraft/successors/banked-connector-v1/freeze.json": {
+      "bytes": 861,
+      "mtime_ns": "1794907189373906619",
+      "sha256": "faad935295876c6649c49250e0878be69a5f058d5a2e526075d32813e8c9ded1"
+    },
+    "sensing-aircraft/successors/banked-connector-v1/independent.py": {
+      "bytes": 14016,
+      "mtime_ns": "1794906757274150359",
+      "sha256": "309c6de1941f96d33f434b359209936f2c9cefa2dc25e542ebe528839d628af0"
+    },
+    "sensing-aircraft/successors/banked-connector-v1/inputs.json": {
+      "bytes": 149165,
+      "mtime_ns": "1794907060675974093",
+      "sha256": "b857a33735d35a11ee2c4e3eedce146d5c4127d145ef35a5513fafcf8c18f2ab"
+    },
+    "sensing-aircraft/successors/banked-connector-v1/protocol.json": {
+      "bytes": 3721,
+      "mtime_ns": "1794906471098582510",
+      "sha256": "393850326d375ce19271bc0c743bc2c77f08bc4471c413a4a3c325ecbf6783ba"
+    },
+    "sensing-aircraft/successors/banked-connector-v1/reference.md": {
+      "bytes": 3294,
+      "mtime_ns": "1794906953548729732",
+      "sha256": "aa6e9bbea79abc6028dce5fccf6c529c91d471de222537334c0f293cd85ac1a1"
+    },
+    "sensing-aircraft/successors/banked-connector-v1/results/claim.json": {
+      "bytes": 152,
+      "mtime_ns": "1794907221407639125",
+      "sha256": "72c10afdeb99c773a72d0dd47bda1561d58eee05736ba3c3b611fc12ad6ce0b9"
+    },
+    "sensing-aircraft/successors/banked-connector-v1/results/independent-claim.json": {
+      "bytes": 504,
+      "mtime_ns": "1794907267426943376",
+      "sha256": "77b9059e71739791c0acb6c5bbd64bd6e9e476b8c1d53dcf6a6094ec5473058b"
+    },
+    "sensing-aircraft/successors/banked-connector-v1/results/independent.json": {
+      "bytes": 35339,
+      "mtime_ns": "1794907268844904926",
+      "sha256": "f5b493433fd0cc9461300f7a59f3f1ca849b6162cbf36c9484a93fce8a451c69"
+    },
+    "sensing-aircraft/successors/banked-connector-v1/results/study.json": {
+      "bytes": 349456,
+      "mtime_ns": "1794907222755831820",
+      "sha256": "291f401d52a6339120fa0a0bc9c862cf5faec816c5aba65148421788ba18942b"
+    },
+    "sensing-aircraft/successors/banked-connector-v1/source-contract.json": {
+      "bytes": 2532,
+      "mtime_ns": "1794907060677082193",
+      "sha256": "f756f3bc501852d476c92640230968d5e7026b942b677efdd92cbf8cb67824f0"
+    },
+    "sensing-aircraft/successors/banked-connector-v1/study.py": {
+      "bytes": 5830,
+      "mtime_ns": "1794906757339158686",
+      "sha256": "8099df1a85972c22e5fa9d19c809d8432c728a81d45653d0fb3a546f3a3a4609"
+    },
+    "sensing-aircraft/successors/banked-connector-v1/tests/test_connector.py": {
+      "bytes": 4660,
+      "mtime_ns": "1794906953529526451",
+      "sha256": "78f7030e778b8223564f5c1a6d78ee932bcdd6c7812d45f03bb77b9c9f50e9d1"
+    },
+    "sensing-aircraft/successors/continuous-power-v1/README.md": {
+      "bytes": 3822,
+      "mtime_ns": "1794855849506296092",
+      "sha256": "3ed2d7b0095e61a75ad955c4bedd5fb76bc96e2bb72463556e5d982d36bfd2b2"
+    },
+    "sensing-aircraft/successors/continuous-power-v1/diagnose.py": {
+      "bytes": 2621,
+      "mtime_ns": "1794855666243161419",
+      "sha256": "3e776d5f411e1cc7b7615a892e1d598b14547f359ec3221091e5818524e2cb90"
+    },
+    "sensing-aircraft/successors/continuous-power-v1/power_envelope.py": {
+      "bytes": 6122,
+      "mtime_ns": "1794855727624329770",
+      "sha256": "33d0845c6e25b03488793696fa5554adc16d07cfec724c30e0cd9b20f23bba05"
+    },
+    "sensing-aircraft/successors/continuous-power-v1/protocol.json": {
+      "bytes": 1112,
+      "mtime_ns": "1794855579485410138",
+      "sha256": "6b7d847937f1eaef7c1658b72f0eeece2888018653a42837b0da9a85d6e83c90"
+    },
+    "sensing-aircraft/successors/continuous-power-v1/results/counterexample.json": {
+      "bytes": 201102,
+      "mtime_ns": "1794855746260958452",
+      "sha256": "56714233cc9cc68940d88a7fce00fc17b7ebcf69d125c1ae198eca55b9f925c0"
+    },
+    "sensing-aircraft/successors/continuous-power-v1/tests/test_power_envelope.py": {
+      "bytes": 7298,
+      "mtime_ns": "1794855727643193261",
+      "sha256": "8d9dc069170c5e232747cb37f0722465bbf496b774fb891b025fad8f96763e3d"
+    },
+    "sensing-aircraft/successors/coordinated-turn-v1/README.md": {
+      "bytes": 1755,
+      "mtime_ns": "1794904633767156547",
+      "sha256": "136a4277b1b1c92b96f529f7181d5d6ba0682af9b50e28d44236b02e964ec836"
+    },
+    "sensing-aircraft/successors/coordinated-turn-v1/freeze.json": {
+      "bytes": 769,
+      "mtime_ns": "1794905088641946912",
+      "sha256": "1b4c3775cf38262fb704612084abde7f7d2096a3b9885b0866d34f2262787960"
+    },
+    "sensing-aircraft/successors/coordinated-turn-v1/independent.py": {
+      "bytes": 11172,
+      "mtime_ns": "1794905038118840130",
+      "sha256": "9cf9efcfbc8367ad54eacd2005d3f524cbf6e99f67eb20448af8bef05a051dd2"
+    },
+    "sensing-aircraft/successors/coordinated-turn-v1/inputs.json": {
+      "bytes": 104956,
+      "mtime_ns": "1794904911070251714",
+      "sha256": "4b4520f4b87a002c412a2a339aba02b10a664e2761c2b85ea57d2759a354031b"
+    },
+    "sensing-aircraft/successors/coordinated-turn-v1/protocol.json": {
+      "bytes": 2681,
+      "mtime_ns": "1794904633749727337",
+      "sha256": "a73e0c0d3e895ec68da017f4e8987417a8a96550833f8e180c4fcb1d2ae82604"
+    },
+    "sensing-aircraft/successors/coordinated-turn-v1/results/claim.json": {
+      "bytes": 152,
+      "mtime_ns": "1794905096808030636",
+      "sha256": "8945ef7105598387e3ceea298a9055ed03c9846dd0ebf5d6560577384e02cb86"
+    },
+    "sensing-aircraft/successors/coordinated-turn-v1/results/independent-claim.json": {
+      "bytes": 504,
+      "mtime_ns": "1794905113776038162",
+      "sha256": "c254c037255f253a165bde8b19fbb7a6bb96a0bf424897783011c3035d7345d4"
+    },
+    "sensing-aircraft/successors/coordinated-turn-v1/results/independent.json": {
+      "bytes": 10251,
+      "mtime_ns": "1794905114243355070",
+      "sha256": "c67cf0db8d0c67fa28f374273018391984e67b972db863641d1e39e8e19fb0ef"
+    },
+    "sensing-aircraft/successors/coordinated-turn-v1/results/study.json": {
+      "bytes": 658050,
+      "mtime_ns": "1794905096839220918",
+      "sha256": "348d642e68573e3a11065c11d38eb1816c66ab81d5ce02c1c611747807e79a93"
+    },
+    "sensing-aircraft/successors/coordinated-turn-v1/results/study.json.artifact.json": {
+      "bytes": 1441,
+      "mtime_ns": "1794905252071706996",
+      "sha256": "b31d084a960c1deef4e3d9691fdf4d8ca6f397dc8fbbbda206856bcc674ca6ed"
+    },
+    "sensing-aircraft/successors/coordinated-turn-v1/source-contract.json": {
+      "bytes": 2587,
+      "mtime_ns": "1794904911070813494",
+      "sha256": "2a97024cf75333542c2dcd840bf92b8c6bafdfe13db9cf8350459050a003bfde"
+    },
+    "sensing-aircraft/successors/coordinated-turn-v1/study.py": {
+      "bytes": 5473,
+      "mtime_ns": "1794904863803367755",
+      "sha256": "b89419759ba9fe4d1d5463d3c0001f7dfeea800ac36c25e9ae2998d2187cd4d5"
+    },
+    "sensing-aircraft/successors/coordinated-turn-v1/tests/test_turn.py": {
+      "bytes": 5795,
+      "mtime_ns": "1794905038142389599",
+      "sha256": "69030ca368ecb15033102fd776b526f1caa6f8d32813ab0abc2d1ddb607fb455"
+    },
+    "sensing-aircraft/successors/coordinated-turn-v1/turn.py": {
+      "bytes": 6318,
+      "mtime_ns": "1794904776113680889",
+      "sha256": "307d4115e1b5d1122ddbdc2db70baaabc6805136322098f50beb8f75ce21872b"
+    },
+    "sensing-aircraft/tests/unit/test_model.py": {
+      "bytes": 6449,
+      "mtime_ns": "1793793309713155537",
+      "sha256": "60fa99d328c60a7e4445d733b9ab1cc1fd89cf95dffe2f5518f2e06acd1b0687"
+    }
+  },
+  "files_sha256": {
+    "research-contracts/src/research_contracts/__init__.py": "bc1a9cf71ab0503b2932fd316280877e982161b54762091266c8cb7a3951a89a",
+    "research-contracts/src/research_contracts/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "research-contracts/src/research_contracts/cli.py": "dc0bea44f6537735a8bfdd564c674736609a212d3ccc16e2633650b9bc912a07",
+    "research-contracts/src/research_contracts/schemas/artifact.schema.json": "529222f78c2e1d3d7ad97aac744f76381a9936810ad8e61789c09ee7b9e12986",
+    "research-contracts/src/research_contracts/schemas/common.schema.json": "b075858254a8a19207b18a48d5c6879a8b779a39eaf5aa52d0c550dd7005985b",
+    "research-contracts/src/research_contracts/schemas/dataset.schema.json": "f60816219ef12fab43da9af1baf555f04b0e387e00efd404a54f13ddfd0dd197",
+    "research-contracts/src/research_contracts/schemas/decision-request.schema.json": "9e6219d64b237e3bfe29ae849554c0be64c38fc3c4cc9f655bebed8c8e31392c",
+    "research-contracts/src/research_contracts/schemas/decision-response.schema.json": "bdfcccc1ae3450f0edd341453d02df5a52a7d7a9f586655ec9cb8f80a3da711e",
+    "research-contracts/src/research_contracts/schemas/experiment.schema.json": "40e5e502f853bd038ccf568271bd5860fbef5d344e34414aa02a4da0542adc3f",
+    "research-contracts/src/research_contracts/schemas/result.schema.json": "ea643f98d2f7012d2ea306d208ac071060fdae766673a7b75b50559c937ad51b",
+    "research-contracts/src/research_contracts/schemas/trace-event.schema.json": "d47ad25bc6cdb82fcec7331c235b05fb8a1d5a8a2909c6b7e5734d61ef930436",
+    "research-contracts/src/research_contracts/validator.py": "d4ea2e97d3104d800ae55299f56425086a97dd0418731ed63eeb6645edb7c8be",
+    "sensing-aircraft/.gitattributes": "59bfe193c712e66749ee7c9f055a429e3eebf544205ceadf7f8feefb5d886479",
+    "sensing-aircraft/.gitignore": "7f50ee64624532925cea0c0f2f4b96956666f83ce330605c0143629a0619049a",
+    "sensing-aircraft/AGENTS.md": "84f5e0b60bd8f15f1610ee712f652497b9de947707eaf5bff158ba529bd17c73",
+    "sensing-aircraft/README.md": "7fdbaf08e472991c911280b960606e51f2ab70b64a0bb02f072a4dbf801e860a",
+    "sensing-aircraft/component_cards/catalog.json": "ab8ff87af88916b1a42fa94eb758f172167ff4d5d2d2095fae53065c87f0fd0f",
+    "sensing-aircraft/docs/references/acceptance.md": "798d802172fc68554a6dffcf807abbc770537be413b6c23aec8938502c325de2",
+    "sensing-aircraft/docs/references/model.md": "94beefb7cd7aae9016e291e49550f89b7e28663568e16ac2718426adc08b2cd2",
+    "sensing-aircraft/docs/release-status.json": "560ad8f5c62e16df8960d9cdd2d3a52f1ca185568ad4aa74d596e34c81ba04db",
+    "sensing-aircraft/docs/results/2026/11-04/completion-audit.json": "ad311859ab9921c4c08d327cd4b39bc542bd6c4eac4ada73a5d7082354a72bdf",
+    "sensing-aircraft/docs/results/2026/11-04/contracts.json": "391a12c32b203a09010ca40b6e9ba75406146d71a981c73949a7ff2400ef2661",
+    "sensing-aircraft/docs/results/2026/11-04/pilot-decision.json": "f74b41ecaad6a19b2028ac80370aa8c036bcdb93de56c03e99055375837274fa",
+    "sensing-aircraft/docs/results/2026/11-04/pilot-storage.json": "a9b69500af26836367e5264963e701c437251157d6e5a0fc427e69caad007a23",
+    "sensing-aircraft/docs/results/2026/11-04/publication.json": "e98feeb7435c63ca4f8fd5a74a12402e8f005c47dc2238f6ac21b9b86dc1a6e4",
+    "sensing-aircraft/docs/results/2026/11-04/source-export-attempt1.json": "9d39513df10c38ef688852d4c52896c9bac488f75afea61cdc093e4836a793fd",
+    "sensing-aircraft/docs/results/2026/11-04/source-export-attempt2.json": "383b39f37c59d05a1e9bcc1d1e69f1e44c207143c728fdba564e38199be1f6db",
+    "sensing-aircraft/docs/results/2026/11-04/source-export.json": "74ec1c5dec9b223a8cd066ab55fd86ffce51e394134172d1cd7337a6dabd49fd",
+    "sensing-aircraft/docs/results/2026/11-04/verification.json": "bf0714651c0ed8e99450ecbf4bbc8dd71c70d90d0b43fd61358652ca3e8298ef",
+    "sensing-aircraft/docs/results/2026/11-17/banked-connector-authored-test-claim.json": "53b957ce94677091ae7135913d8f44176a081089dd8a7bb22e7aabe19a21a7d0",
+    "sensing-aircraft/docs/results/2026/11-17/banked-connector-development-v1.json": "8694774103eddfd0b29d81ec4f31d8c5db5cb1683c071759d52270815e305dd8",
+    "sensing-aircraft/docs/results/2026/11-17/banked-connector-first-capture.json": "4c50ec094872c29930f9ddcbc90d43f165932a2f7958ff4cceb77d446666e7a8",
+    "sensing-aircraft/docs/results/2026/11-17/banked-connector-native-baseline.json": "b5743183fc3770e746dc3a251690e62a09dc1e9f361bdf04fc185f90d901efad",
+    "sensing-aircraft/docs/results/2026/11-17/banked-connector-original-preservation.json": "62818e152324e3537f2316b9ca20434918c2d1bfd6675b9eaf8b7f64df4a0d86",
+    "sensing-aircraft/docs/results/2026/11-17/banked-connector-replay.json": "0a1c3c6f6d39330b6e0d2bc5b95825abb1acf2aee45515891b6cbef0e0f7ebe0",
+    "sensing-aircraft/docs/results/2026/11-17/banked-connector-seal.json": "648dd97f811db259745f583b5adf4e85509881d732c37712f1fd51ff93c753c8",
+    "sensing-aircraft/docs/results/2026/11-17/banked-connector-storage.json": "25b5e94bb80dfef17bcbe8f2c111ab168d1d6456128267cfe1ccf131f4b78d3c",
+    "sensing-aircraft/docs/results/2026/11-17/banked-connector-v1-diagnosis.json": "4effefacdbde4567ed2a699c69b1b5bb124265c50498aaa5fdb52e34f23fe920",
+    "sensing-aircraft/docs/results/2026/11-17/banked-connector-v1.0.1-development.json": "09b6fa87fa034b85764156e802fb8bf28a10d2a5c5626a097ca52d7bb640ba68",
+    "sensing-aircraft/docs/results/2026/11-17/banked-connector-v1.0.1-findings.md": "5ca2c1a7a3898c757ec3888358dac803b7527bbc71458e819a90810120343145",
+    "sensing-aircraft/docs/results/2026/11-17/banked-connector-v1.0.1-first-capture.json": "caec3df054ebc9d105a225b713387c5a95c3fb99e8a2248ba96862d4334d1bc9",
+    "sensing-aircraft/docs/results/2026/11-17/banked-connector-v1.0.1-fnd.json": "5aac598a11138005331b25cbb1ec57faf08ad7020a226e37b9de70ec41cdf0d0",
+    "sensing-aircraft/docs/results/2026/11-17/banked-connector-v1.0.1-seal.json": "7c21fba7eb839c36522d8e8693d42a1a8c0b64a2b32532fef1099dab87531f9d",
+    "sensing-aircraft/docs/results/2026/11-17/banked-connector-v1.0.1-summary.json": "cd5b625a9692febc6d0fc7fc27f2ef828535ffb7eec51a80c5fe1264ee4425e6",
+    "sensing-aircraft/docs/results/2026/11-17/coordinated-turn-development-v1.json": "73f09b52182532c2e8a1245fe61695cbe4850427ad2f94b1587489122bfaf86b",
+    "sensing-aircraft/docs/results/2026/11-17/coordinated-turn-development-v2.json": "9acca6d1463ff881fa1052b3548bdbf5123ad5a0e3d99266695af3c399207381",
+    "sensing-aircraft/docs/results/2026/11-17/coordinated-turn-first-capture.json": "cfad52959d7e241c159b82dab3c423cda5bda503766c9754dc3377001b144a61",
+    "sensing-aircraft/docs/results/2026/11-17/coordinated-turn-fnd.json": "6bd521f19587fa8fc997194e3673bd0bc31293f5eb43351e5f7035d456919e50",
+    "sensing-aircraft/docs/results/2026/11-17/coordinated-turn-native-baseline.json": "9073b11a09aaed94508c26e082b3db90b136b4be10366e02e867dfe622e76670",
+    "sensing-aircraft/docs/results/2026/11-17/coordinated-turn-replay.json": "a5592fd031554b8bae382cf3ec2caf9105b29e470a72809c5d4e2a314ac5907d",
+    "sensing-aircraft/docs/results/2026/11-17/coordinated-turn-seal.json": "673b9ccb3d05707d42dd8c06e917c1e6af9cf3cd415a44fb141f328a5ec5969f",
+    "sensing-aircraft/docs/results/2026/11-17/coordinated-turn-summary-v2.json": "de2ae1575938593aae15e76a5dda6b08e83e352166f00230e5e21f4b079bd50d",
+    "sensing-aircraft/docs/results/2026/11-17/coordinated-turn-summary.json": "9559524d90cf31ad78340bba99b04b2baf08271969cc3eaade0cb20e991dc38c",
+    "sensing-aircraft/docs/results/2026/11-17/coordinated-turn-v1-findings.md": "a920eaf9b36f8baa84f59863edd9a35ced6d783ac6ef243f64027d00e1eaa9b7",
+    "sensing-aircraft/docs/results/2026/11-17/coordinated-turn-verification.json": "8a4c109269093a43943eddf2614fa784eeb9fa9e4b9f56517238295e44a8c6ec",
+    "sensing-aircraft/docs/sources/01-research-method.md": "4b81599ed7548e9200e8efd3319737c00a8a6ad8f9478b28cfb0787c1cd59d8e",
+    "sensing-aircraft/docs/sources/03-execution-plan.md": "53847ec5dfab0ce285f18b45ec6d4ddf0dfa150ff4a448a9abf910d7a1d08945",
+    "sensing-aircraft/docs/sources/AE-01-sensing-aircraft.md": "3feae1dc2521ec350d18c6154763881edd442b7a8c6510a5ef441fb6f9cb6693",
+    "sensing-aircraft/docs/sources/provenance.json": "49345f2136d225b1af6cf837df670132cb18b4bd79bb53f3d5d41287fa02ef42",
+    "sensing-aircraft/environment.json": "5afe6b3d89a25dda1f348bf0db89a5b45fc8e222b4976dfaa4a17c92962c9539",
+    "sensing-aircraft/examples/evaluate.json": "2dd8913a07a2814945352be4e61552e48c4393f78c75d673cd3dfecb85e1c856",
+    "sensing-aircraft/examples/optimize.json": "eb175ec1926daa3fe63dc874da7bc065da5c7d4182b28f29cabee0128dc1daf4",
+    "sensing-aircraft/examples/trajectory.json": "4df518f5a523f84581ac65b229ab9e1002ef682f4c870ac454a134e324dc8bde",
+    "sensing-aircraft/examples/vehicle-mission-cards.json": "6f68b816c6507cc4dd0f39840ea840a830d91b60b6f00e8ace0b70683ae8645e",
+    "sensing-aircraft/experiments/main-freeze.json": "b161595d4a2ca67efd0674027274c620cdd51881d0dbcd710620b61c8c7030c2",
+    "sensing-aircraft/experiments/main-protocol.json": "15e4bac272f1aabb63bbb61f66a9441b9bb1b6b900294d9132ba2a457251d508",
+    "sensing-aircraft/experiments/pilot-freeze.json": "54f2d326c814d88c4e885cb2112650c8abdccfa41cb0a260d192b69aa1f401b6",
+    "sensing-aircraft/experiments/pilot-protocol.json": "1563865870bc7bfb98a41dba92a9504f953aba8535e04176d504ddf5ad3f754e",
+    "sensing-aircraft/missions/main.json.gz": "ab70fb81af0ed6936c122dc0e1d6533cf24acc8fb71efeb609c245169fa4283f",
+    "sensing-aircraft/missions/pilot.json.gz": "209d05fbaeac79437848fa3e7f25ea967a7a7bacd9971f24497565abb25e7bc6",
+    "sensing-aircraft/pyproject.toml": "3cf56c552b86304f817f2f7851e1251ba6c2c1c6f6182dabce2f1695b7525dc2",
+    "sensing-aircraft/reports/main/analysis.json": "9552a70b05b2d8cc13c617adfe4a9dc894a20970ad1d08d19c601fb2abee53ca",
+    "sensing-aircraft/reports/main/comparison.csv": "c9c9330360ff094ffd2c3757b709c9d0ace33c39850db2e303ec6835ed5428eb",
+    "sensing-aircraft/reports/main/distributions.json": "1f864a2211295213727894b72725990c706a7099acc9b3eca138649199b18cee",
+    "sensing-aircraft/reports/main/frontier.csv": "de33958fe89db533474656c9d5c8221e8fc1d91ca5d57aa36fbb1cb0e077ba34",
+    "sensing-aircraft/reports/main/frontier.svg": "dc6406e09af93261ba7498316cf8e5511f7d01f97c5e20955860fa25ad96a442",
+    "sensing-aircraft/reports/main/sensitivity.svg": "3f2f242c2a38f95e401e71efecb267274aa676f0c6be409440cf53ba0db0d535",
+    "sensing-aircraft/reports/pilot/analysis.json": "5e701fc46beb5791b48960b8d584b1e76c4230ec7bb7c451eaf41897dc41014a",
+    "sensing-aircraft/reports/pilot/comparison.csv": "4b0a0bd5dbbd67983aa015e5551c4dd2215a3f32839ce12e911b9c0ef0ba5a46",
+    "sensing-aircraft/reports/pilot/frontier.csv": "f920e4e44dbb8be2c5b9a934733fab0eae5bf4f74417137a98bb66600c2c5906",
+    "sensing-aircraft/reports/pilot/frontier.svg": "4e4bf0e5adcab44fbeb535e30f99ad6c0175b30046416786c0aa4718e518bcc1",
+    "sensing-aircraft/reports/pilot/sensitivity.svg": "0004f9c9e66bb6ce1504e55298ac967412f1ebe438f870c6267212dca3c5545f",
+    "sensing-aircraft/reports/thesis.md": "97d515a112eeac9c3af369a5ff3f7a3b23039e485b15781c0644fff7d8369be1",
+    "sensing-aircraft/results/contracts/analysis.artifact.json": "e38870e5c9e270477c925c18433f3250ff643881bf8da99b8ed6c89cf6700888",
+    "sensing-aircraft/results/contracts/bundle.json": "2ac1d7a8a3daa7f6499b7906c47174ffd4aeedaff73ef8c90affc18822fcac44",
+    "sensing-aircraft/results/contracts/catalog.artifact.json": "22a0d1fd5fd1c0913135baf93f3f5ecd608bd891326dfed1774a32e265355e04",
+    "sensing-aircraft/results/contracts/dataset.json": "9cf19e847be611299410947dbf500a468d4beb9967545938dc2b6714bbbd82df",
+    "sensing-aircraft/results/contracts/experiment.json": "d9a95854ad7f2901cbb06678324c18719859d3a652d4bb16d64059c3df8db20a",
+    "sensing-aircraft/results/contracts/fixed.result.json": "aea6c4120fe635233add1f048aca012bcd071ad163c1fef4309082f6d33c03fd",
+    "sensing-aircraft/results/contracts/joint.result.json": "15d555f447f68fd43ad498942af97f36774e789ec3e966fa5b7614f8dbcdfe56",
+    "sensing-aircraft/results/contracts/missions-main.artifact.json": "131a670a41ccff5f929615eae601cdbbcf996a743d2d9dc9bd976fd4e7f99080",
+    "sensing-aircraft/results/contracts/sequential.result.json": "ba253c159b5cf88b80aacdeb669007e635ea75d13556ffcf794218485a62a979",
+    "sensing-aircraft/results/contracts/study.artifact.json": "a41250d5208b2ace3628adde16a72c17ab7c8eec235031291689189cdd6e18b7",
+    "sensing-aircraft/results/contracts/trajectory.artifact.json": "b51e4fb2220cb7169d5eb3485ed4b02b65abb7cbdb135125f052456e97d2ff84",
+    "sensing-aircraft/results/contracts/vehicle-cards.artifact.json": "bfc4e7ed2d81af5398496450c50e6fc63dd9cc99df3d5574782f0e79bdb62f85",
+    "sensing-aircraft/results/main/execution.json": "8a3eff3978acbe370a2222cda970b4f0dd95b1b721aa0581ec28054f0e5f980a",
+    "sensing-aircraft/results/main/study.json.gz": "fb0b74508ac8cff315f57dd234eac9d8df71270ad5a601e1968d07776ce412f5",
+    "sensing-aircraft/results/pilot/execution.json": "1df5de0207f7e9cf99571755deeaf7f03ce0895d83153d96ac98fd675da9403e",
+    "sensing-aircraft/results/pilot/source.tar.gz": "e57fb73531cf4b768e38f4c1e7d5d4d56213584757d66efe2740f8f20daf154e",
+    "sensing-aircraft/results/pilot/study.json.gz": "6cd98331d6db247548f52cfc5ad74b1ed868d2e8f1bd1f61231020f8f41182cb",
+    "sensing-aircraft/scripts/analyze.py": "db18d9d7cbb88a1cac44f472d2712c9ac3cd9f565bce95ee23776dd4691429ca",
+    "sensing-aircraft/scripts/check_contracts.py": "0ddde7baef69c3a64d34b0840adcdc4ea40bccb5cfaedab96a710caef19935db",
+    "sensing-aircraft/scripts/check_source_export.py": "4c0bb88f1e36470a7811bbefe66d29a7dcd1efcc85f2e7a7bda51eb0fd3c3bda",
+    "sensing-aircraft/scripts/diagnostics.py": "121c863a63a8833240b6de5b09d6fab4ec9264bb4e6401392ffe93db140c3238",
+    "sensing-aircraft/scripts/export.py": "fb9cad4bb995b5e8bdc61a3fa718f40c5c4bb6d8abf57e68e81376029c2a4225",
+    "sensing-aircraft/scripts/study.py": "52c6a54971c8a789d79b08fc72095ed4769850e81cd77d04afdf994aab64fea3",
+    "sensing-aircraft/scripts/verify.py": "6c059941a92ce8b85f7d5678668a7de8371df01a44862de64b431cc2aa3e839e",
+    "sensing-aircraft/src/sensing_aircraft/__init__.py": "7027cc50e31f1a43f6c57a78cc86f1c7877660db81b01e64db3b70fab8cc4bab",
+    "sensing-aircraft/src/sensing_aircraft/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "sensing-aircraft/src/sensing_aircraft/cards.py": "5408d210eb2020a2e65fb3d8972e0fc5136f18924568d2c9bc89a6dedbb502f0",
+    "sensing-aircraft/src/sensing_aircraft/cli.py": "9b842e4f6e46752bf134ce12ad732c1904d487d3693969dd046675d0eff0afe8",
+    "sensing-aircraft/src/sensing_aircraft/model.py": "a319c3774e946524b3869ace2c34b5188c7572302704ffff40390abe5fa673ac",
+    "sensing-aircraft/src/sensing_aircraft/optimization.py": "8b183738c95e6e0cd441e0fc78fe521b6cfca70195a267b547df800eb44db803",
+    "sensing-aircraft/successors/banked-connector-v1.0.1/README.md": "f508ff443c49bccd0a7733ba9a9a596194fed4c3b8e655235e2d014cb10299a1",
+    "sensing-aircraft/successors/banked-connector-v1.0.1/connector.py": "6d561c02e723abf16a1f8961a6608a2b9f2d1e79af3f81547486b8c0c17d828b",
+    "sensing-aircraft/successors/banked-connector-v1.0.1/freeze.json": "76d64eb0e54604306e004b4c3e40d9e4ec38d22250dbcabb830b24cf87435d1d",
+    "sensing-aircraft/successors/banked-connector-v1.0.1/independent.py": "309c6de1941f96d33f434b359209936f2c9cefa2dc25e542ebe528839d628af0",
+    "sensing-aircraft/successors/banked-connector-v1.0.1/inputs.json": "b857a33735d35a11ee2c4e3eedce146d5c4127d145ef35a5513fafcf8c18f2ab",
+    "sensing-aircraft/successors/banked-connector-v1.0.1/protocol.json": "025c6e354dfcd6aec89b0c9fbd0e474b9fc37b4bd476bc739bca90661a73b056",
+    "sensing-aircraft/successors/banked-connector-v1.0.1/reference.md": "aa6e9bbea79abc6028dce5fccf6c529c91d471de222537334c0f293cd85ac1a1",
+    "sensing-aircraft/successors/banked-connector-v1.0.1/results/claim.json": "653484586f88d548bfe1b48d2be9a3cdaa4682faaa21e665ff7e001088d23d58",
+    "sensing-aircraft/successors/banked-connector-v1.0.1/results/independent-claim.json": "ba4617f1de71e9fd06d9cc5b093f8b1fc2598802ae192838412b4fffb66c695b",
+    "sensing-aircraft/successors/banked-connector-v1.0.1/results/independent.json": "f7e1ee4046bd4221dfb290a942d40728ebf5849933c3756ed2452373a5364c9c",
+    "sensing-aircraft/successors/banked-connector-v1.0.1/results/study.json": "7c2b9f175595bfe5dc9c48050cfd7d27d000ac8dd0c03a1bb003c367e6e761a8",
+    "sensing-aircraft/successors/banked-connector-v1.0.1/results/study.json.artifact.json": "5eb2a13fbfdbeeefc052e3a6749b96fecfecac80b359bd1cf1d5b415de4d17f7",
+    "sensing-aircraft/successors/banked-connector-v1.0.1/source-contract.json": "09414e7b2e3834c8f41f52a80ba7769be5c660498f7b0d4cd9945e8973edc1a1",
+    "sensing-aircraft/successors/banked-connector-v1.0.1/study.py": "8099df1a85972c22e5fa9d19c809d8432c728a81d45653d0fb3a546f3a3a4609",
+    "sensing-aircraft/successors/banked-connector-v1.0.1/tests/test_connector.py": "59d8f772cc72e9144a1cec837b2a8c7429df5ea35f29a9eb7cb1cf99cbd7f310",
+    "sensing-aircraft/successors/banked-connector-v1/README.md": "a1ba92f004ab030eda9bd5a792d121304d57a97cc32015d9641885815acb3b07",
+    "sensing-aircraft/successors/banked-connector-v1/connector.py": "d3185cb8fbaac6218182c7b41bf349257d877d981c22f6467d75772364c44626",
+    "sensing-aircraft/successors/banked-connector-v1/freeze.json": "faad935295876c6649c49250e0878be69a5f058d5a2e526075d32813e8c9ded1",
+    "sensing-aircraft/successors/banked-connector-v1/independent.py": "309c6de1941f96d33f434b359209936f2c9cefa2dc25e542ebe528839d628af0",
+    "sensing-aircraft/successors/banked-connector-v1/inputs.json": "b857a33735d35a11ee2c4e3eedce146d5c4127d145ef35a5513fafcf8c18f2ab",
+    "sensing-aircraft/successors/banked-connector-v1/protocol.json": "393850326d375ce19271bc0c743bc2c77f08bc4471c413a4a3c325ecbf6783ba",
+    "sensing-aircraft/successors/banked-connector-v1/reference.md": "aa6e9bbea79abc6028dce5fccf6c529c91d471de222537334c0f293cd85ac1a1",
+    "sensing-aircraft/successors/banked-connector-v1/results/claim.json": "72c10afdeb99c773a72d0dd47bda1561d58eee05736ba3c3b611fc12ad6ce0b9",
+    "sensing-aircraft/successors/banked-connector-v1/results/independent-claim.json": "77b9059e71739791c0acb6c5bbd64bd6e9e476b8c1d53dcf6a6094ec5473058b",
+    "sensing-aircraft/successors/banked-connector-v1/results/independent.json": "f5b493433fd0cc9461300f7a59f3f1ca849b6162cbf36c9484a93fce8a451c69",
+    "sensing-aircraft/successors/banked-connector-v1/results/study.json": "291f401d52a6339120fa0a0bc9c862cf5faec816c5aba65148421788ba18942b",
+    "sensing-aircraft/successors/banked-connector-v1/source-contract.json": "f756f3bc501852d476c92640230968d5e7026b942b677efdd92cbf8cb67824f0",
+    "sensing-aircraft/successors/banked-connector-v1/study.py": "8099df1a85972c22e5fa9d19c809d8432c728a81d45653d0fb3a546f3a3a4609",
+    "sensing-aircraft/successors/banked-connector-v1/tests/test_connector.py": "78f7030e778b8223564f5c1a6d78ee932bcdd6c7812d45f03bb77b9c9f50e9d1",
+    "sensing-aircraft/successors/continuous-power-v1/README.md": "3ed2d7b0095e61a75ad955c4bedd5fb76bc96e2bb72463556e5d982d36bfd2b2",
+    "sensing-aircraft/successors/continuous-power-v1/diagnose.py": "3e776d5f411e1cc7b7615a892e1d598b14547f359ec3221091e5818524e2cb90",
+    "sensing-aircraft/successors/continuous-power-v1/power_envelope.py": "33d0845c6e25b03488793696fa5554adc16d07cfec724c30e0cd9b20f23bba05",
+    "sensing-aircraft/successors/continuous-power-v1/protocol.json": "6b7d847937f1eaef7c1658b72f0eeece2888018653a42837b0da9a85d6e83c90",
+    "sensing-aircraft/successors/continuous-power-v1/results/counterexample.json": "56714233cc9cc68940d88a7fce00fc17b7ebcf69d125c1ae198eca55b9f925c0",
+    "sensing-aircraft/successors/continuous-power-v1/tests/test_power_envelope.py": "8d9dc069170c5e232747cb37f0722465bbf496b774fb891b025fad8f96763e3d",
+    "sensing-aircraft/successors/coordinated-turn-v1/README.md": "136a4277b1b1c92b96f529f7181d5d6ba0682af9b50e28d44236b02e964ec836",
+    "sensing-aircraft/successors/coordinated-turn-v1/freeze.json": "1b4c3775cf38262fb704612084abde7f7d2096a3b9885b0866d34f2262787960",
+    "sensing-aircraft/successors/coordinated-turn-v1/independent.py": "9cf9efcfbc8367ad54eacd2005d3f524cbf6e99f67eb20448af8bef05a051dd2",
+    "sensing-aircraft/successors/coordinated-turn-v1/inputs.json": "4b4520f4b87a002c412a2a339aba02b10a664e2761c2b85ea57d2759a354031b",
+    "sensing-aircraft/successors/coordinated-turn-v1/protocol.json": "a73e0c0d3e895ec68da017f4e8987417a8a96550833f8e180c4fcb1d2ae82604",
+    "sensing-aircraft/successors/coordinated-turn-v1/results/claim.json": "8945ef7105598387e3ceea298a9055ed03c9846dd0ebf5d6560577384e02cb86",
+    "sensing-aircraft/successors/coordinated-turn-v1/results/independent-claim.json": "c254c037255f253a165bde8b19fbb7a6bb96a0bf424897783011c3035d7345d4",
+    "sensing-aircraft/successors/coordinated-turn-v1/results/independent.json": "c67cf0db8d0c67fa28f374273018391984e67b972db863641d1e39e8e19fb0ef",
+    "sensing-aircraft/successors/coordinated-turn-v1/results/study.json": "348d642e68573e3a11065c11d38eb1816c66ab81d5ce02c1c611747807e79a93",
+    "sensing-aircraft/successors/coordinated-turn-v1/results/study.json.artifact.json": "b31d084a960c1deef4e3d9691fdf4d8ca6f397dc8fbbbda206856bcc674ca6ed",
+    "sensing-aircraft/successors/coordinated-turn-v1/source-contract.json": "2a97024cf75333542c2dcd840bf92b8c6bafdfe13db9cf8350459050a003bfde",
+    "sensing-aircraft/successors/coordinated-turn-v1/study.py": "b89419759ba9fe4d1d5463d3c0001f7dfeea800ac36c25e9ae2998d2187cd4d5",
+    "sensing-aircraft/successors/coordinated-turn-v1/tests/test_turn.py": "69030ca368ecb15033102fd776b526f1caa6f8d32813ab0abc2d1ddb607fb455",
+    "sensing-aircraft/successors/coordinated-turn-v1/turn.py": "307d4115e1b5d1122ddbdc2db70baaabc6805136322098f50beb8f75ce21872b",
+    "sensing-aircraft/tests/unit/test_model.py": "60fa99d328c60a7e4445d733b9ab1cc1fd89cf95dffe2f5518f2e06acd1b0687"
+  },
+  "first_corrected": {
+    "checks": 10304,
+    "errors": 0,
+    "freeze_sha256": "76d64eb0e54604306e004b4c3e40d9e4ec38d22250dbcabb830b24cf87435d1d",
+    "independent_bytes": 45003,
+    "independent_sha256": "f7e1ee4046bd4221dfb290a942d40728ebf5849933c3756ed2452373a5364c9c",
+    "primary_bytes": 340668,
+    "primary_sha256": "7c2b9f175595bfe5dc9c48050cfd7d27d000ac8dd0c03a1bb003c367e6e761a8"
+  },
+  "first_original": {
+    "denied_cases": 32,
+    "freeze_sha256": "faad935295876c6649c49250e0878be69a5f058d5a2e526075d32813e8c9ded1",
+    "independent_checks": 8371,
+    "independent_gate_remains_false": true,
+    "independent_sha256": "f5b493433fd0cc9461300f7a59f3f1ca849b6162cbf36c9484a93fce8a451c69",
+    "primary_sha256": "291f401d52a6339120fa0a0bc9c862cf5faec816c5aba65148421788ba18942b"
+  },
+  "goal_status": "active",
+  "limits": [
+    "Constructive still-air point-mass family, not a shortest route, complete mission or new optimizer selection.",
+    "Source-denied fixed-radius envelopes do not certify that gentler profiles or every other path are impossible.",
+    "Continuous bank/rate and quasi-steady load/CL/power checks do not bound roll acceleration/torque, actuation energy or dynamic stability.",
+    "No geofence/obstacle/self-intersection clearance, ground-wind solution, measured polars/thrust, physical validation or operating authority.",
+    "FND checks metadata/raw payload integrity, not trajectory or physical validity.",
+    "New FND/summary files carry current raw bytes/ns; historical ns equality is claimed only for native/seal/original/replay snapshots.",
+    "No dependency installation, new environment, build/database, large export, fresh install, Git publication or recovered-data integration."
+  ],
+  "numerical_evidence": {
+    "maximum_energy_discrepancy_Wh": 2.431388423929093e-12,
+    "maximum_independent_closure_m": 2.438146810144206e-09,
+    "maximum_independent_refinement_m": 3.6585399826714855e-08,
+    "maximum_primary_closure_m": 1.9907880820997406e-13
+  },
+  "recorded_at": "2026-11-17T09:36:59.163543+00:00",
+  "schema": "ae01-banked-connector-verification-v1.0.1",
+  "status": "PASS_CORRECTIVE_COMPUTATIONAL_WITH_PRESERVED_ORIGINAL_FAILURE",
+  "storage": {
+    "before_corrected_capture_free_bytes": 6904451072,
+    "before_original_capture_free_bytes": 6851043328,
+    "bounded_capture_scratch_minimum_bytes": 33554432,
+    "database_or_build": false,
+    "free_bytes_now": 5885820928,
+    "guard_exit_code": 2,
+    "guard_stderr": "",
+    "guard_stdout": "Free: 5.5 GiB; required including reserve: 34.0 GiB\n",
+    "initial_guard_free_GiB": 0.6,
+    "initial_to_later_change_attributed_to_this_task": false,
+    "installs": 0,
+    "large_export": false,
+    "large_operation_reserve_exception": false,
+    "new_environments": 0,
+    "note": "The small-capture scratch check is a bounded artifact sizing check, not an override of Storage Guard. All reserve-gated operations remain unexecuted.",
+    "recorded_at": "2026-11-17T09:34:30.331611+00:00",
+    "schema": "ae01-banked-connector-storage-v1"
+  }
+}

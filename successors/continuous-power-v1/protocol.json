@@ -1,0 +1,16 @@
+{
+  "schema": "ae01-continuous-power-protocol-v1",
+  "version": "1.0.0",
+  "classification": "Post-outcome analytic correction screen; exploratory, not new independent confirmation",
+  "legacy_sources": {
+    "model.py": "a319c3774e946524b3869ace2c34b5188c7572302704ffff40390abe5fa673ac",
+    "__init__.py": "7027cc50e31f1a43f6c57a78cc86f1c7877660db81b01e64db3b70fab8cc4bab",
+    "optimization.py": "8b183738c95e6e0cd441e0fc78fe521b6cfca70195a267b547df800eb44db803"
+  },
+  "power_shape": "P_leg(t)=P_drag*penalty*(1+ripple*sin(pi*t/duration))+auxiliary, t in [0,duration]",
+  "penalty": {"turn": 1.15, "loiter": 1.15, "mapping": 1.0, "transit": 1.0, "transfer": 1.0},
+  "maximum": "For nonnegative ripple and positive duration, maximum=P_drag*penalty*(1+ripple)+auxiliary",
+  "limit_rule": "Strictly above max_power is model-infeasible; equality passes this screen only",
+  "excluded_power_shapes": ["lumped climb energy", "lumped sensor warmup energy"],
+  "outcome_policy": "Preserve all legacy source, freezes, outcomes, energy and mass ledgers. No corrected optimizer/reselection or physical-flight claim."
+}

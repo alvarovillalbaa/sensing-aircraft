@@ -1,0 +1,23 @@
+{
+  "counts_before_final_receipts": {
+    "AST_files": 5,
+    "strict_JSON_files": 22,
+    "whitespace_files": 42
+  },
+  "exit_code": 0,
+  "replays_in_progress_not_qualified_by_this_static_receipt": true,
+  "root_unit_command": [
+    "python3",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests/unit",
+    "-p",
+    "test_workspace.py"
+  ],
+  "status": "PASS",
+  "stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 1.524s\n\nOK\n",
+  "stdout": ""
+}

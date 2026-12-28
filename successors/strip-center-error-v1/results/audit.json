@@ -1,0 +1,9 @@
+{
+  "adjacent_extreme_pairs_checked": 7325,
+  "inherited_domain_refusals_checked": 48,
+  "layouts_checked": 582,
+  "polygon_limits_checked": 13854,
+  "same_count_allowances_checked": 36,
+  "status": "PASS",
+  "study_sha256": "3acf80f5b1daaef125321fb3e140c4dc73a4c0377b795f9fafd4f9ce7a9ec2a5"
+}

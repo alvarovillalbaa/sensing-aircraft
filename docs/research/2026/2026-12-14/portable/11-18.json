@@ -1,0 +1,1459 @@
+[
+  {
+    "source": "docs/results/2026/11-18/attitude-inertia-native-checks.json",
+    "original_sha256": "119c72394c8c644d13535f87f2aaf28a4f3db19fd1e93f4c534a7189684a9297",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "successors/attitude-inertia-v1/tests/unit"
+          ],
+          "exit_code": 0,
+          "runtime": "{python312}",
+          "stderr": ".............................\n----------------------------------------------------------------------\nRan 29 tests in 0.067s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "successors/attitude-inertia-v1/tests/unit"
+          ],
+          "exit_code": 0,
+          "runtime": "{bin}/python3.11",
+          "stderr": ".............................\n----------------------------------------------------------------------\nRan 29 tests in 0.045s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "exit_code": 0,
+          "runtime": "{python312}",
+          "stderr": "...................\n----------------------------------------------------------------------\nRan 19 tests in 0.011s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "scripts/verify.py"
+          ],
+          "exit_code": 0,
+          "runtime": "{python312}",
+          "stderr": "",
+          "stdout": "{\"candidate_evaluations\": 7776, \"scheduled_outcomes\": 5184, \"synthetic_worlds\": 18, \"families\": 3, \"independent_decimal_intervals\": 1012824, \"maximum_normalized_mass_residual\": 1.6868242160484454e-16, \"maximum_normalized_energy_residual\": 1.4405179163397994e-15, \"refinement_all_resolved\": true, \"disjoint_layouts_and_weather\": true, \"full_candidate_and_failure_denominators\": true, \"physical_validation\": false}\n"
+        },
+        {
+          "command": [
+            "scripts/study.py",
+            "replay",
+            "main"
+          ],
+          "exit_code": 0,
+          "runtime": "{python312}",
+          "stderr": "",
+          "stdout": "{\"stage\": \"main\", \"replay\": true, \"scenarios\": 162, \"candidate_evaluations\": 7776, \"scheduled_outcomes\": 5184, \"selected_design_refinements\": 430, \"synthetic_worlds\": 18, \"provider_calls\": 0, \"purchased_spend_EUR\": 0}\n"
+        },
+        {
+          "command": [
+            "scripts/analyze.py",
+            "main",
+            "--check"
+          ],
+          "exit_code": 0,
+          "runtime": "{python312}",
+          "stderr": "",
+          "stdout": "{\"protocol_id\": \"ae01-main-v1\", \"counts\": {\"candidate_evaluations\": 7776, \"provider_calls\": 0, \"purchased_spend_EUR\": 0, \"scenarios\": 162, \"scheduled_outcomes\": 5184, \"selected_design_refinements\": 430, \"synthetic_worlds\": 18}, \"H1\": {\"pairs\": 160, \"worlds\": 18, \"mean\": 0.0, \"interval_97_5\": [0.0, 0.0], \"method\": \"2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only\", \"conclusion\": \"unsupported\", \"unit\": \"kg\", \"direction\": \"joint minus sequential; negative favors joint\", \"missing_pairs\": 2}, \"H2\": {\"pairs\": 162, \"worlds\": 18, \"mean\": -0.005465603769564446, \"interval_97_5\": [-0.013698612518605099, 0.0027239794335461587], \"method\": \"2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only\", \"conclusion\": \"imprecise\", \"unit\": \"fraction\", \"direction\": \"continuous minus gated / continuous; positive favors gating\", \"missing_pairs\": 0, \"coverage_not_lower\": true}, \"nominal_completion\": {\"fixed\": 108, \"sequential\": 160, \"joint\": 162}, \"duty_completion\": {\"continuous\": 162, \"gated\": 162}, \"status_counts\": {\"fixed/uncertainty:nominal\": {\"feasible\": 108, \"unattempted\": 54}, \"fixed/uncertainty:adverse\": {\"feasible\": 54, \"infeasible\": 54, \"unattempted\": 54}, \"fixed/uncertainty:favorable\": {\"feasible\": 108, \"unattempted\": 54}, \"fixed/fault:headwind_outside_domain\": {\"indeterminate\": 108, \"unattempted\": 54}, \"fixed/fault:aged_battery\": {\"feasible\": 54, \"infeasible\": 54, \"unattempted\": 54}, \"fixed/fault:sensor_dropout\": {\"infeasible\": 108, \"unattempted\": 54}, \"fixed/fault:payload_power_spike\": {\"feasible\": 52, \"infeasible\": 56, \"unattempted\": 54}, \"fixed/fault:overweight_integration\": {\"feasible\": 106, \"unattempted\": 54, \"infeasible\": 2}, \"fixed/fault:reserve_exhaustion\": {\"infeasible\": 108, \"unattempted\": 54}, \"fixed/fault:missing_quality_calibration\": {\"indeterminate\": 108, \"unattempted\": 54}, \"sequential/uncertainty:nominal\": {\"feasible\": 160, \"unattempted\": 2}, \"sequential/uncertainty:adverse\": {\"feasible\": 52, \"infeasible\": 108, \"unattempted\": 2}, \"sequential/uncertainty:favorable\": {\"feasible\": 160, \"unattempted\": 2}, \"sequential/fault:headwind_outside_domain\": {\"indeterminate\": 160, \"unattempted\": 2}, \"sequential/fault:aged_battery\": {\"infeasible\": 160, \"unattempted\": 2}, \"sequential/fault:sensor_dropout\": {\"infeasible\": 160, \"unattempted\": 2}, \"sequential/fault:payload_power_spike\": {\"infeasible\": 160, \"unattempted\": 2}, \"sequential/fault:overweight_integration\": {\"feasible\": 52, \"infeasible\": 108, \"unattempted\": 2}, \"sequential/fault:reserve_exhaustion\": {\"infeasible\": 160, \"unattempted\": 2}, \"sequential/fault:missing_quality_calibration\": {\"indeterminate\": 160, \"unattempted\": 2}, \"joint/uncertainty:nominal\": {\"feasible\": 162}, \"joint/uncertainty:adverse\": {\"feasible\": 52, \"infeasible\": 110}, \"joint/uncertainty:favorable\": {\"feasible\": 162}, \"joint/fault:headwind_outside_domain\": {\"indeterminate\": 162}, \"joint/fault:aged_battery\": {\"infeasible\": 162}, \"joint/fault:sensor_dropout\": {\"infeasible\": 162}, \"joint/fault:payload_power_spike\": {\"infeasible\": 162}, \"joint/fault:overweight_integration\": {\"feasible\": 54, \"infeasible\": 108}, \"joint/fault:reserve_exhaustion\": {\"infeasible\": 162}, \"joint/fault:missing_quality_calibration\": {\"indeterminate\": 162}, \"joint/ablation:continuous\": {\"feasible\": 162}, \"joint/ablation:gated\": {\"feasible\": 162}}, \"robust_selected_designs\": {\"fixed\": 54, \"sequential\": 52, \"joint\": 52}, \"sensitivity_mean_relative_energy\": {\"uncertainty:nominal\": 0.0, \"uncertainty:adverse\": 0.24473715707054045, \"uncertainty:favorable\": -0.10466452717714668}, \"candidate_status_counts\": {\"feasible\": 4086, \"infeasible\": 3668, \"indeterminate\": 22}, \"frontier_points\": 324, \"refinement_max_relative_change\": 0.002397686126937089, \"refinement_all_resolved\": true, \"limits\": [\"No component calibration, measured aircraft or independent physical validation.\", \"Intervals quantify conditional layout variation, not model discrepancy or aircraft reliability.\", \"Missing/infeasible pairs excluded only from conditional effects, retained in scheduled denominators.\", \"Two hypotheses use Bonferroni 97.5% intervals; this remains bounded synthetic research, not powered physical confirmation.\"]}\n"
+        },
+        {
+          "command": [
+            "scripts/export.py",
+            "--check"
+          ],
+          "exit_code": 0,
+          "runtime": "{python312}",
+          "stderr": "",
+          "stdout": "FND-01 envelopes and vehicle/mission cards reproduced\n"
+        },
+        {
+          "command": [
+            "scripts/check_contracts.py",
+            "--contracts-repo",
+            "../research-contracts"
+          ],
+          "exit_code": 0,
+          "runtime": "{python312}",
+          "stderr": "",
+          "stdout": "{\"FND01_envelopes\": 11, \"linked_bundle\": \"PASS\", \"tamper_rejections\": 3, \"dependency_use\": \"Existing read-only validator environment, no installation\"}\n"
+        }
+      ],
+      "current_copied_source_export_or_fresh_install": "NOT_EXECUTED_storage_guard_failed",
+      "historical_pilot": "Prior launcher/transport refusals and successful exact-original-source replay preserved;not rerun by this command.",
+      "new_dependencies_or_environments": 0,
+      "new_unit_controls_per_runtime": 29,
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/attitude-inertia-replay.json",
+    "original_sha256": "189d57838f7f6f66a39318e3ac79c00968b4d0311b27f8e4400eb37be20dec8a",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/sensing-aircraft/successors/attitude-inertia-v1/study.py",
+            "replay",
+            "--freeze-sha256",
+            "8c5a36835e823c6516f2622ae8ee047dc101599edb7333e5ef3ce6d69928e294",
+            "--study-sha256",
+            "134223c384040ba728699fa0b21dfad465c8ea4f27f00c20d4b7f62dcda794b6",
+            "--audit-sha256",
+            "f88b003ae927fcae79f262c5606d630a315e1259eec8545cd911ec70bda8e587"
+          ],
+          "exit_code": 0,
+          "stderr": "processed source rows 1 of288\nprocessed source rows 13 of288\nprocessed source rows 25 of288\nprocessed source rows 37 of288\nprocessed source rows 49 of288\nprocessed source rows 61 of288\nprocessed source rows 73 of288\nprocessed source rows 85 of288\nprocessed source rows 97 of288\nprocessed source rows 109 of288\nprocessed source rows 121 of288\nprocessed source rows 133 of288\nprocessed source rows 145 of288\nprocessed source rows 157 of288\nprocessed source rows 169 of288\nprocessed source rows 181 of288\nprocessed source rows 193 of288\nprocessed source rows 205 of288\nprocessed source rows 217 of288\nprocessed source rows 229 of288\nprocessed source rows 241 of288\nprocessed source rows 253 of288\nprocessed source rows 265 of288\nprocessed source rows 277 of288\n",
+          "stdout": "PASS exact replay 134223c384040ba728699fa0b21dfad465c8ea4f27f00c20d4b7f62dcda794b6\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/sensing-aircraft/successors/attitude-inertia-v1/study.py",
+            "audit-replay",
+            "--freeze-sha256",
+            "8c5a36835e823c6516f2622ae8ee047dc101599edb7333e5ef3ce6d69928e294",
+            "--study-sha256",
+            "134223c384040ba728699fa0b21dfad465c8ea4f27f00c20d4b7f62dcda794b6",
+            "--audit-sha256",
+            "f88b003ae927fcae79f262c5606d630a315e1259eec8545cd911ec70bda8e587"
+          ],
+          "exit_code": 0,
+          "stderr": "",
+          "stdout": "PASS exact audit-replay f88b003ae927fcae79f262c5606d630a315e1259eec8545cd911ec70bda8e587\n"
+        },
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/sensing-aircraft/successors/attitude-inertia-v1/study.py",
+            "replay",
+            "--freeze-sha256",
+            "8c5a36835e823c6516f2622ae8ee047dc101599edb7333e5ef3ce6d69928e294",
+            "--study-sha256",
+            "134223c384040ba728699fa0b21dfad465c8ea4f27f00c20d4b7f62dcda794b6",
+            "--audit-sha256",
+            "f88b003ae927fcae79f262c5606d630a315e1259eec8545cd911ec70bda8e587"
+          ],
+          "exit_code": 0,
+          "stderr": "processed source rows 1 of288\nprocessed source rows 13 of288\nprocessed source rows 25 of288\nprocessed source rows 37 of288\nprocessed source rows 49 of288\nprocessed source rows 61 of288\nprocessed source rows 73 of288\nprocessed source rows 85 of288\nprocessed source rows 97 of288\nprocessed source rows 109 of288\nprocessed source rows 121 of288\nprocessed source rows 133 of288\nprocessed source rows 145 of288\nprocessed source rows 157 of288\nprocessed source rows 169 of288\nprocessed source rows 181 of288\nprocessed source rows 193 of288\nprocessed source rows 205 of288\nprocessed source rows 217 of288\nprocessed source rows 229 of288\nprocessed source rows 241 of288\nprocessed source rows 253 of288\nprocessed source rows 265 of288\nprocessed source rows 277 of288\n",
+          "stdout": "PASS exact replay 134223c384040ba728699fa0b21dfad465c8ea4f27f00c20d4b7f62dcda794b6\n"
+        },
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/sensing-aircraft/successors/attitude-inertia-v1/study.py",
+            "audit-replay",
+            "--freeze-sha256",
+            "8c5a36835e823c6516f2622ae8ee047dc101599edb7333e5ef3ce6d69928e294",
+            "--study-sha256",
+            "134223c384040ba728699fa0b21dfad465c8ea4f27f00c20d4b7f62dcda794b6",
+            "--audit-sha256",
+            "f88b003ae927fcae79f262c5606d630a315e1259eec8545cd911ec70bda8e587"
+          ],
+          "exit_code": 0,
+          "stderr": "",
+          "stdout": "PASS exact audit-replay f88b003ae927fcae79f262c5606d630a315e1259eec8545cd911ec70bda8e587\n"
+        }
+      ],
+      "exact_replays": 4,
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/check_attitude_inertia.py",
+    "original_sha256": "35a63798a9ac8c8478b57484ccfbbaa6d306009bb4b26da0225c8cacc5d2bd69",
+    "content": [
+      "\"\"\"Postcapture readback, structural negatives, FND and exact phase portability.\"\"\"",
+      "import argparse",
+      "from collections import Counter",
+      "from copy import deepcopy",
+      "import csv",
+      "from datetime import datetime, timezone",
+      "from fractions import Fraction as F",
+      "import hashlib",
+      "import json",
+      "from pathlib import Path",
+      "import subprocess",
+      "import sys",
+      "",
+      "O = Path(__file__).resolve().parents[4]; E = Path(__file__).resolve().parent; S = O / 'successors/attitude-inertia-v1'",
+      "FREEZE = '8c5a36835e823c6516f2622ae8ee047dc101599edb7333e5ef3ce6d69928e294'",
+      "STUDY = '134223c384040ba728699fa0b21dfad465c8ea4f27f00c20d4b7f62dcda794b6'",
+      "AUDIT = 'f88b003ae927fcae79f262c5606d630a315e1259eec8545cd911ec70bda8e587'",
+      "RUNTIMES = ['{python312}', '{bin}/python3.11']",
+      "",
+      "def sha(path): return hashlib.sha256(path.read_bytes()).hexdigest()",
+      "def write(name, value):",
+      "    with (E / name).open('x') as f: json.dump(value, f, sort_keys=True, indent=2, allow_nan=False); f.write('\\n')",
+      "def snapshot():",
+      "    return {str(p.relative_to(S)): {'sha256': sha(p), 'bytes': p.stat().st_size, 'mtime_ns': str(p.stat().st_mtime_ns)} for p in sorted(S.rglob('*')) if p.is_file()}",
+      "def outward(value, upper=False):",
+      "    value = F(value) * 10 ** 6; n = -((-value.numerator) // value.denominator) if upper else value.numerator // value.denominator",
+      "    sign = '-' if n < 0 else ''; n = abs(n)",
+      "    return sign + str(n // 10 ** 6) + '.' + str(n % 10 ** 6).zfill(6)",
+      "",
+      "def tables(report):",
+      "    cases = []; phases = []",
+      "    for row in report['cases']:",
+      "        item = {k: row[k] for k in ['case_id', 'acceleration_cap_rad_s2', 'inertia_profile_id', 'parent_row_sha256', 'status']}",
+      "        item.update(signed_work_J='', positive_work_J='', negative_work_magnitude_J='', roll_only_positive_work_J='', sampled_moment_norm_Nm='', sampled_abs_power_W='', held_bank_counterexample_phases='', actuator_electrical_energy_Wh='')",
+      "        if row['status'] == 'ok':",
+      "            r = row['result']; w = r['work_totals']['1024']; item.update(signed_work_J=w['signed_J'], positive_work_J=w['positive_J'], negative_work_magnitude_J=w['negative_magnitude_J'], roll_only_positive_work_J=r['positive_work_roll_only_total_J'], sampled_moment_norm_Nm=r['sampled_max_moment_norm_Nm'], sampled_abs_power_W=r['sampled_max_abs_power_W'], held_bank_counterexample_phases=r['held_bank_counterexample_phases'], actuator_electrical_energy_Wh='null')",
+      "            for p in r['phases']:",
+      "                phases.append({**{k: row[k] for k in ['case_id', 'acceleration_cap_rad_s2', 'inertia_profile_id']}, **{k: p[k] for k in ['phase_index', 'label', 'duration_s', 'initial_kinetic_energy_J', 'final_kinetic_energy_J', 'sampled_max_moment_norm_Nm', 'sampled_max_abs_power_W', 'nonzero_held_bank', 'held_bank_roll_moment_Nm', 'sampled_max_moment_witness_u_exact']}, **p['work']['1024']})",
+      "        cases.append(item)",
+      "    return cases, phases",
+      "",
+      "def main():",
+      "    parser = argparse.ArgumentParser(); parser.add_argument('mode', choices=['snapshot', 'replay', 'refusals', 'fnd', 'presentation']); args = parser.parse_args()",
+      "    assert sha(S / 'freeze.json') == FREEZE and sha(S / 'results/study.json') == STUDY and sha(S / 'results/independent.json') == AUDIT",
+      "    sys.path.insert(0, str(S)); import study",
+      "    protocol, _ = study.checked(FREEZE); report = study.load((S / 'results/study.json').read_bytes()); independent = study.load((S / 'results/independent.json').read_bytes()); assert independent['status'] == 'PASS'",
+      "    before = snapshot()",
+      "    if args.mode == 'snapshot': write('attitude-inertia-frozen-snapshot.json', {'files': before})",
+      "    elif args.mode == 'replay':",
+      "        checks = []",
+      "        for runtime in RUNTIMES:",
+      "            for action in ['replay', 'audit-replay']:",
+      "                cmd = [runtime, '-B', str(S / 'study.py'), action, '--freeze-sha256', FREEZE, '--study-sha256', STUDY, '--audit-sha256', AUDIT]",
+      "                result = subprocess.run(cmd, cwd=O, text=True, capture_output=True); checks.append({'command': cmd, 'exit_code': result.returncode, 'stdout': result.stdout, 'stderr': result.stderr})",
+      "                print(action, runtime, result.returncode, flush=True)",
+      "                if result.returncode:",
+      "                    write('attitude-inertia-replay.json', {'status': 'RETAINED_FAILURE', 'exact_replays': sum(c['exit_code'] == 0 for c in checks), 'checks': checks}); raise ValueError('first replay refused; retained')",
+      "        write('attitude-inertia-replay.json', {'status': 'PASS', 'exact_replays': len(checks), 'checks': checks})",
+      "    elif args.mode == 'refusals':",
+      "        import audit",
+      "        baseline = audit.check(report, protocol, False); assert baseline['status'] == 'PASS'",
+      "        variants = []",
+      "        def change(name, fn):",
+      "            value = deepcopy(report); fn(value); variants.append((name, value))",
+      "        def good(value): return value['cases'][4]",
+      "        change('scheduled_row_removed', lambda v: v['cases'].pop())",
+      "        change('source_digest_forged', lambda v: good(v).__setitem__('parent_row_sha256', '0' * 64))",
+      "        change('case_identity_forged', lambda v: good(v).__setitem__('case_id', 'foreign'))",
+      "        change('profile_identity_forged', lambda v: good(v).__setitem__('inertia_profile_id', 'identified'))",
+      "        change('source_exclusion_promoted', lambda v: v['cases'][0].__setitem__('status', 'ok'))",
+      "        change('acceleration_identity_forged', lambda v: good(v).__setitem__('acceleration_cap_rad_s2', 1.))",
+      "        change('inertia_assignment_forged', lambda v: good(v)['result'].__setitem__('principal_inertias_kg_m2_exact', ['1', '1', '1']))",
+      "        change('electrical_energy_invented', lambda v: good(v)['result'].__setitem__('actuator_electrical_energy_Wh', 0.))",
+      "        change('identified_electrical_port_promoted', lambda v: v.__setitem__('actuator_electrical_energy_identified', True))",
+      "        change('physical_validation_promoted', lambda v: v.__setitem__('physical_validation', True))",
+      "        change('parent_propulsion_modified', lambda v: good(v)['result'].__setitem__('parent_propulsion_energy_modified', True))",
+      "        change('flight_authority_promoted', lambda v: v.__setitem__('control_authority', 'flight'))",
+      "        checks = []",
+      "        for name, value in variants:",
+      "            result = audit.check(value, protocol, False); assert result['status'] == 'RETAINED_DENIALS' and result['errors'], name",
+      "            checks.append({'mutation': name, 'denied': True, 'structured_errors': result['errors']})",
+      "        write('attitude-inertia-refusals.json', {'status': 'PASS', 'negative_payloads': len(checks), 'checks': checks, 'scope': 'Complete576-row source identity,inertia assignment and evidence/energy-port interpretation admission. Dynamics/variation controls disabled only for these structural negatives;full first audit includes them. No input-provider narrowing,source mutation or expected-report cache.'})",
+      "    elif args.mode == 'fnd':",
+      "        sys.path.insert(0, str(O.parent / 'research-contracts/src')); from research_contracts import validate",
+      "        obj = {'schema_version': '0.1.0', 'artifact_id': 'ae01-attitude-inertia-v1', 'artifact_type': 'PrescribedRigidBodyMomentWorkAudit', 'project_id': 'AE-01', 'producer_version': '1.0.0', 'evidence_class': 'derived', 'payload_path': 'successors/attitude-inertia-v1/results/independent.json', 'payload_sha256': AUDIT, 'payload_schema': 'ae01/attitude-inertia-audit/1.0.0', 'units': {'moment': 'N m', 'work': 'J', 'power': 'W', 'inertia': 'kg m2', 'angular_rate': 'rad/s'}, 'provenance': {'created_at': datetime.now(timezone.utc).isoformat(), 'producer_revision': 'sha256:' + sha(S / 'study.py'), 'source_refs': ['urn:sha256:' + FREEZE, 'urn:sha256:' + STUDY], 'parent_artifact_ids': ['ae01-smooth-bank-v1']}, 'limitations': protocol['limits'] + ['FND validates structure/integrity,not actual inertia,moments,actuator energy or operating authority.']}",
+      "        assert not validate(obj, 'artifact', root=O); checks = []",
+      "        for key, value in [('payload_sha256', '0' * 64), ('payload_path', '../escape.json'), ('schema_version', '99')]:",
+      "            bad = deepcopy(obj); bad[key] = value; errors = validate(bad, 'artifact', root=O); assert errors; checks.append({'field': key, 'denied': True, 'errors': errors})",
+      "        write('attitude-inertia-v1.artifact.json', obj); write('attitude-inertia-fnd.json', {'status': 'PASS', 'envelopes': 1, 'tamper_denials': 3, 'checks': checks, 'runtime': 'existing Python3.12 only', 'base3_11_FND_executed': False, 'new_dependencies_or_environments': 0})",
+      "    else:",
+      "        groups = tables(report); names = ['attitude-inertia-cases.csv', 'attitude-inertia-phases.csv']",
+      "        for name, rows in zip(names, groups):",
+      "            with (E / name).open('x', newline='') as f:",
+      "                writer = csv.DictWriter(f, fieldnames=list(rows[0])); writer.writeheader(); writer.writerows(rows)",
+      "        display = []",
+      "        for cap in [.15, .6]:",
+      "            for profile in ['compact', 'spanwise']:",
+      "                rows = [r['result'] for r in report['cases'] if r['status'] == 'ok' and r['acceleration_cap_rad_s2'] == cap and r['inertia_profile_id'] == profile]; metrics = {}",
+      "                for key in ['positive_work_J', 'sampled_max_moment_norm_Nm']:",
+      "                    values = [F(r['work_totals']['1024']['positive_J'] if key == 'positive_work_J' else r[key]) for r in rows]",
+      "                    metrics[key] = {'minimum_exact': str(min(values)), 'maximum_exact': str(max(values)), 'outward_range': [outward(min(values)), outward(max(values), True)]}",
+      "                display.append({'acceleration_cap_rad_s2': cap, 'inertia_profile_id': profile, 'histories': len(rows), 'held_bank_counterexample_phases': sum(r['held_bank_counterexample_phases'] for r in rows), 'metrics': metrics})",
+      "        admitted = [r['result'] for r in report['cases'] if r['status'] == 'ok']",
+      "        write('attitude-inertia-numerical-summary.json', {'status': 'PASS', 'CSV_rows': dict(zip(names, map(len, groups))), 'CSV_sha256': {n: sha(E / n) for n in names}, 'display_rows': display, 'outcomes': dict(Counter(r['status'] for r in report['cases'])), 'maximum_abs_signed_connector_work_J': max(abs(r['work_totals']['1024']['signed_J']) for r in admitted), 'held_bank_counterexample_phases': sum(r['held_bank_counterexample_phases'] for r in admitted), 'actuator_electrical_energy_identified': False, 'sampled_peak_is_continuous_upper_bound': False, 'physical_uncertainty_bounds': False})",
+      "    assert snapshot() == before",
+      "    print('PASS', args.mode, flush=True)",
+      "",
+      "if __name__ == '__main__': main()"
+    ]
+  },
+  {
+    "source": "docs/results/2026/11-18/check_attitude_inertia_native.py",
+    "original_sha256": "6440d9c13a3d2cf7f72d22856087e11b0e0cea07f3f3847cc10df3b1156019a9",
+    "content": [
+      "\"\"\"Required owner checks with existing interpreters; no source/output overwrite.\"\"\"",
+      "import json",
+      "import os",
+      "from pathlib import Path",
+      "import subprocess",
+      "",
+      "O = Path(__file__).resolve().parents[4]; E = Path(__file__).resolve().parent",
+      "PY312 = '{python312}'; PY311 = '{bin}/python3.11'",
+      "",
+      "def main():",
+      "    commands = [(p, ['-m', 'unittest', 'discover', '-s', 'successors/attitude-inertia-v1/tests/unit']) for p in [PY312, PY311]]",
+      "    commands += [(PY312, args) for args in [['-m', 'unittest', 'discover', '-s', 'tests/unit'], ['scripts/verify.py'], ['scripts/study.py', 'replay', 'main'], ['scripts/analyze.py', 'main', '--check'], ['scripts/export.py', '--check'], ['scripts/check_contracts.py', '--contracts-repo', '../research-contracts']]]",
+      "    checks = []",
+      "    for runtime, args in commands:",
+      "        p = subprocess.run([runtime, '-B', *args], cwd=O, env={**os.environ, 'PYTHONPATH': str(O / 'src'), 'PYTHONDONTWRITEBYTECODE': '1'}, text=True, capture_output=True)",
+      "        checks.append({'runtime': runtime, 'command': args, 'exit_code': p.returncode, 'stdout': p.stdout, 'stderr': p.stderr}); print(args, p.returncode, flush=True)",
+      "        if p.returncode: break",
+      "    status = 'PASS' if len(checks) == len(commands) and all(c['exit_code'] == 0 for c in checks) else 'RETAINED_FAILURE'",
+      "    with (E / 'attitude-inertia-native-checks.json').open('x') as f:",
+      "        json.dump({'status': status, 'checks': checks, 'new_unit_controls_per_runtime': 29, 'historical_pilot': 'Prior launcher/transport refusals and successful exact-original-source replay preserved;not rerun by this command.', 'current_copied_source_export_or_fresh_install': 'NOT_EXECUTED_storage_guard_failed', 'new_dependencies_or_environments': 0}, f, sort_keys=True, indent=2); f.write('\\n')",
+      "    assert status == 'PASS'",
+      "",
+      "if __name__ == '__main__': main()"
+    ]
+  },
+  {
+    "source": "docs/results/2026/11-18/check_lift_alignment.py",
+    "original_sha256": "4ff85add9fb089827ab560093431b8b5cd9ccb69848a5f1355721c1871387a64",
+    "content": [
+      "\"\"\"Postcapture portability, orientation admission, FND and inherited-value transport.\"\"\"",
+      "import argparse",
+      "from collections import Counter",
+      "from copy import deepcopy",
+      "import csv",
+      "from datetime import datetime, timezone",
+      "import hashlib",
+      "import json",
+      "from pathlib import Path",
+      "import subprocess",
+      "import sys",
+      "",
+      "O = Path(__file__).resolve().parents[4]; E = Path(__file__).resolve().parent; S = O / 'successors/lift-aligned-attitude-v1'",
+      "FREEZE = '9e799a5b99e512b5efd9db7e86637460521b6e5d4b494bc61039aa03a468cf84'",
+      "STUDY = 'a06cf8e21d8f5b8664b888ce5fc828f4a579a43b04dd618a331cbf7220547f12'",
+      "AUDIT = '9b07a3b65c5809235170c2df0a885003b098e375ad7c2107d8a4604c7fdb4321'",
+      "RUNTIMES = ['{python312}', '{bin}/python3.11']",
+      "",
+      "def sha(path): return hashlib.sha256(path.read_bytes()).hexdigest()",
+      "def write(name, value):",
+      "    with (E / name).open('x') as f: json.dump(value, f, sort_keys=True, indent=2, allow_nan=False); f.write('\\n')",
+      "def snapshot():",
+      "    return {str(p.relative_to(S)): {'sha256': sha(p), 'bytes': p.stat().st_size, 'mtime_ns': str(p.stat().st_mtime_ns)} for p in sorted(S.rglob('*')) if p.is_file()}",
+      "",
+      "def tables(report, mechanics):",
+      "    cases = []; phases = []",
+      "    for row, old in zip(report['cases'], mechanics['cases']):",
+      "        item = {k: row[k] for k in ['case_id', 'acceleration_cap_rad_s2', 'inertia_profile_id', 'status', 'mechanical_parent_row_sha256', 'path_parent_row_sha256']}",
+      "        item.update(phase_count='', old_incompatible_phase_count='', maximum_new_force_residual_N='', maximum_old_force_discrepancy_N='', inherited_positive_work_J='', inherited_sampled_moment_norm_Nm='', scalar_work_reintegrated=False, actuator_electrical_energy_Wh='')",
+      "        if row['status'] == 'ok':",
+      "            value = row['result']; old_value = old['result']; p = value['phases']",
+      "            item.update(phase_count=len(p), old_incompatible_phase_count=sum(not q['old_lift_composition_compatible_continuously'] for q in p), maximum_new_force_residual_N=max(q['maximum_aligned_force_residual_N'] for q in p), maximum_old_force_discrepancy_N=max(q['old_force_discrepancy_witness']['old_force_discrepancy_norm_N'] for q in p), inherited_positive_work_J=old_value['work_totals']['1024']['positive_J'], inherited_sampled_moment_norm_Nm=old_value['sampled_max_moment_norm_Nm'], actuator_electrical_energy_Wh='null')",
+      "            for q in p:",
+      "                witness = q['old_force_discrepancy_witness']; moment = q['corrected_sampled_moment_witness_Nm']",
+      "                phases.append({**{k: row[k] for k in ['case_id', 'acceleration_cap_rad_s2', 'inertia_profile_id']}, **{k: q[k] for k in ['phase_index', 'label', 'parent_phase_sha256', 'inherited_scalar_packet_sha256', 'old_lift_composition_compatible_continuously', 'maximum_aligned_force_residual_N', 'maximum_newton_residual_N', 'corrected_held_bank_roll_moment_Nm']}, 'corrected_moment_witness_x_Nm': moment[0], 'corrected_moment_witness_y_Nm': moment[1], 'corrected_moment_witness_z_Nm': moment[2], 'old_discrepancy_witness_N': witness['old_force_discrepancy_norm_N'], 'witness_u': witness['u'], 'witness_heading_rad': witness['heading_rad']})",
+      "        cases.append(item)",
+      "    return cases, phases",
+      "",
+      "def main():",
+      "    p = argparse.ArgumentParser(); p.add_argument('mode', choices=['snapshot', 'replay', 'refusals', 'fnd', 'presentation']); args = p.parse_args()",
+      "    assert sha(S / 'freeze.json') == FREEZE and sha(S / 'results/study.json') == STUDY and sha(S / 'results/independent.json') == AUDIT",
+      "    sys.path.insert(0, str(S)); import study",
+      "    protocol, mechanics, paths = study.checked(FREEZE); report = study.load((S / 'results/study.json').read_bytes()); independent = study.load((S / 'results/independent.json').read_bytes()); assert independent['status'] == 'PASS'",
+      "    before = snapshot()",
+      "    if args.mode == 'snapshot': write('lift-alignment-frozen-snapshot.json', {'files': before})",
+      "    elif args.mode == 'replay':",
+      "        checks = []",
+      "        for runtime in RUNTIMES:",
+      "            for action in ['replay', 'audit-replay']:",
+      "                command = [runtime, '-B', str(S / 'study.py'), action, '--freeze-sha256', FREEZE, '--study-sha256', STUDY, '--audit-sha256', AUDIT]",
+      "                result = subprocess.run(command, cwd=O, text=True, capture_output=True); checks.append({'command': command, 'exit_code': result.returncode, 'stdout': result.stdout, 'stderr': result.stderr}); print(action, runtime, result.returncode, flush=True)",
+      "                if result.returncode:",
+      "                    write('lift-alignment-replay.json', {'status': 'RETAINED_FAILURE', 'exact_replays': sum(c['exit_code'] == 0 for c in checks), 'checks': checks}); raise ValueError('first replay refusal retained')",
+      "        write('lift-alignment-replay.json', {'status': 'PASS', 'exact_replays': len(checks), 'checks': checks})",
+      "    elif args.mode == 'refusals':",
+      "        import audit",
+      "        baseline = audit.check(report, protocol, False); assert baseline['status'] == 'PASS'",
+      "        variants = []",
+      "        def change(name, function):",
+      "            bad = deepcopy(report); function(bad); variants.append((name, bad))",
+      "        def result(value): return value['cases'][4]['result']",
+      "        def phase(value): return result(value)['phases'][0]",
+      "        change('source_row_removed', lambda v: v['cases'].pop())",
+      "        change('body_axes_changed', lambda v: result(v).__setitem__('body_axes', 'forward-right-down'))",
+      "        change('old_attitude_reintroduced', lambda v: result(v).__setitem__('attitude', protocol['old_attitude']))",
+      "        change('lift_axis_reversed', lambda v: result(v).__setitem__('lift_axis_body', [0, 0, -1]))",
+      "        change('moment_sign_mapping_erased', lambda v: phase(v)['corrected_sampled_moment_witness_Nm'].__setitem__(0, 1.))",
+      "        change('parent_phase_hash_forged', lambda v: phase(v).__setitem__('parent_phase_sha256', '0' * 64))",
+      "        change('scalar_packet_hash_forged', lambda v: phase(v).__setitem__('inherited_scalar_packet_sha256', '0' * 64))",
+      "        change('whole_phase_old_alignment_promoted', lambda v: phase(v).__setitem__('old_lift_composition_compatible_continuously', True))",
+      "        change('electrical_energy_invented', lambda v: result(v).__setitem__('actuator_electrical_energy_Wh', 0.))",
+      "        change('inherited_work_promoted_to_reintegration', lambda v: v.__setitem__('scalar_work_reintegrated', True))",
+      "        change('source_exclusion_promoted', lambda v: v['cases'][0].__setitem__('status', 'ok'))",
+      "        change('physical_validation_promoted', lambda v: v.__setitem__('physical_validation', True))",
+      "        checks = []",
+      "        for name, value in variants:",
+      "            outcome = audit.check(value, protocol, False); assert outcome['status'] == 'RETAINED_DENIALS' and outcome['errors'], name",
+      "            checks.append({'mutation': name, 'denied': True, 'structured_errors': outcome['errors']})",
+      "        write('lift-alignment-refusals.json', {'status': 'PASS', 'negative_payloads': len(checks), 'checks': checks, 'scope': 'Full576-row exact source/scalar/vector/axis/interpretation admission,including every4032phase packet. Independent force/momentum probes disabled only for these structural negatives;first full audit includes them. No input-provider narrowing or source mutation.'})",
+      "    elif args.mode == 'fnd':",
+      "        sys.path.insert(0, str(O.parent / 'research-contracts/src')); from research_contracts import validate",
+      "        obj = {'schema_version': '0.1.0', 'artifact_id': 'ae01-lift-aligned-attitude-v1', 'artifact_type': 'LiftAlignedAttitudeCompositionAudit', 'project_id': 'AE-01', 'producer_version': '1.0.0', 'evidence_class': 'derived', 'payload_path': 'successors/lift-aligned-attitude-v1/results/independent.json', 'payload_sha256': AUDIT, 'payload_schema': 'ae01/lift-aligned-attitude-audit/1.0.0', 'units': {'force': 'N', 'moment': 'N m', 'work': 'J', 'angular_rate': 'rad/s'}, 'provenance': {'created_at': datetime.now(timezone.utc).isoformat(), 'producer_revision': 'sha256:' + sha(S / 'study.py'), 'source_refs': ['urn:sha256:' + FREEZE, 'urn:sha256:' + STUDY], 'parent_artifact_ids': ['ae01-attitude-inertia-v1']}, 'limitations': protocol['limits'] + ['FND validates structure/integrity,not actual aerodynamic alignment,actuator performance or flight authority.']}",
+      "        assert not validate(obj, 'artifact', root=O); checks = []",
+      "        for key, value in [('payload_sha256', '0' * 64), ('payload_path', '../escape.json'), ('schema_version', '99')]:",
+      "            bad = deepcopy(obj); bad[key] = value; errors = validate(bad, 'artifact', root=O); assert errors; checks.append({'field': key, 'denied': True, 'errors': errors})",
+      "        write('lift-alignment-v1.artifact.json', obj); write('lift-alignment-fnd.json', {'status': 'PASS', 'envelopes': 1, 'tamper_denials': 3, 'checks': checks, 'runtime': 'existing Python3.12 only', 'base3_11_FND_executed': False, 'new_dependencies_or_environments': 0})",
+      "    else:",
+      "        groups = tables(report, mechanics); names = ['lift-alignment-cases.csv', 'lift-alignment-phases.csv']",
+      "        for name, rows in zip(names, groups):",
+      "            with (E / name).open('x', newline='') as f:",
+      "                writer = csv.DictWriter(f, fieldnames=list(rows[0])); writer.writeheader(); writer.writerows(rows)",
+      "        admitted = [r['result'] for r in report['cases'] if r['status'] == 'ok']; phases = [p for r in admitted for p in r['phases']]",
+      "        display = []",
+      "        for cap in [.15, .6]:",
+      "            selected = [r for r in report['cases'] if r['status'] == 'ok' and r['acceleration_cap_rad_s2'] == cap]; pp = [p for r in selected for p in r['result']['phases']]",
+      "            display.append({'acceleration_cap_rad_s2': cap, 'histories': len(selected), 'unique_source_paths': len({r['case_id'] for r in selected}), 'old_incompatible_phases': sum(not p['old_lift_composition_compatible_continuously'] for p in pp), 'phase_count': len(pp), 'maximum_new_force_residual_N': max(p['maximum_aligned_force_residual_N'] for p in pp), 'maximum_old_discrepancy_N': max(p['old_force_discrepancy_witness']['old_force_discrepancy_norm_N'] for p in pp)})",
+      "        write('lift-alignment-numerical-summary.json', {'status': 'PASS', 'CSV_rows': dict(zip(names, map(len, groups))), 'CSV_sha256': {n: sha(E / n) for n in names}, 'outcomes': dict(Counter(r['status'] for r in report['cases'])), 'display_rows': display, 'phase_count': len(phases), 'old_incompatible_phases': sum(not p['old_lift_composition_compatible_continuously'] for p in phases), 'inherited_scalar_packets': len(admitted) + len(phases), 'maximum_new_force_residual_N': max(p['maximum_aligned_force_residual_N'] for p in phases), 'maximum_newton_residual_N': max(p['maximum_newton_residual_N'] for p in phases), 'maximum_old_discrepancy_N': max(p['old_force_discrepancy_witness']['old_force_discrepancy_norm_N'] for p in phases), 'scalar_work_reintegrated': False, 'physical_uncertainty_bounds': False})",
+      "    assert snapshot() == before",
+      "    print('PASS', args.mode, flush=True)",
+      "",
+      "if __name__ == '__main__': main()"
+    ]
+  },
+  {
+    "source": "docs/results/2026/11-18/check_lift_alignment_native.py",
+    "original_sha256": "df554e868e4cda0a587e2f3a9a1fd7e671d9f9bfdc30c8d230079be26c33d95a",
+    "content": [
+      "\"\"\"Required existing-interpreter owner checks; no install or historical rewrite.\"\"\"",
+      "import json",
+      "import os",
+      "from pathlib import Path",
+      "import subprocess",
+      "",
+      "O = Path(__file__).resolve().parents[4]; E = Path(__file__).resolve().parent",
+      "PY312 = '{python312}'; PY311 = '{bin}/python3.11'",
+      "",
+      "def main():",
+      "    commands = [(p, ['-m', 'unittest', 'discover', '-s', 'successors/lift-aligned-attitude-v1/tests/unit']) for p in [PY312, PY311]]",
+      "    commands += [(PY312, args) for args in [['-m', 'unittest', 'discover', '-s', 'tests/unit'], ['scripts/verify.py'], ['scripts/study.py', 'replay', 'main'], ['scripts/analyze.py', 'main', '--check'], ['scripts/export.py', '--check'], ['scripts/check_contracts.py', '--contracts-repo', '../research-contracts']]]",
+      "    checks = []",
+      "    for runtime, args in commands:",
+      "        p = subprocess.run([runtime, '-B', *args], cwd=O, env={**os.environ, 'PYTHONPATH': str(O / 'src'), 'PYTHONDONTWRITEBYTECODE': '1'}, text=True, capture_output=True)",
+      "        checks.append({'runtime': runtime, 'command': args, 'exit_code': p.returncode, 'stdout': p.stdout, 'stderr': p.stderr}); print(args, p.returncode, flush=True)",
+      "        if p.returncode: break",
+      "    status = 'PASS' if len(checks) == len(commands) and all(c['exit_code'] == 0 for c in checks) else 'RETAINED_FAILURE'",
+      "    with (E / 'lift-alignment-native-checks.json').open('x') as f:",
+      "        json.dump({'status': status, 'checks': checks, 'new_unit_controls_per_runtime': 24, 'prior_historical_pilot_and_CSV_readback_failures': 'Preserved unchanged;not rerun or relabeled by this increment.', 'current_copied_source_export_or_fresh_install': 'NOT_EXECUTED_storage_guard_failed', 'new_dependencies_or_environments': 0}, f, sort_keys=True, indent=2); f.write('\\n')",
+      "    assert status == 'PASS'",
+      "",
+      "if __name__ == '__main__': main()"
+    ]
+  },
+  {
+    "source": "docs/results/2026/11-18/check_smooth_bank.py",
+    "original_sha256": "66915e24ffcf907820036f7e8aab27d54ed7192a5af1064d16530c493b713946",
+    "content": [
+      "\"\"\"Postcapture transport, exact readback, portability and malformed-report checks.\"\"\"",
+      "import argparse",
+      "from collections import Counter",
+      "from copy import deepcopy",
+      "import csv",
+      "from datetime import datetime, timezone",
+      "from fractions import Fraction as F",
+      "import hashlib",
+      "import json",
+      "from pathlib import Path",
+      "import subprocess",
+      "import sys",
+      "",
+      "O = Path(__file__).resolve().parents[4]; E = Path(__file__).resolve().parent; S = O / 'successors/smooth-bank-v1'",
+      "FREEZE = '60f7537ee5cc01d57bd8f52fd4fc769c0b2056c41939acc14e8ff6c5a12c6112'",
+      "STUDY = '61133e8ff82ae9ff873135e58d901bc4428365ea2f7acc3fee327f5cf1648363'",
+      "AUDIT = 'cbc4d0f736ad22eacada614ac152a6cafa145f43dafa398cf0649c976559b32d'",
+      "RUNTIMES = ['{python312}', '{bin}/python3.11']",
+      "",
+      "def sha(path): return hashlib.sha256(path.read_bytes()).hexdigest()",
+      "def write(name, value):",
+      "    with (E / name).open('x') as stream:",
+      "        json.dump(value, stream, sort_keys=True, indent=2, allow_nan=False); stream.write('\\n')",
+      "def snapshot():",
+      "    return {str(p.relative_to(S)): {'sha256': sha(p), 'bytes': p.stat().st_size, 'mtime_ns': str(p.stat().st_mtime_ns)} for p in sorted(S.rglob('*')) if p.is_file()}",
+      "def outward(value, upper=False):",
+      "    v = F(value) * 10 ** 6; n = -((-v.numerator) // v.denominator) if upper else v.numerator // v.denominator",
+      "    sign = '-' if n < 0 else ''; n = abs(n)",
+      "    return sign + str(n // 10 ** 6) + '.' + str(n % 10 ** 6).zfill(6)",
+      "",
+      "def tables(report, parent):",
+      "    old = {r['case_id']: r for r in parent['cases']}; cases = []; segments = []",
+      "    for row in report['cases']:",
+      "        item = {'case_id': row['case_id'], 'acceleration_cap_rad_s2': row['acceleration_cap_rad_s2'], 'status': row['status'], 'path_status': '', 'duration_s': '', 'length_m': '', 'energy_Wh': '', 'parent_duration_s': '', 'parent_energy_Wh': '', 'duration_change_s_exact': '', 'energy_change_Wh_exact': '', 'relative_energy_change_percent_exact': '', 'peak_roll_rate_rad_s': '', 'peak_roll_acceleration_rad_s2': '', 'position_closure_m': '', 'primary_refinement_m': ''}",
+      "        if row['status'] == 'ok' and 'duration_s' in row['result']:",
+      "            result = row['result']; prior = old[row['case_id']]['result']; item['path_status'] = result['status']",
+      "            for k in ['duration_s', 'length_m', 'energy_Wh', 'peak_roll_rate_rad_s', 'peak_roll_acceleration_rad_s2', 'position_closure_m', 'primary_refinement_m']: item[k] = result[k]",
+      "            item.update(parent_duration_s=prior['duration_s'], parent_energy_Wh=prior['energy_Wh'], duration_change_s_exact=str(F(result['duration_s']) - F(prior['duration_s'])), energy_change_Wh_exact=str(F(result['energy_Wh']) - F(prior['energy_Wh'])), relative_energy_change_percent_exact=str(100 * (F(result['energy_Wh']) - F(prior['energy_Wh'])) / F(prior['energy_Wh'])))",
+      "            for i, phase in enumerate(result['segments']):",
+      "                segments.append({'case_id': row['case_id'], 'acceleration_cap_rad_s2': row['acceleration_cap_rad_s2'], 'segment_index': i, **phase})",
+      "        cases.append(item)",
+      "    return cases, segments",
+      "",
+      "def main():",
+      "    parser = argparse.ArgumentParser(); parser.add_argument('mode', choices=['snapshot', 'replay', 'forgeries', 'fnd', 'presentation']); args = parser.parse_args()",
+      "    assert sha(S / 'freeze.json') == FREEZE and sha(S / 'results/study.json') == STUDY and sha(S / 'results/independent.json') == AUDIT",
+      "    sys.path.insert(0, str(S)); import study",
+      "    protocol, _, parent = study.checked(FREEZE); report = study.load((S / 'results/study.json').read_bytes()); independent = study.load((S / 'results/independent.json').read_bytes()); assert independent['status'] == 'PASS'",
+      "    before = snapshot()",
+      "    if args.mode == 'snapshot': write('smooth-bank-frozen-snapshot.json', {'files': before})",
+      "    elif args.mode == 'replay':",
+      "        checks = []",
+      "        for runtime in RUNTIMES:",
+      "            for action in ['replay', 'audit-replay']:",
+      "                cmd = [runtime, '-B', str(S / 'study.py'), action, '--freeze-sha256', FREEZE, '--study-sha256', STUDY, '--audit-sha256', AUDIT]",
+      "                result = subprocess.run(cmd, cwd=O, text=True, capture_output=True)",
+      "                checks.append({'command': cmd, 'exit_code': result.returncode, 'stdout': result.stdout, 'stderr': result.stderr})",
+      "                print(action, runtime, result.returncode, flush=True)",
+      "                if result.returncode:",
+      "                    write('smooth-bank-replay.json', {'status': 'RETAINED_FAILURE', 'exact_replays': sum(c['exit_code'] == 0 for c in checks), 'checks': checks}); raise ValueError('first exact replay refused; retained')",
+      "        write('smooth-bank-replay.json', {'status': 'PASS', 'exact_replays': len(checks), 'checks': checks})",
+      "    elif args.mode == 'forgeries':",
+      "        import audit",
+      "        baseline = audit.check(report, protocol, False); assert baseline['status'] == 'PASS'",
+      "        variants = []",
+      "        def change(name, action):",
+      "            value = deepcopy(report); action(value); variants.append((name, value))",
+      "        def path(value): return value['cases'][2]['result']",
+      "        change('source_exclusion_promoted', lambda v: v['cases'][0].__setitem__('status', 'ok'))",
+      "        change('registered_variant_removed', lambda v: v['cases'].pop())",
+      "        change('input_spacing_forged', lambda v: v['cases'][2]['input'].__setitem__('spacing_m', 1.))",
+      "        change('acceleration_cap_relaxed', lambda v: path(v).__setitem__('acceleration_cap_rad_s2', 2.))",
+      "        change('ramp_duration_shrunk', lambda v: path(v)['segments'][0].__setitem__('duration_s', .001))",
+      "        change('bank_entry_jump', lambda v: path(v)['segments'][0].__setitem__('bank_from_rad', .01))",
+      "        change('endpoint_forged', lambda v: path(v)['endpoint_refined'].__setitem__(0, 1.))",
+      "        change('energy_comparison_forged', lambda v: v['cases'][2]['matched_parent_difference'].__setitem__('energy_change_Wh', -1.))",
+      "        change('bank_rate_peak_forged', lambda v: path(v).__setitem__('peak_roll_rate_rad_s', 0.))",
+      "        change('holdout_promoted', lambda v: v.__setitem__('independent_holdout', True))",
+      "        change('actuation_energy_promoted', lambda v: v.__setitem__('actuation_energy_included', True))",
+      "        change('physical_validation_promoted', lambda v: v.__setitem__('physical_validation', True))",
+      "        checks = []",
+      "        for name, value in variants:",
+      "            result = audit.check(value, protocol, False); assert result['status'] == 'RETAINED_DENIALS' and result['errors'], name",
+      "            checks.append({'forgery': name, 'denied': True, 'structured_errors': result['errors']}); print('denied', name, flush=True)",
+      "        write('smooth-bank-forgeries.json', {'status': 'PASS', 'negative_payloads': len(checks), 'checks': checks, 'scope': 'Full 288-row frozen input/extrema/accounting audit. RK4 disabled only for malformed-report checks; separate complete independent first audit includes it. No input-provider narrowing, expected-report cache or source mutation.'})",
+      "    elif args.mode == 'fnd':",
+      "        sys.path.insert(0, str(O.parent / 'research-contracts/src')); from research_contracts import validate",
+      "        obj = {'schema_version': '0.1.0', 'artifact_id': 'ae01-smooth-bank-v1', 'artifact_type': 'AccelerationLimitedLaneConnectorAudit', 'project_id': 'AE-01', 'producer_version': '1.0.0', 'evidence_class': 'derived', 'payload_path': 'successors/smooth-bank-v1/results/independent.json', 'payload_sha256': AUDIT, 'payload_schema': 'ae01/smooth-bank-audit/1.0.0', 'units': {'length': 'm', 'time': 's', 'energy': 'Wh', 'angle': 'rad', 'bank_rate': 'rad/s', 'bank_acceleration': 'rad/s2'}, 'provenance': {'created_at': datetime.now(timezone.utc).isoformat(), 'producer_revision': 'sha256:' + sha(S / 'study.py'), 'source_refs': ['urn:sha256:' + FREEZE, 'urn:sha256:' + STUDY], 'parent_artifact_ids': ['ae01-banked-connector-v1.0.1']}, 'limitations': protocol['limits'] + ['FND validates structure/integrity, not path optimality, physics or flight authority.']}",
+      "        assert not validate(obj, 'artifact', root=O); checks = []",
+      "        for key, value in [('payload_sha256', '0' * 64), ('payload_path', '../escape.json'), ('schema_version', '99')]:",
+      "            altered = deepcopy(obj); altered[key] = value; errors = validate(altered, 'artifact', root=O); assert errors; checks.append({'field': key, 'denied': True, 'errors': errors})",
+      "        write('smooth-bank-v1.artifact.json', obj); write('smooth-bank-fnd.json', {'status': 'PASS', 'envelopes': 1, 'tamper_denials': 3, 'checks': checks, 'runtime': 'existing Python3.12 only', 'base3_11_FND_executed': False, 'new_dependencies_or_environments': 0, 'physical_validation': False})",
+      "    else:",
+      "        groups = tables(report, parent); names = ['smooth-bank-cases.csv', 'smooth-bank-segments.csv']",
+      "        for name, rows in zip(names, groups):",
+      "            with (E / name).open('x', newline='') as stream:",
+      "                writer = csv.DictWriter(stream, fieldnames=list(rows[0])); writer.writeheader(); writer.writerows(rows)",
+      "        summaries = []",
+      "        for cap in protocol['acceleration_caps_rad_s2']:",
+      "            rows = [r for r in groups[0] if r['acceleration_cap_rad_s2'] == cap and r['status'] == 'ok']; metrics = {}",
+      "            for key in ['duration_change_s_exact', 'energy_change_Wh_exact', 'relative_energy_change_percent_exact']:",
+      "                values = [F(r[key]) for r in rows]; metrics[key] = {'minimum_exact': str(min(values)), 'maximum_exact': str(max(values)), 'outward_range': [outward(min(values)), outward(max(values), True)]}",
+      "            summaries.append({'acceleration_cap_rad_s2': cap, 'matched_paths': len(rows), 'all_duration_and_energy_changes_positive': all(F(r['duration_change_s_exact']) > 0 and F(r['energy_change_Wh_exact']) > 0 for r in rows), 'metrics': metrics})",
+      "        verified = [r for r in independent['cases'] if r['status'] == 'verified']",
+      "        write('smooth-bank-numerical-summary.json', {'status': 'PASS', 'CSV_rows': dict(zip(names, map(len, groups))), 'CSV_sha256': {n: sha(E / n) for n in names}, 'display_rows': summaries, 'path_outcomes': dict(Counter(r.get('result', {}).get('status', r['status']) for r in report['cases'])), 'independent_maxima': {key: max(r[key] for r in verified) for key in ['position_closure_m', 'refinement_position_m', 'energy_discrepancy_Wh', 'refinement_energy_Wh']}, 'physical_uncertainty_bounds': False})",
+      "    assert snapshot() == before",
+      "    print('PASS', args.mode, flush=True)",
+      "",
+      "if __name__ == '__main__': main()"
+    ]
+  },
+  {
+    "source": "docs/results/2026/11-18/check_smooth_bank_native.py",
+    "original_sha256": "14efa55a2c54913b0928f1705165ce7b92307f0a877908b0396327aa5c6876d4",
+    "content": [
+      "\"\"\"Existing-interpreter native verification, without installation or export copies.\"\"\"",
+      "import json",
+      "import os",
+      "from pathlib import Path",
+      "import subprocess",
+      "import sys",
+      "",
+      "O = Path(__file__).resolve().parents[4]; E = Path(__file__).resolve().parent",
+      "PY312 = '{python312}'",
+      "PY311 = '{bin}/python3.11'",
+      "",
+      "def main():",
+      "    commands = [(p, ['-m', 'unittest', 'discover', '-s', 'successors/smooth-bank-v1/tests/unit']) for p in [PY312, PY311]]",
+      "    commands += [(PY312, args) for args in [",
+      "        ['-m', 'unittest', 'discover', '-s', 'tests/unit'],",
+      "        ['scripts/verify.py'],",
+      "        ['scripts/study.py', 'replay', 'pilot'],",
+      "        ['scripts/study.py', 'replay', 'main'],",
+      "        ['scripts/analyze.py', 'main', '--check'],",
+      "        ['scripts/export.py', '--check'],",
+      "        ['scripts/check_contracts.py', '--contracts-repo', '../research-contracts'],",
+      "    ]]",
+      "    checks = []",
+      "    for runtime, args in commands:",
+      "        result = subprocess.run([runtime, '-B', *args], cwd=O, env={**os.environ, 'PYTHONPATH': str(O / 'src'), 'PYTHONDONTWRITEBYTECODE': '1'}, text=True, capture_output=True)",
+      "        checks.append({'runtime': runtime, 'command': args, 'exit_code': result.returncode, 'stdout': result.stdout, 'stderr': result.stderr})",
+      "        print(args, result.returncode, flush=True)",
+      "        if result.returncode: break",
+      "    status = 'PASS' if len(checks) == len(commands) and all(c['exit_code'] == 0 for c in checks) else 'RETAINED_FAILURE'",
+      "    with (E / 'smooth-bank-native-checks.json').open('x') as stream:",
+      "        json.dump({'status': status, 'checks': checks, 'new_unit_controls_per_runtime': 26, 'current_copied_source_export_or_fresh_install': 'NOT_EXECUTED_storage_guard_failed', 'new_dependencies_or_environments': 0}, stream, sort_keys=True, indent=2); stream.write('\\n')",
+      "    assert status == 'PASS'",
+      "",
+      "if __name__ == '__main__': main()"
+    ]
+  },
+  {
+    "source": "docs/results/2026/11-18/check_smooth_bank_native_followup.py",
+    "original_sha256": "5b02e8195a7841ef7f9a3215df11630fdc7ae0eb665d9823921c085d5cd00497",
+    "content": [
+      "\"\"\"Finish current native checks after retaining the historical pilot refusal.\"\"\"",
+      "import json",
+      "import os",
+      "from pathlib import Path",
+      "import subprocess",
+      "",
+      "O = Path(__file__).resolve().parents[4]; E = Path(__file__).resolve().parent",
+      "PYTHON = '{python312}'",
+      "",
+      "def main():",
+      "    first = json.loads((E / 'smooth-bank-native-checks.json').read_text())",
+      "    assert first['status'] == 'RETAINED_FAILURE'",
+      "    refusal = first['checks'][-1]",
+      "    assert refusal['command'] == ['scripts/study.py', 'replay', 'pilot'] and refusal['exit_code'] == 1 and 'frozen input changed: scripts/study.py' in refusal['stderr']",
+      "    checks = []",
+      "    for args in [['scripts/study.py', 'replay', 'main'], ['scripts/analyze.py', 'main', '--check'], ['scripts/export.py', '--check'], ['scripts/check_contracts.py', '--contracts-repo', '../research-contracts']]:",
+      "        result = subprocess.run([PYTHON, '-B', *args], cwd=O, env={**os.environ, 'PYTHONPATH': str(O / 'src'), 'PYTHONDONTWRITEBYTECODE': '1'}, text=True, capture_output=True)",
+      "        checks.append({'command': args, 'exit_code': result.returncode, 'stdout': result.stdout, 'stderr': result.stderr}); print(args, result.returncode, flush=True)",
+      "        if result.returncode: break",
+      "    status = 'PASS' if len(checks) == 4 and all(c['exit_code'] == 0 for c in checks) else 'RETAINED_FAILURE'",
+      "    with (E / 'smooth-bank-native-followup.json').open('x') as stream:",
+      "        json.dump({'status': status, 'checks': checks, 'historical_pilot_refusal_preserved': True, 'pilot_replay_with_original_source': 'NOT_EXECUTED_no_original_source_checkout_created', 'current_copied_source_export_or_fresh_install': 'NOT_EXECUTED_storage_guard_failed', 'new_dependencies_or_environments': 0}, stream, sort_keys=True, indent=2); stream.write('\\n')",
+      "    assert status == 'PASS'",
+      "",
+      "if __name__ == '__main__': main()"
+    ]
+  },
+  {
+    "source": "docs/results/2026/11-18/check_smooth_bank_pilot.py",
+    "original_sha256": "bb0ed486cbc3bc736233a4f2e30f91c946382e5ac57a0adea737cd290a8ffac9",
+    "content": [
+      "\"\"\"Replay the historical pilot with exact Git-bound source in a tiny owned tempdir.\"\"\"",
+      "import hashlib",
+      "import json",
+      "import os",
+      "from pathlib import Path",
+      "import subprocess",
+      "import tempfile",
+      "",
+      "O = Path(__file__).resolve().parents[4]; E = Path(__file__).resolve().parent",
+      "PYTHON = '{python312}'",
+      "",
+      "def main():",
+      "    freeze_path = O / 'experiments/pilot-freeze.json'; freeze = json.loads(freeze_path.read_text()); revision = freeze['code_revision']",
+      "    sources = {}; bindings = {}",
+      "    for name, expected in freeze['hashes'].items():",
+      "        relative = Path(name); assert not relative.is_absolute() and '..' not in relative.parts",
+      "        result = subprocess.run(['git', 'show', revision + ':' + name], cwd=O, capture_output=True, check=True)",
+      "        raw = result.stdout; digest = hashlib.sha256(raw).hexdigest(); assert digest == expected, name",
+      "        sources[name] = raw; bindings[name] = {'sha256': digest, 'bytes': len(raw)}",
+      "    for name in ['experiments/pilot-freeze.json', 'missions/pilot.json.gz', 'results/pilot/study.json.gz']:",
+      "        sources[name] = (O / name).read_bytes()",
+      "    total = sum(map(len, sources.values())); assert total < 1024 ** 2",
+      "    with tempfile.TemporaryDirectory(prefix='ae01-smooth-bank-historical-pilot-', dir='{tmp}') as temporary:",
+      "        root = Path(temporary)",
+      "        for name, raw in sources.items():",
+      "            path = root / name; path.parent.mkdir(parents=True, exist_ok=True); path.write_bytes(raw)",
+      "        command = [PYTHON, '-B', 'scripts/study.py', 'replay', 'pilot']",
+      "        result = subprocess.run(command, cwd=root, env={**os.environ, 'PYTHONPATH': str(root / 'src'), 'PYTHONDONTWRITEBYTECODE': '1'}, text=True, capture_output=True)",
+      "        matched = (root / 'results/pilot/study.json.gz').read_bytes() == sources['results/pilot/study.json.gz']",
+      "        name = str(root)",
+      "    removed = not Path(name).exists()",
+      "    value = {'status': 'PASS' if result.returncode == 0 and matched and removed else 'RETAINED_FAILURE', 'historical_source_revision': revision, 'source_files_match_original_freeze': bindings, 'bounded_total_temporary_bytes': total, 'maximum_temporary_bytes': 1024 ** 2, 'command': command, 'exit_code': result.returncode, 'stdout': result.stdout, 'stderr': result.stderr, 'original_pilot_output_bytes_preserved': matched, 'temporary_directory_removed': removed, 'current_launcher_refusal_preserved': True, 'current_successor_source_export_or_fresh_install': False, 'new_environments_or_dependencies': 0}",
+      "    with (E / 'smooth-bank-historical-pilot-replay.json').open('x') as stream:",
+      "        json.dump(value, stream, sort_keys=True, indent=2); stream.write('\\n')",
+      "    print(value['status'], 'historical pilot', total, 'bytes', flush=True)",
+      "    assert value['status'] == 'PASS'",
+      "",
+      "if __name__ == '__main__': main()"
+    ]
+  },
+  {
+    "source": "docs/results/2026/11-18/check_smooth_bank_pilot_v1_0_1.py",
+    "original_sha256": "24c6d80b08cfe5f36e3bc1901a60d26ddea8d633833c2a79b9801d0a1f800364",
+    "content": [
+      "\"\"\"Correct historical output transport only; preserve both first replay refusals.\"\"\"",
+      "import gzip",
+      "import hashlib",
+      "import json",
+      "import os",
+      "from pathlib import Path",
+      "import subprocess",
+      "import tempfile",
+      "",
+      "O = Path(__file__).resolve().parents[4]; E = Path(__file__).resolve().parent",
+      "PYTHON = '{python312}'",
+      "",
+      "def main():",
+      "    first = json.loads((E / 'smooth-bank-historical-pilot-replay.json').read_text())",
+      "    assert first['status'] == 'RETAINED_FAILURE' and 'FileNotFoundError' in first['stderr'] and 'results/pilot/study.json' in first['stderr']",
+      "    freeze = json.loads((O / 'experiments/pilot-freeze.json').read_text()); revision = freeze['code_revision']; sources = {}; bindings = {}",
+      "    for name, expected in freeze['hashes'].items():",
+      "        relative = Path(name); assert not relative.is_absolute() and '..' not in relative.parts",
+      "        raw = subprocess.run(['git', 'show', revision + ':' + name], cwd=O, capture_output=True, check=True).stdout",
+      "        digest = hashlib.sha256(raw).hexdigest(); assert digest == expected, name",
+      "        sources[name] = raw; bindings[name] = {'sha256': digest, 'bytes': len(raw)}",
+      "    decoded = gzip.decompress((O / 'results/pilot/study.json.gz').read_bytes())",
+      "    sources['results/pilot/study.json'] = decoded",
+      "    for name in ['experiments/pilot-freeze.json', 'missions/pilot.json.gz']: sources[name] = (O / name).read_bytes()",
+      "    total = sum(map(len, sources.values())); assert total < 4 * 1024 ** 2",
+      "    with tempfile.TemporaryDirectory(prefix='ae01-smooth-bank-historical-pilot-v1-0-1-', dir='{tmp}') as temporary:",
+      "        root = Path(temporary)",
+      "        for name, raw in sources.items():",
+      "            path = root / name; path.parent.mkdir(parents=True, exist_ok=True); path.write_bytes(raw)",
+      "        command = [PYTHON, '-B', 'scripts/study.py', 'replay', 'pilot']",
+      "        result = subprocess.run(command, cwd=root, env={**os.environ, 'PYTHONPATH': str(root / 'src'), 'PYTHONDONTWRITEBYTECODE': '1'}, text=True, capture_output=True)",
+      "        matched = (root / 'results/pilot/study.json').read_bytes() == decoded; name = str(root)",
+      "    removed = not Path(name).exists()",
+      "    value = {'version': 'historical-pilot-transport/1.0.1', 'status': 'PASS' if result.returncode == 0 and matched and removed else 'RETAINED_FAILURE', 'historical_source_revision': revision, 'source_files_match_original_freeze': bindings, 'bounded_total_temporary_bytes': total, 'maximum_temporary_bytes': 4 * 1024 ** 2, 'decoded_original_output_sha256': hashlib.sha256(decoded).hexdigest(), 'command': command, 'exit_code': result.returncode, 'stdout': result.stdout, 'stderr': result.stderr, 'decoded_original_output_bytes_preserved': matched, 'temporary_directory_removed': removed, 'prior_current_launcher_and_missing_plain_JSON_refusals_preserved': True, 'deviation': 'The exact historical script expects results/pilot/study.json. V1 copied only the current gzip transport. V1.0.1 decodes those unchanged authoritative bytes into the expected temporary path; no source, frozen data or outcomes are edited.', 'current_successor_source_export_or_fresh_install': False, 'new_environments_or_dependencies': 0}",
+      "    with (E / 'smooth-bank-historical-pilot-replay-v1.0.1.json').open('x') as stream:",
+      "        json.dump(value, stream, sort_keys=True, indent=2); stream.write('\\n')",
+      "    print(value['status'], 'historical pilot transport1.0.1', total, 'bytes', flush=True)",
+      "    assert value['status'] == 'PASS'",
+      "",
+      "if __name__ == '__main__': main()"
+    ]
+  },
+  {
+    "source": "docs/results/2026/11-18/continuous-moment-audit-replay-312-command.json",
+    "original_sha256": "630e97f15fcf368baa4d80c5ba2b51d303da9db58793dc0ceb3e10336ce52ac6",
+    "content": {
+      "command": [
+        "{python312}",
+        "-B",
+        "successors/continuous-moment-v1/study.py",
+        "audit-replay",
+        "--freeze-sha256",
+        "d75df53e4d1b6225321ecc4d09ab04da5e47f3ecc563bc68bd0ba22e37606dd6",
+        "--study-sha256",
+        "f16f6c8beef49828c2ad6b549f525ff575751f1950df8dd5eec09abec9d48600",
+        "--audit-sha256",
+        "32a59d264f2a74effaccc835074eb3652ea0b01c9cadb86f1cc1ee415498167d"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 114.33789208300004,
+      "stdout_path": "docs/results/2026/11-18/continuous-moment-audit-replay-312.stdout.txt",
+      "stdout_sha256": "cecb219ef2228b590b2595803f6a14d9c3f54f8e186f20174ceef2d15cf81f11",
+      "stderr_path": "docs/results/2026/11-18/continuous-moment-audit-replay-312.stderr.txt",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_study_sha256": "f16f6c8beef49828c2ad6b549f525ff575751f1950df8dd5eec09abec9d48600",
+      "expected_audit_sha256": "32a59d264f2a74effaccc835074eb3652ea0b01c9cadb86f1cc1ee415498167d"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/continuous-moment-development-checks.json",
+    "original_sha256": "a11f5f5a7433e4f11bf661c9f8a68669becaeb16f254b55ea2212bf75f215274",
+    "content": {
+      "status": "PASS",
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "successors/continuous-moment-v1/tests/unit",
+            "-v"
+          ],
+          "exit_code": 0,
+          "stdout": "",
+          "stderr": "test_bank_sign_and_time_reversal_absolute_invariance (test_enclosure.EnvelopeControls.test_bank_sign_and_time_reversal_absolute_invariance) ... ok\ntest_bernstein_acceleration_and_jerk_contain_samples (test_enclosure.EnvelopeControls.test_bernstein_acceleration_and_jerk_contain_samples) ... ok\ntest_exact_square_root_brackets (test_enclosure.EnvelopeControls.test_exact_square_root_brackets) ... ok\ntest_full_euler_point_equivalence (test_enclosure.EnvelopeControls.test_full_euler_point_equivalence) ... ok\ntest_held_bank_needs_gyroscopic_roll (test_enclosure.EnvelopeControls.test_held_bank_needs_gyroscopic_roll) ... ok\ntest_independent_cell_containment (test_enclosure.EnvelopeControls.test_independent_cell_containment) ... ok\ntest_interior_peak_is_not_endpoint_maximum (test_enclosure.EnvelopeControls.test_interior_peak_is_not_endpoint_maximum) ... ok\ntest_invalid_coefficient_or_witness_domain (test_enclosure.EnvelopeControls.test_invalid_coefficient_or_witness_domain) ... ok\ntest_refinement_partition_and_analytic_roll_peak (test_enclosure.EnvelopeControls.test_refinement_partition_and_analytic_roll_peak) ... ok\ntest_resource_stop_preserves_unresolved_enclosure (test_enclosure.EnvelopeControls.test_resource_stop_preserves_unresolved_enclosure) ... ok\ntest_trigonometric_domain_refusal (test_enclosure.EnvelopeControls.test_trigonometric_domain_refusal) ... ok\ntest_trigonometric_interval_crossing_zero (test_enclosure.EnvelopeControls.test_trigonometric_interval_crossing_zero) ... ok\ntest_trigonometric_reference_containment (test_enclosure.EnvelopeControls.test_trigonometric_reference_containment) ... ok\n\n----------------------------------------------------------------------\nRan 13 tests in 0.498s\n\nOK\n"
+        },
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "successors/continuous-moment-v1/tests/unit",
+            "-v"
+          ],
+          "exit_code": 0,
+          "stdout": "",
+          "stderr": "test_bank_sign_and_time_reversal_absolute_invariance (test_enclosure.EnvelopeControls.test_bank_sign_and_time_reversal_absolute_invariance) ... ok\ntest_bernstein_acceleration_and_jerk_contain_samples (test_enclosure.EnvelopeControls.test_bernstein_acceleration_and_jerk_contain_samples) ... ok\ntest_exact_square_root_brackets (test_enclosure.EnvelopeControls.test_exact_square_root_brackets) ... ok\ntest_full_euler_point_equivalence (test_enclosure.EnvelopeControls.test_full_euler_point_equivalence) ... ok\ntest_held_bank_needs_gyroscopic_roll (test_enclosure.EnvelopeControls.test_held_bank_needs_gyroscopic_roll) ... ok\ntest_independent_cell_containment (test_enclosure.EnvelopeControls.test_independent_cell_containment) ... ok\ntest_interior_peak_is_not_endpoint_maximum (test_enclosure.EnvelopeControls.test_interior_peak_is_not_endpoint_maximum) ... ok\ntest_invalid_coefficient_or_witness_domain (test_enclosure.EnvelopeControls.test_invalid_coefficient_or_witness_domain) ... ok\ntest_refinement_partition_and_analytic_roll_peak (test_enclosure.EnvelopeControls.test_refinement_partition_and_analytic_roll_peak) ... ok\ntest_resource_stop_preserves_unresolved_enclosure (test_enclosure.EnvelopeControls.test_resource_stop_preserves_unresolved_enclosure) ... ok\ntest_trigonometric_domain_refusal (test_enclosure.EnvelopeControls.test_trigonometric_domain_refusal) ... ok\ntest_trigonometric_interval_crossing_zero (test_enclosure.EnvelopeControls.test_trigonometric_interval_crossing_zero) ... ok\ntest_trigonometric_reference_containment (test_enclosure.EnvelopeControls.test_trigonometric_reference_containment) ... ok\n\n----------------------------------------------------------------------\nRan 13 tests in 0.496s\n\nOK\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{tmp}/continuous-moment-authored-pool.py"
+          ],
+          "exit_code": 0,
+          "stdout": "{'T2_parallel_control': 'PASS', 'jobs': 2, 'leaves_per_job': 62}\n",
+          "stderr": ""
+        }
+      ],
+      "authored_units_per_runtime": 13,
+      "pure_T2_parallel_jobs": 2,
+      "source_bindings": 95,
+      "source_continuous_matrix_computed": false,
+      "temporary_pool_helper_sha256": "801a6cf6f7337c2bb3ba34b2bf28d60b8a15ad49f335b0bc424d02d197f0b90a",
+      "temporary_pool_helper_removed": true
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/continuous-moment-first-audit-command.json",
+    "original_sha256": "49fecfbee2544b1db63878aee87778cf874fdc31f2b5b282b6fbdb44c5ca50a5",
+    "content": {
+      "command": [
+        "{python312}",
+        "-B",
+        "successors/continuous-moment-v1/study.py",
+        "audit",
+        "--freeze-sha256",
+        "d75df53e4d1b6225321ecc4d09ab04da5e47f3ecc563bc68bd0ba22e37606dd6",
+        "--study-sha256",
+        "f16f6c8beef49828c2ad6b549f525ff575751f1950df8dd5eec09abec9d48600"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 150.66401554099866,
+      "stdout_path": "docs/results/2026/11-18/continuous-moment-first-audit.stdout.txt",
+      "stdout_sha256": "cecb219ef2228b590b2595803f6a14d9c3f54f8e186f20174ceef2d15cf81f11",
+      "stderr_path": "docs/results/2026/11-18/continuous-moment-first-audit.stderr.txt",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/continuous-moment-first-capture-command.json",
+    "original_sha256": "015766fc1f724ee1d619ba0353f2c7c3c32dcfa35d3029b628a98afff98aa1f5",
+    "content": {
+      "command": [
+        "{python312}",
+        "-B",
+        "successors/continuous-moment-v1/study.py",
+        "capture",
+        "--freeze-sha256",
+        "d75df53e4d1b6225321ecc4d09ab04da5e47f3ecc563bc68bd0ba22e37606dd6"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 163.7745567499951,
+      "stdout_path": "docs/results/2026/11-18/continuous-moment-first-capture.stdout.txt",
+      "stdout_sha256": "5c2a3419cd1205723393db5987475d78e5e48b938b8a05d024fe5f8e7fd18e87",
+      "stderr_path": "docs/results/2026/11-18/continuous-moment-first-capture.stderr.txt",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/continuous-moment-native-checks.json",
+    "original_sha256": "393c37b6b98eba994b5b87369ce315ffc0f0657eefdcb10df611c3d6a6b93c09",
+    "content": {
+      "status": "PASS",
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "exit_code": 0,
+          "elapsed_s": 0.16326120799931232,
+          "stdout": "",
+          "stderr": "...................\n----------------------------------------------------------------------\nRan 19 tests in 0.029s\n\nOK\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/verify.py"
+          ],
+          "exit_code": 0,
+          "elapsed_s": 6.840987415998825,
+          "stdout": "{\"candidate_evaluations\": 7776, \"scheduled_outcomes\": 5184, \"synthetic_worlds\": 18, \"families\": 3, \"independent_decimal_intervals\": 1012824, \"maximum_normalized_mass_residual\": 1.6868242160484454e-16, \"maximum_normalized_energy_residual\": 1.4405179163397994e-15, \"refinement_all_resolved\": true, \"disjoint_layouts_and_weather\": true, \"full_candidate_and_failure_denominators\": true, \"physical_validation\": false}\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay",
+            "main"
+          ],
+          "exit_code": 0,
+          "elapsed_s": 4.804179124999791,
+          "stdout": "{\"stage\": \"main\", \"replay\": true, \"scenarios\": 162, \"candidate_evaluations\": 7776, \"scheduled_outcomes\": 5184, \"selected_design_refinements\": 430, \"synthetic_worlds\": 18, \"provider_calls\": 0, \"purchased_spend_EUR\": 0}\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/analyze.py",
+            "main",
+            "--check"
+          ],
+          "exit_code": 0,
+          "elapsed_s": 1.306142582994653,
+          "stdout": "{\"protocol_id\": \"ae01-main-v1\", \"counts\": {\"candidate_evaluations\": 7776, \"provider_calls\": 0, \"purchased_spend_EUR\": 0, \"scenarios\": 162, \"scheduled_outcomes\": 5184, \"selected_design_refinements\": 430, \"synthetic_worlds\": 18}, \"H1\": {\"pairs\": 160, \"worlds\": 18, \"mean\": 0.0, \"interval_97_5\": [0.0, 0.0], \"method\": \"2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only\", \"conclusion\": \"unsupported\", \"unit\": \"kg\", \"direction\": \"joint minus sequential; negative favors joint\", \"missing_pairs\": 2}, \"H2\": {\"pairs\": 162, \"worlds\": 18, \"mean\": -0.005465603769564446, \"interval_97_5\": [-0.013698612518605099, 0.0027239794335461587], \"method\": \"2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only\", \"conclusion\": \"imprecise\", \"unit\": \"fraction\", \"direction\": \"continuous minus gated / continuous; positive favors gating\", \"missing_pairs\": 0, \"coverage_not_lower\": true}, \"nominal_completion\": {\"fixed\": 108, \"sequential\": 160, \"joint\": 162}, \"duty_completion\": {\"continuous\": 162, \"gated\": 162}, \"status_counts\": {\"fixed/uncertainty:nominal\": {\"feasible\": 108, \"unattempted\": 54}, \"fixed/uncertainty:adverse\": {\"feasible\": 54, \"infeasible\": 54, \"unattempted\": 54}, \"fixed/uncertainty:favorable\": {\"feasible\": 108, \"unattempted\": 54}, \"fixed/fault:headwind_outside_domain\": {\"indeterminate\": 108, \"unattempted\": 54}, \"fixed/fault:aged_battery\": {\"feasible\": 54, \"infeasible\": 54, \"unattempted\": 54}, \"fixed/fault:sensor_dropout\": {\"infeasible\": 108, \"unattempted\": 54}, \"fixed/fault:payload_power_spike\": {\"feasible\": 52, \"infeasible\": 56, \"unattempted\": 54}, \"fixed/fault:overweight_integration\": {\"feasible\": 106, \"unattempted\": 54, \"infeasible\": 2}, \"fixed/fault:reserve_exhaustion\": {\"infeasible\": 108, \"unattempted\": 54}, \"fixed/fault:missing_quality_calibration\": {\"indeterminate\": 108, \"unattempted\": 54}, \"sequential/uncertainty:nominal\": {\"feasible\": 160, \"unattempted\": 2}, \"sequential/uncertainty:adverse\": {\"feasible\": 52, \"infeasible\": 108, \"unattempted\": 2}, \"sequential/uncertainty:favorable\": {\"feasible\": 160, \"unattempted\": 2}, \"sequential/fault:headwind_outside_domain\": {\"indeterminate\": 160, \"unattempted\": 2}, \"sequential/fault:aged_battery\": {\"infeasible\": 160, \"unattempted\": 2}, \"sequential/fault:sensor_dropout\": {\"infeasible\": 160, \"unattempted\": 2}, \"sequential/fault:payload_power_spike\": {\"infeasible\": 160, \"unattempted\": 2}, \"sequential/fault:overweight_integration\": {\"feasible\": 52, \"infeasible\": 108, \"unattempted\": 2}, \"sequential/fault:reserve_exhaustion\": {\"infeasible\": 160, \"unattempted\": 2}, \"sequential/fault:missing_quality_calibration\": {\"indeterminate\": 160, \"unattempted\": 2}, \"joint/uncertainty:nominal\": {\"feasible\": 162}, \"joint/uncertainty:adverse\": {\"feasible\": 52, \"infeasible\": 110}, \"joint/uncertainty:favorable\": {\"feasible\": 162}, \"joint/fault:headwind_outside_domain\": {\"indeterminate\": 162}, \"joint/fault:aged_battery\": {\"infeasible\": 162}, \"joint/fault:sensor_dropout\": {\"infeasible\": 162}, \"joint/fault:payload_power_spike\": {\"infeasible\": 162}, \"joint/fault:overweight_integration\": {\"feasible\": 54, \"infeasible\": 108}, \"joint/fault:reserve_exhaustion\": {\"infeasible\": 162}, \"joint/fault:missing_quality_calibration\": {\"indeterminate\": 162}, \"joint/ablation:continuous\": {\"feasible\": 162}, \"joint/ablation:gated\": {\"feasible\": 162}}, \"robust_selected_designs\": {\"fixed\": 54, \"sequential\": 52, \"joint\": 52}, \"sensitivity_mean_relative_energy\": {\"uncertainty:nominal\": 0.0, \"uncertainty:adverse\": 0.24473715707054045, \"uncertainty:favorable\": -0.10466452717714668}, \"candidate_status_counts\": {\"feasible\": 4086, \"infeasible\": 3668, \"indeterminate\": 22}, \"frontier_points\": 324, \"refinement_max_relative_change\": 0.002397686126937089, \"refinement_all_resolved\": true, \"limits\": [\"No component calibration, measured aircraft or independent physical validation.\", \"Intervals quantify conditional layout variation, not model discrepancy or aircraft reliability.\", \"Missing/infeasible pairs excluded only from conditional effects, retained in scheduled denominators.\", \"Two hypotheses use Bonferroni 97.5% intervals; this remains bounded synthetic research, not powered physical confirmation.\"]}\n",
+          "stderr": ""
+        }
+      ],
+      "source_export_or_fresh_install": "NOT_EXECUTED_storage_guard_failed"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/continuous-moment-native-contracts-followup.json",
+    "original_sha256": "a509c3b5ccc81004196b0675ca0b4f42ea3d0c0e2f31ec370536c68f1f424d6f",
+    "content": {
+      "command": [
+        "{python312}",
+        "-B",
+        "scripts/check_contracts.py",
+        "--contracts-repo",
+        "../research-contracts"
+      ],
+      "environment": {
+        "PYTHONPATH": "src",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "exit_code": 0,
+      "stdout": "{\"FND01_envelopes\": 11, \"linked_bundle\": \"PASS\", \"tamper_rejections\": 3, \"dependency_use\": \"Existing read-only validator environment, no installation\"}\n",
+      "stderr": "",
+      "prior_launcher_failure_preserved": "continuous-moment-native-contracts.json",
+      "correction": "Use documented src module path and required --contracts-repo;no frozen source changed."
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/continuous-moment-native-contracts.json",
+    "original_sha256": "47027d0d06c9a582bb3f500086d40d0f7926af04e1f9bb5594a99493f88110f9",
+    "content": {
+      "command": [
+        "{python312}",
+        "-B",
+        "scripts/check_contracts.py"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"{workspace}/sensing-aircraft/scripts/check_contracts.py\", line 7, in <module>\n    from study import ROOT\n  File \"{workspace}/sensing-aircraft/scripts/study.py\", line 14, in <module>\n    from sensing_aircraft import evaluate, optimize\nModuleNotFoundError: No module named 'sensing_aircraft'\n"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/continuous-moment-replay-312-command.json",
+    "original_sha256": "bfc1838fe916162a85aa2cd6cf7d1ba6dcc8cdd171602a6f5794ffd3b627b114",
+    "content": {
+      "command": [
+        "{python312}",
+        "-B",
+        "successors/continuous-moment-v1/study.py",
+        "replay",
+        "--freeze-sha256",
+        "d75df53e4d1b6225321ecc4d09ab04da5e47f3ecc563bc68bd0ba22e37606dd6",
+        "--study-sha256",
+        "f16f6c8beef49828c2ad6b549f525ff575751f1950df8dd5eec09abec9d48600"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 217.30970429099398,
+      "stdout_path": "docs/results/2026/11-18/continuous-moment-replay-312.stdout.txt",
+      "stdout_sha256": "5c2a3419cd1205723393db5987475d78e5e48b938b8a05d024fe5f8e7fd18e87",
+      "stderr_path": "docs/results/2026/11-18/continuous-moment-replay-312.stderr.txt",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected_study_sha256": "f16f6c8beef49828c2ad6b549f525ff575751f1950df8dd5eec09abec9d48600"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/lift-alignment-native-checks.json",
+    "original_sha256": "ed7e96030aea93163412c433572e5d7ee737fc61dd19a2162b4722b3d7baaf2c",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "successors/lift-aligned-attitude-v1/tests/unit"
+          ],
+          "exit_code": 0,
+          "runtime": "{python312}",
+          "stderr": "........................\n----------------------------------------------------------------------\nRan 24 tests in 0.004s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "successors/lift-aligned-attitude-v1/tests/unit"
+          ],
+          "exit_code": 0,
+          "runtime": "{bin}/python3.11",
+          "stderr": "........................\n----------------------------------------------------------------------\nRan 24 tests in 0.004s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "exit_code": 0,
+          "runtime": "{python312}",
+          "stderr": "...................\n----------------------------------------------------------------------\nRan 19 tests in 0.011s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "scripts/verify.py"
+          ],
+          "exit_code": 0,
+          "runtime": "{python312}",
+          "stderr": "",
+          "stdout": "{\"candidate_evaluations\": 7776, \"scheduled_outcomes\": 5184, \"synthetic_worlds\": 18, \"families\": 3, \"independent_decimal_intervals\": 1012824, \"maximum_normalized_mass_residual\": 1.6868242160484454e-16, \"maximum_normalized_energy_residual\": 1.4405179163397994e-15, \"refinement_all_resolved\": true, \"disjoint_layouts_and_weather\": true, \"full_candidate_and_failure_denominators\": true, \"physical_validation\": false}\n"
+        },
+        {
+          "command": [
+            "scripts/study.py",
+            "replay",
+            "main"
+          ],
+          "exit_code": 0,
+          "runtime": "{python312}",
+          "stderr": "",
+          "stdout": "{\"stage\": \"main\", \"replay\": true, \"scenarios\": 162, \"candidate_evaluations\": 7776, \"scheduled_outcomes\": 5184, \"selected_design_refinements\": 430, \"synthetic_worlds\": 18, \"provider_calls\": 0, \"purchased_spend_EUR\": 0}\n"
+        },
+        {
+          "command": [
+            "scripts/analyze.py",
+            "main",
+            "--check"
+          ],
+          "exit_code": 0,
+          "runtime": "{python312}",
+          "stderr": "",
+          "stdout": "{\"protocol_id\": \"ae01-main-v1\", \"counts\": {\"candidate_evaluations\": 7776, \"provider_calls\": 0, \"purchased_spend_EUR\": 0, \"scenarios\": 162, \"scheduled_outcomes\": 5184, \"selected_design_refinements\": 430, \"synthetic_worlds\": 18}, \"H1\": {\"pairs\": 160, \"worlds\": 18, \"mean\": 0.0, \"interval_97_5\": [0.0, 0.0], \"method\": \"2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only\", \"conclusion\": \"unsupported\", \"unit\": \"kg\", \"direction\": \"joint minus sequential; negative favors joint\", \"missing_pairs\": 2}, \"H2\": {\"pairs\": 162, \"worlds\": 18, \"mean\": -0.005465603769564446, \"interval_97_5\": [-0.013698612518605099, 0.0027239794335461587], \"method\": \"2000 paired whole-world bootstrap draws; equal world weight; Bonferroni 97.5% interval for two hypotheses; conditional synthetic layout sampling only\", \"conclusion\": \"imprecise\", \"unit\": \"fraction\", \"direction\": \"continuous minus gated / continuous; positive favors gating\", \"missing_pairs\": 0, \"coverage_not_lower\": true}, \"nominal_completion\": {\"fixed\": 108, \"sequential\": 160, \"joint\": 162}, \"duty_completion\": {\"continuous\": 162, \"gated\": 162}, \"status_counts\": {\"fixed/uncertainty:nominal\": {\"feasible\": 108, \"unattempted\": 54}, \"fixed/uncertainty:adverse\": {\"feasible\": 54, \"infeasible\": 54, \"unattempted\": 54}, \"fixed/uncertainty:favorable\": {\"feasible\": 108, \"unattempted\": 54}, \"fixed/fault:headwind_outside_domain\": {\"indeterminate\": 108, \"unattempted\": 54}, \"fixed/fault:aged_battery\": {\"feasible\": 54, \"infeasible\": 54, \"unattempted\": 54}, \"fixed/fault:sensor_dropout\": {\"infeasible\": 108, \"unattempted\": 54}, \"fixed/fault:payload_power_spike\": {\"feasible\": 52, \"infeasible\": 56, \"unattempted\": 54}, \"fixed/fault:overweight_integration\": {\"feasible\": 106, \"unattempted\": 54, \"infeasible\": 2}, \"fixed/fault:reserve_exhaustion\": {\"infeasible\": 108, \"unattempted\": 54}, \"fixed/fault:missing_quality_calibration\": {\"indeterminate\": 108, \"unattempted\": 54}, \"sequential/uncertainty:nominal\": {\"feasible\": 160, \"unattempted\": 2}, \"sequential/uncertainty:adverse\": {\"feasible\": 52, \"infeasible\": 108, \"unattempted\": 2}, \"sequential/uncertainty:favorable\": {\"feasible\": 160, \"unattempted\": 2}, \"sequential/fault:headwind_outside_domain\": {\"indeterminate\": 160, \"unattempted\": 2}, \"sequential/fault:aged_battery\": {\"infeasible\": 160, \"unattempted\": 2}, \"sequential/fault:sensor_dropout\": {\"infeasible\": 160, \"unattempted\": 2}, \"sequential/fault:payload_power_spike\": {\"infeasible\": 160, \"unattempted\": 2}, \"sequential/fault:overweight_integration\": {\"feasible\": 52, \"infeasible\": 108, \"unattempted\": 2}, \"sequential/fault:reserve_exhaustion\": {\"infeasible\": 160, \"unattempted\": 2}, \"sequential/fault:missing_quality_calibration\": {\"indeterminate\": 160, \"unattempted\": 2}, \"joint/uncertainty:nominal\": {\"feasible\": 162}, \"joint/uncertainty:adverse\": {\"feasible\": 52, \"infeasible\": 110}, \"joint/uncertainty:favorable\": {\"feasible\": 162}, \"joint/fault:headwind_outside_domain\": {\"indeterminate\": 162}, \"joint/fault:aged_battery\": {\"infeasible\": 162}, \"joint/fault:sensor_dropout\": {\"infeasible\": 162}, \"joint/fault:payload_power_spike\": {\"infeasible\": 162}, \"joint/fault:overweight_integration\": {\"feasible\": 54, \"infeasible\": 108}, \"joint/fault:reserve_exhaustion\": {\"infeasible\": 162}, \"joint/fault:missing_quality_calibration\": {\"indeterminate\": 162}, \"joint/ablation:continuous\": {\"feasible\": 162}, \"joint/ablation:gated\": {\"feasible\": 162}}, \"robust_selected_designs\": {\"fixed\": 54, \"sequential\": 52, \"joint\": 52}, \"sensitivity_mean_relative_energy\": {\"uncertainty:nominal\": 0.0, \"uncertainty:adverse\": 0.24473715707054045, \"uncertainty:favorable\": -0.10466452717714668}, \"candidate_status_counts\": {\"feasible\": 4086, \"infeasible\": 3668, \"indeterminate\": 22}, \"frontier_points\": 324, \"refinement_max_relative_change\": 0.002397686126937089, \"refinement_all_resolved\": true, \"limits\": [\"No component calibration, measured aircraft or independent physical validation.\", \"Intervals quantify conditional layout variation, not model discrepancy or aircraft reliability.\", \"Missing/infeasible pairs excluded only from conditional effects, retained in scheduled denominators.\", \"Two hypotheses use Bonferroni 97.5% intervals; this remains bounded synthetic research, not powered physical confirmation.\"]}\n"
+        },
+        {
+          "command": [
+            "scripts/export.py",
+            "--check"
+          ],
+          "exit_code": 0,
+          "runtime": "{python312}",
+          "stderr": "",
+          "stdout": "FND-01 envelopes and vehicle/mission cards reproduced\n"
+        },
+        {
+          "command": [
+            "scripts/check_contracts.py",
+            "--contracts-repo",
+            "../research-contracts"
+          ],
+          "exit_code": 0,
+          "runtime": "{python312}",
+          "stderr": "",
+          "stdout": "{\"FND01_envelopes\": 11, \"linked_bundle\": \"PASS\", \"tamper_rejections\": 3, \"dependency_use\": \"Existing read-only validator environment, no installation\"}\n"
+        }
+      ],
+      "current_copied_source_export_or_fresh_install": "NOT_EXECUTED_storage_guard_failed",
+      "new_dependencies_or_environments": 0,
+      "new_unit_controls_per_runtime": 24,
+      "prior_historical_pilot_and_CSV_readback_failures": "Preserved unchanged;not rerun or relabeled by this increment.",
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/lift-alignment-replay.json",
+    "original_sha256": "be45e3a3fe5c4c687ad8248dafa431b41263764c2c3522144a41684669bcac40",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/sensing-aircraft/successors/lift-aligned-attitude-v1/study.py",
+            "replay",
+            "--freeze-sha256",
+            "9e799a5b99e512b5efd9db7e86637460521b6e5d4b494bc61039aa03a468cf84",
+            "--study-sha256",
+            "a06cf8e21d8f5b8664b888ce5fc828f4a579a43b04dd618a331cbf7220547f12",
+            "--audit-sha256",
+            "9b07a3b65c5809235170c2df0a885003b098e375ad7c2107d8a4604c7fdb4321"
+          ],
+          "exit_code": 0,
+          "stderr": "processed mechanical rows 1 of576\nprocessed mechanical rows 49 of576\nprocessed mechanical rows 97 of576\nprocessed mechanical rows 145 of576\nprocessed mechanical rows 193 of576\nprocessed mechanical rows 241 of576\nprocessed mechanical rows 289 of576\nprocessed mechanical rows 337 of576\nprocessed mechanical rows 385 of576\nprocessed mechanical rows 433 of576\nprocessed mechanical rows 481 of576\nprocessed mechanical rows 529 of576\n",
+          "stdout": "PASS exact replay a06cf8e21d8f5b8664b888ce5fc828f4a579a43b04dd618a331cbf7220547f12\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/sensing-aircraft/successors/lift-aligned-attitude-v1/study.py",
+            "audit-replay",
+            "--freeze-sha256",
+            "9e799a5b99e512b5efd9db7e86637460521b6e5d4b494bc61039aa03a468cf84",
+            "--study-sha256",
+            "a06cf8e21d8f5b8664b888ce5fc828f4a579a43b04dd618a331cbf7220547f12",
+            "--audit-sha256",
+            "9b07a3b65c5809235170c2df0a885003b098e375ad7c2107d8a4604c7fdb4321"
+          ],
+          "exit_code": 0,
+          "stderr": "",
+          "stdout": "PASS exact audit-replay 9b07a3b65c5809235170c2df0a885003b098e375ad7c2107d8a4604c7fdb4321\n"
+        },
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/sensing-aircraft/successors/lift-aligned-attitude-v1/study.py",
+            "replay",
+            "--freeze-sha256",
+            "9e799a5b99e512b5efd9db7e86637460521b6e5d4b494bc61039aa03a468cf84",
+            "--study-sha256",
+            "a06cf8e21d8f5b8664b888ce5fc828f4a579a43b04dd618a331cbf7220547f12",
+            "--audit-sha256",
+            "9b07a3b65c5809235170c2df0a885003b098e375ad7c2107d8a4604c7fdb4321"
+          ],
+          "exit_code": 0,
+          "stderr": "processed mechanical rows 1 of576\nprocessed mechanical rows 49 of576\nprocessed mechanical rows 97 of576\nprocessed mechanical rows 145 of576\nprocessed mechanical rows 193 of576\nprocessed mechanical rows 241 of576\nprocessed mechanical rows 289 of576\nprocessed mechanical rows 337 of576\nprocessed mechanical rows 385 of576\nprocessed mechanical rows 433 of576\nprocessed mechanical rows 481 of576\nprocessed mechanical rows 529 of576\n",
+          "stdout": "PASS exact replay a06cf8e21d8f5b8664b888ce5fc828f4a579a43b04dd618a331cbf7220547f12\n"
+        },
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/sensing-aircraft/successors/lift-aligned-attitude-v1/study.py",
+            "audit-replay",
+            "--freeze-sha256",
+            "9e799a5b99e512b5efd9db7e86637460521b6e5d4b494bc61039aa03a468cf84",
+            "--study-sha256",
+            "a06cf8e21d8f5b8664b888ce5fc828f4a579a43b04dd618a331cbf7220547f12",
+            "--audit-sha256",
+            "9b07a3b65c5809235170c2df0a885003b098e375ad7c2107d8a4604c7fdb4321"
+          ],
+          "exit_code": 0,
+          "stderr": "",
+          "stdout": "PASS exact audit-replay 9b07a3b65c5809235170c2df0a885003b098e375ad7c2107d8a4604c7fdb4321\n"
+        }
+      ],
+      "exact_replays": 4,
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/smooth-bank-historical-pilot-replay-v1.0.1.json",
+    "original_sha256": "a6f461c7a30ce5a3f310a4831b191a62a6d4a6d838c214849034f1cbeecd7c74",
+    "content": {
+      "bounded_total_temporary_bytes": 1978334,
+      "command": [
+        "{python312}",
+        "-B",
+        "scripts/study.py",
+        "replay",
+        "pilot"
+      ],
+      "current_successor_source_export_or_fresh_install": false,
+      "decoded_original_output_bytes_preserved": true,
+      "decoded_original_output_sha256": "7d70eb29b41a1915423b88b5156f4de0237fa6d69ba1a68df2d8e9f81c71e470",
+      "deviation": "The exact historical script expects results/pilot/study.json. V1 copied only the current gzip transport. V1.0.1 decodes those unchanged authoritative bytes into the expected temporary path; no source, frozen data or outcomes are edited.",
+      "exit_code": 0,
+      "historical_source_revision": "eb21b1cd27b458f02c63e90b6b56d93d36e25a34",
+      "maximum_temporary_bytes": 4194304,
+      "new_environments_or_dependencies": 0,
+      "prior_current_launcher_and_missing_plain_JSON_refusals_preserved": true,
+      "source_files_match_original_freeze": {
+        "component_cards/catalog.json": {
+          "bytes": 8722,
+          "sha256": "ab8ff87af88916b1a42fa94eb758f172167ff4d5d2d2095fae53065c87f0fd0f"
+        },
+        "environment.json": {
+          "bytes": 209,
+          "sha256": "5afe6b3d89a25dda1f348bf0db89a5b45fc8e222b4976dfaa4a17c92962c9539"
+        },
+        "experiments/pilot-protocol.json": {
+          "bytes": 807,
+          "sha256": "1563865870bc7bfb98a41dba92a9504f953aba8535e04176d504ddf5ad3f754e"
+        },
+        "scripts/study.py": {
+          "bytes": 6511,
+          "sha256": "ae204dce419965825878587c51dd4ec47a571fb11a9ddbcd3be707381798a515"
+        },
+        "src/sensing_aircraft/__init__.py": {
+          "bytes": 267,
+          "sha256": "7027cc50e31f1a43f6c57a78cc86f1c7877660db81b01e64db3b70fab8cc4bab"
+        },
+        "src/sensing_aircraft/__main__.py": {
+          "bytes": 48,
+          "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+        },
+        "src/sensing_aircraft/cards.py": {
+          "bytes": 4719,
+          "sha256": "5408d210eb2020a2e65fb3d8972e0fc5136f18924568d2c9bc89a6dedbb502f0"
+        },
+        "src/sensing_aircraft/cli.py": {
+          "bytes": 784,
+          "sha256": "9b842e4f6e46752bf134ce12ad732c1904d487d3693969dd046675d0eff0afe8"
+        },
+        "src/sensing_aircraft/model.py": {
+          "bytes": 14565,
+          "sha256": "a319c3774e946524b3869ace2c34b5188c7572302704ffff40390abe5fa673ac"
+        },
+        "src/sensing_aircraft/optimization.py": {
+          "bytes": 2488,
+          "sha256": "8b183738c95e6e0cd441e0fc78fe521b6cfca70195a267b547df800eb44db803"
+        },
+        "tests/unit/test_model.py": {
+          "bytes": 6449,
+          "sha256": "60fa99d328c60a7e4445d733b9ab1cc1fd89cf95dffe2f5518f2e06acd1b0687"
+        }
+      },
+      "status": "PASS",
+      "stderr": "",
+      "stdout": "{\"stage\": \"pilot\", \"replay\": true, \"scenarios\": 12, \"candidate_evaluations\": 576, \"scheduled_outcomes\": 384, \"selected_design_refinements\": 36, \"synthetic_worlds\": 3, \"provider_calls\": 0, \"purchased_spend_EUR\": 0}\n",
+      "temporary_directory_removed": true,
+      "version": "historical-pilot-transport/1.0.1"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/smooth-bank-historical-pilot-replay.json",
+    "original_sha256": "d49252d27cd506a2b47dcbcd88b590a97d963171860a6ce704930287474224fb",
+    "content": {
+      "bounded_total_temporary_bytes": 146259,
+      "command": [
+        "{python312}",
+        "-B",
+        "scripts/study.py",
+        "replay",
+        "pilot"
+      ],
+      "current_launcher_refusal_preserved": true,
+      "current_successor_source_export_or_fresh_install": false,
+      "exit_code": 1,
+      "historical_source_revision": "eb21b1cd27b458f02c63e90b6b56d93d36e25a34",
+      "maximum_temporary_bytes": 1048576,
+      "new_environments_or_dependencies": 0,
+      "original_pilot_output_bytes_preserved": true,
+      "source_files_match_original_freeze": {
+        "component_cards/catalog.json": {
+          "bytes": 8722,
+          "sha256": "ab8ff87af88916b1a42fa94eb758f172167ff4d5d2d2095fae53065c87f0fd0f"
+        },
+        "environment.json": {
+          "bytes": 209,
+          "sha256": "5afe6b3d89a25dda1f348bf0db89a5b45fc8e222b4976dfaa4a17c92962c9539"
+        },
+        "experiments/pilot-protocol.json": {
+          "bytes": 807,
+          "sha256": "1563865870bc7bfb98a41dba92a9504f953aba8535e04176d504ddf5ad3f754e"
+        },
+        "scripts/study.py": {
+          "bytes": 6511,
+          "sha256": "ae204dce419965825878587c51dd4ec47a571fb11a9ddbcd3be707381798a515"
+        },
+        "src/sensing_aircraft/__init__.py": {
+          "bytes": 267,
+          "sha256": "7027cc50e31f1a43f6c57a78cc86f1c7877660db81b01e64db3b70fab8cc4bab"
+        },
+        "src/sensing_aircraft/__main__.py": {
+          "bytes": 48,
+          "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+        },
+        "src/sensing_aircraft/cards.py": {
+          "bytes": 4719,
+          "sha256": "5408d210eb2020a2e65fb3d8972e0fc5136f18924568d2c9bc89a6dedbb502f0"
+        },
+        "src/sensing_aircraft/cli.py": {
+          "bytes": 784,
+          "sha256": "9b842e4f6e46752bf134ce12ad732c1904d487d3693969dd046675d0eff0afe8"
+        },
+        "src/sensing_aircraft/model.py": {
+          "bytes": 14565,
+          "sha256": "a319c3774e946524b3869ace2c34b5188c7572302704ffff40390abe5fa673ac"
+        },
+        "src/sensing_aircraft/optimization.py": {
+          "bytes": 2488,
+          "sha256": "8b183738c95e6e0cd441e0fc78fe521b6cfca70195a267b547df800eb44db803"
+        },
+        "tests/unit/test_model.py": {
+          "bytes": 6449,
+          "sha256": "60fa99d328c60a7e4445d733b9ab1cc1fd89cf95dffe2f5518f2e06acd1b0687"
+        }
+      },
+      "status": "RETAINED_FAILURE",
+      "stderr": "Traceback (most recent call last):\n  File \"{tmp}/ae01-smooth-bank-historical-pilot-ar92e6e8/scripts/study.py\", line 135, in <module>\n    freeze(a.stage) if a.action == \"freeze\" else execute(a.stage, a.action == \"replay\")\n                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"{tmp}/ae01-smooth-bank-historical-pilot-ar92e6e8/scripts/study.py\", line 120, in execute\n    if encoded(result) != dest.read_bytes(): raise ValueError(\"replay differs\")\n                          ^^^^^^^^^^^^^^^^^\n  File \"{package_prefix}/Cellar/python@3.12/3.12.14/Frameworks/Python.framework/Versions/3.12/lib/python3.12/pathlib.py\", line 1019, in read_bytes\n    with self.open(mode='rb') as f:\n         ^^^^^^^^^^^^^^^^^^^^\n  File \"{package_prefix}/Cellar/python@3.12/3.12.14/Frameworks/Python.framework/Versions/3.12/lib/python3.12/pathlib.py\", line 1013, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '{tmp}/ae01-smooth-bank-historical-pilot-ar92e6e8/results/pilot/study.json'\n",
+      "stdout": "",
+      "temporary_directory_removed": true
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/smooth-bank-native-checks.json",
+    "original_sha256": "273d42aed09135e5dc95f286fe9109920fa6a2820328406f1cdde25fac90a390",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "successors/smooth-bank-v1/tests/unit"
+          ],
+          "exit_code": 0,
+          "runtime": "{python312}",
+          "stderr": "..........................\n----------------------------------------------------------------------\nRan 26 tests in 0.219s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "successors/smooth-bank-v1/tests/unit"
+          ],
+          "exit_code": 0,
+          "runtime": "{bin}/python3.11",
+          "stderr": "..........................\n----------------------------------------------------------------------\nRan 26 tests in 0.220s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "exit_code": 0,
+          "runtime": "{python312}",
+          "stderr": "...................\n----------------------------------------------------------------------\nRan 19 tests in 0.012s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "scripts/verify.py"
+          ],
+          "exit_code": 0,
+          "runtime": "{python312}",
+          "stderr": "",
+          "stdout": "{\"candidate_evaluations\": 7776, \"scheduled_outcomes\": 5184, \"synthetic_worlds\": 18, \"families\": 3, \"independent_decimal_intervals\": 1012824, \"maximum_normalized_mass_residual\": 1.6868242160484454e-16, \"maximum_normalized_energy_residual\": 1.4405179163397994e-15, \"refinement_all_resolved\": true, \"disjoint_layouts_and_weather\": true, \"full_candidate_and_failure_denominators\": true, \"physical_validation\": false}\n"
+        },
+        {
+          "command": [
+            "scripts/study.py",
+            "replay",
+            "pilot"
+          ],
+          "exit_code": 1,
+          "runtime": "{python312}",
+          "stderr": "Traceback (most recent call last):\n  File \"{workspace}/sensing-aircraft/scripts/study.py\", line 142, in <module>\n    freeze(a.stage) if a.action == \"freeze\" else execute(a.stage, a.action == \"replay\")\n                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"{workspace}/sensing-aircraft/scripts/study.py\", line 123, in execute\n    result = run(stage)\n             ^^^^^^^^^^\n  File \"{workspace}/sensing-aircraft/scripts/study.py\", line 80, in run\n    check_freeze(stage)\n  File \"{workspace}/sensing-aircraft/scripts/study.py\", line 49, in check_freeze\n    if sha(path) != expected: raise ValueError(f\"frozen input changed: {path}\")\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: frozen input changed: scripts/study.py\n",
+          "stdout": ""
+        }
+      ],
+      "current_copied_source_export_or_fresh_install": "NOT_EXECUTED_storage_guard_failed",
+      "new_dependencies_or_environments": 0,
+      "new_unit_controls_per_runtime": 26,
+      "status": "RETAINED_FAILURE"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-18/smooth-bank-replay.json",
+    "original_sha256": "58376ef5bb7c877cd7e406fa1f3fc9bceebebe0826d2fb53b6ff96e78959b04a",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/sensing-aircraft/successors/smooth-bank-v1/study.py",
+            "replay",
+            "--freeze-sha256",
+            "60f7537ee5cc01d57bd8f52fd4fc769c0b2056c41939acc14e8ff6c5a12c6112",
+            "--study-sha256",
+            "61133e8ff82ae9ff873135e58d901bc4428365ea2f7acc3fee327f5cf1648363",
+            "--audit-sha256",
+            "cbc4d0f736ad22eacada614ac152a6cafa145f43dafa398cf0649c976559b32d"
+          ],
+          "exit_code": 0,
+          "stderr": "design00-R15 ['source_not_admitted', 'source_not_admitted']\ndesign00-R35 ['model_supported', 'model_supported']\ndesign00-R70 ['model_supported', 'model_supported']\ndesign01-R15 ['source_not_admitted', 'source_not_admitted']\ndesign01-R35 ['model_supported', 'model_supported']\ndesign01-R70 ['model_supported', 'model_supported']\ndesign02-R15 ['source_not_admitted', 'source_not_admitted']\ndesign02-R35 ['model_supported', 'model_supported']\ndesign02-R70 ['model_supported', 'model_supported']\ndesign03-R15 ['source_not_admitted', 'source_not_admitted']\ndesign03-R35 ['model_supported', 'model_supported']\ndesign03-R70 ['model_supported', 'model_supported']\ndesign04-R15 ['source_not_admitted', 'source_not_admitted']\ndesign04-R35 ['model_supported', 'model_supported']\ndesign04-R70 ['model_supported', 'model_supported']\ndesign05-R15 ['source_not_admitted', 'source_not_admitted']\ndesign05-R35 ['model_supported', 'model_supported']\ndesign05-R70 ['model_supported', 'model_supported']\ndesign06-R15 ['source_not_admitted', 'source_not_admitted']\ndesign06-R35 ['model_supported', 'model_supported']\ndesign06-R70 ['model_supported', 'model_supported']\ndesign07-R15 ['source_not_admitted', 'source_not_admitted']\ndesign07-R35 ['model_supported', 'model_supported']\ndesign07-R70 ['model_supported', 'model_supported']\ndesign08-R15 ['source_not_admitted', 'source_not_admitted']\ndesign08-R35 ['model_supported', 'model_supported']\ndesign08-R70 ['model_supported', 'model_supported']\ndesign09-R15 ['source_not_admitted', 'source_not_admitted']\ndesign09-R35 ['model_supported', 'model_supported']\ndesign09-R70 ['model_supported', 'model_supported']\ndesign10-R15 ['source_not_admitted', 'source_not_admitted']\ndesign10-R35 ['model_supported', 'model_supported']\ndesign10-R70 ['model_supported', 'model_supported']\ndesign11-R15 ['source_not_admitted', 'source_not_admitted']\ndesign11-R35 ['model_supported', 'model_supported']\ndesign11-R70 ['model_supported', 'model_supported']\ndesign12-R15 ['source_not_admitted', 'source_not_admitted']\ndesign12-R35 ['model_supported', 'model_supported']\ndesign12-R70 ['model_supported', 'model_supported']\ndesign13-R15 ['source_not_admitted', 'source_not_admitted']\ndesign13-R35 ['model_supported', 'model_supported']\ndesign13-R70 ['model_supported', 'model_supported']\ndesign14-R15 ['source_not_admitted', 'source_not_admitted']\ndesign14-R35 ['model_supported', 'model_supported']\ndesign14-R70 ['model_supported', 'model_supported']\ndesign15-R15 ['source_not_admitted', 'source_not_admitted']\ndesign15-R35 ['model_supported', 'model_supported']\ndesign15-R70 ['model_supported', 'model_supported']\ndesign16-R15 ['model_supported', 'model_supported']\ndesign16-R35 ['model_supported', 'model_supported']\ndesign16-R70 ['model_supported', 'model_supported']\ndesign17-R15 ['model_supported', 'model_supported']\ndesign17-R35 ['model_supported', 'model_supported']\ndesign17-R70 ['model_supported', 'model_supported']\ndesign18-R15 ['model_supported', 'model_supported']\ndesign18-R35 ['model_supported', 'model_supported']\ndesign18-R70 ['model_supported', 'model_supported']\ndesign19-R15 ['source_not_admitted', 'source_not_admitted']\ndesign19-R35 ['model_supported', 'model_supported']\ndesign19-R70 ['model_supported', 'model_supported']\ndesign20-R15 ['source_not_admitted', 'source_not_admitted']\ndesign20-R35 ['model_supported', 'model_supported']\ndesign20-R70 ['model_supported', 'model_supported']\ndesign21-R15 ['source_not_admitted', 'source_not_admitted']\ndesign21-R35 ['model_supported', 'model_supported']\ndesign21-R70 ['model_supported', 'model_supported']\ndesign22-R15 ['source_not_admitted', 'source_not_admitted']\ndesign22-R35 ['model_supported', 'model_supported']\ndesign22-R70 ['model_supported', 'model_supported']\ndesign23-R15 ['source_not_admitted', 'source_not_admitted']\ndesign23-R35 ['model_supported', 'model_supported']\ndesign23-R70 ['model_supported', 'model_supported']\ndesign24-R15 ['model_supported', 'model_supported']\ndesign24-R35 ['model_supported', 'model_supported']\ndesign24-R70 ['model_supported', 'model_supported']\ndesign25-R15 ['model_supported', 'model_supported']\ndesign25-R35 ['model_supported', 'model_supported']\ndesign25-R70 ['model_supported', 'model_supported']\ndesign26-R15 ['source_not_admitted', 'source_not_admitted']\ndesign26-R35 ['model_supported', 'model_supported']\ndesign26-R70 ['model_supported', 'model_supported']\ndesign27-R15 ['source_not_admitted', 'source_not_admitted']\ndesign27-R35 ['model_supported', 'model_supported']\ndesign27-R70 ['model_supported', 'model_supported']\ndesign28-R15 ['source_not_admitted', 'source_not_admitted']\ndesign28-R35 ['model_supported', 'model_supported']\ndesign28-R70 ['model_supported', 'model_supported']\ndesign29-R15 ['source_not_admitted', 'source_not_admitted']\ndesign29-R35 ['model_supported', 'model_supported']\ndesign29-R70 ['model_supported', 'model_supported']\ndesign30-R15 ['source_not_admitted', 'source_not_admitted']\ndesign30-R35 ['model_supported', 'model_supported']\ndesign30-R70 ['model_supported', 'model_supported']\ndesign31-R15 ['source_not_admitted', 'source_not_admitted']\ndesign31-R35 ['model_supported', 'model_supported']\ndesign31-R70 ['model_supported', 'model_supported']\ndesign32-R15 ['model_supported', 'model_supported']\ndesign32-R35 ['model_supported', 'model_supported']\ndesign32-R70 ['model_supported', 'model_supported']\ndesign33-R15 ['model_supported', 'model_supported']\ndesign33-R35 ['model_supported', 'model_supported']\ndesign33-R70 ['model_supported', 'model_supported']\ndesign34-R15 ['model_supported', 'model_supported']\ndesign34-R35 ['model_supported', 'model_supported']\ndesign34-R70 ['model_supported', 'model_supported']\ndesign35-R15 ['model_supported', 'model_supported']\ndesign35-R35 ['model_supported', 'model_supported']\ndesign35-R70 ['model_supported', 'model_supported']\ndesign36-R15 ['model_supported', 'model_supported']\ndesign36-R35 ['model_supported', 'model_supported']\ndesign36-R70 ['model_supported', 'model_supported']\ndesign37-R15 ['model_supported', 'model_supported']\ndesign37-R35 ['model_supported', 'model_supported']\ndesign37-R70 ['model_supported', 'model_supported']\ndesign38-R15 ['model_supported', 'model_supported']\ndesign38-R35 ['model_supported', 'model_supported']\ndesign38-R70 ['model_supported', 'model_supported']\ndesign39-R15 ['source_not_admitted', 'source_not_admitted']\ndesign39-R35 ['model_supported', 'model_supported']\ndesign39-R70 ['model_supported', 'model_supported']\ndesign40-R15 ['model_supported', 'model_supported']\ndesign40-R35 ['model_supported', 'model_supported']\ndesign40-R70 ['model_supported', 'model_supported']\ndesign41-R15 ['model_supported', 'model_supported']\ndesign41-R35 ['model_supported', 'model_supported']\ndesign41-R70 ['model_supported', 'model_supported']\ndesign42-R15 ['model_supported', 'model_supported']\ndesign42-R35 ['model_supported', 'model_supported']\ndesign42-R70 ['model_supported', 'model_supported']\ndesign43-R15 ['model_supported', 'model_supported']\ndesign43-R35 ['model_supported', 'model_supported']\ndesign43-R70 ['model_supported', 'model_supported']\ndesign44-R15 ['model_supported', 'model_supported']\ndesign44-R35 ['model_supported', 'model_supported']\ndesign44-R70 ['model_supported', 'model_supported']\ndesign45-R15 ['model_supported', 'model_supported']\ndesign45-R35 ['model_supported', 'model_supported']\ndesign45-R70 ['model_supported', 'model_supported']\ndesign46-R15 ['source_not_admitted', 'source_not_admitted']\ndesign46-R35 ['model_supported', 'model_supported']\ndesign46-R70 ['model_supported', 'model_supported']\ndesign47-R15 ['source_not_admitted', 'source_not_admitted']\ndesign47-R35 ['model_supported', 'model_supported']\ndesign47-R70 ['model_supported', 'model_supported']\n",
+          "stdout": "PASS exact replay 61133e8ff82ae9ff873135e58d901bc4428365ea2f7acc3fee327f5cf1648363\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/sensing-aircraft/successors/smooth-bank-v1/study.py",
+            "audit-replay",
+            "--freeze-sha256",
+            "60f7537ee5cc01d57bd8f52fd4fc769c0b2056c41939acc14e8ff6c5a12c6112",
+            "--study-sha256",
+            "61133e8ff82ae9ff873135e58d901bc4428365ea2f7acc3fee327f5cf1648363",
+            "--audit-sha256",
+            "cbc4d0f736ad22eacada614ac152a6cafa145f43dafa398cf0649c976559b32d"
+          ],
+          "exit_code": 0,
+          "stderr": "",
+          "stdout": "PASS exact audit-replay cbc4d0f736ad22eacada614ac152a6cafa145f43dafa398cf0649c976559b32d\n"
+        },
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/sensing-aircraft/successors/smooth-bank-v1/study.py",
+            "replay",
+            "--freeze-sha256",
+            "60f7537ee5cc01d57bd8f52fd4fc769c0b2056c41939acc14e8ff6c5a12c6112",
+            "--study-sha256",
+            "61133e8ff82ae9ff873135e58d901bc4428365ea2f7acc3fee327f5cf1648363",
+            "--audit-sha256",
+            "cbc4d0f736ad22eacada614ac152a6cafa145f43dafa398cf0649c976559b32d"
+          ],
+          "exit_code": 0,
+          "stderr": "design00-R15 ['source_not_admitted', 'source_not_admitted']\ndesign00-R35 ['model_supported', 'model_supported']\ndesign00-R70 ['model_supported', 'model_supported']\ndesign01-R15 ['source_not_admitted', 'source_not_admitted']\ndesign01-R35 ['model_supported', 'model_supported']\ndesign01-R70 ['model_supported', 'model_supported']\ndesign02-R15 ['source_not_admitted', 'source_not_admitted']\ndesign02-R35 ['model_supported', 'model_supported']\ndesign02-R70 ['model_supported', 'model_supported']\ndesign03-R15 ['source_not_admitted', 'source_not_admitted']\ndesign03-R35 ['model_supported', 'model_supported']\ndesign03-R70 ['model_supported', 'model_supported']\ndesign04-R15 ['source_not_admitted', 'source_not_admitted']\ndesign04-R35 ['model_supported', 'model_supported']\ndesign04-R70 ['model_supported', 'model_supported']\ndesign05-R15 ['source_not_admitted', 'source_not_admitted']\ndesign05-R35 ['model_supported', 'model_supported']\ndesign05-R70 ['model_supported', 'model_supported']\ndesign06-R15 ['source_not_admitted', 'source_not_admitted']\ndesign06-R35 ['model_supported', 'model_supported']\ndesign06-R70 ['model_supported', 'model_supported']\ndesign07-R15 ['source_not_admitted', 'source_not_admitted']\ndesign07-R35 ['model_supported', 'model_supported']\ndesign07-R70 ['model_supported', 'model_supported']\ndesign08-R15 ['source_not_admitted', 'source_not_admitted']\ndesign08-R35 ['model_supported', 'model_supported']\ndesign08-R70 ['model_supported', 'model_supported']\ndesign09-R15 ['source_not_admitted', 'source_not_admitted']\ndesign09-R35 ['model_supported', 'model_supported']\ndesign09-R70 ['model_supported', 'model_supported']\ndesign10-R15 ['source_not_admitted', 'source_not_admitted']\ndesign10-R35 ['model_supported', 'model_supported']\ndesign10-R70 ['model_supported', 'model_supported']\ndesign11-R15 ['source_not_admitted', 'source_not_admitted']\ndesign11-R35 ['model_supported', 'model_supported']\ndesign11-R70 ['model_supported', 'model_supported']\ndesign12-R15 ['source_not_admitted', 'source_not_admitted']\ndesign12-R35 ['model_supported', 'model_supported']\ndesign12-R70 ['model_supported', 'model_supported']\ndesign13-R15 ['source_not_admitted', 'source_not_admitted']\ndesign13-R35 ['model_supported', 'model_supported']\ndesign13-R70 ['model_supported', 'model_supported']\ndesign14-R15 ['source_not_admitted', 'source_not_admitted']\ndesign14-R35 ['model_supported', 'model_supported']\ndesign14-R70 ['model_supported', 'model_supported']\ndesign15-R15 ['source_not_admitted', 'source_not_admitted']\ndesign15-R35 ['model_supported', 'model_supported']\ndesign15-R70 ['model_supported', 'model_supported']\ndesign16-R15 ['model_supported', 'model_supported']\ndesign16-R35 ['model_supported', 'model_supported']\ndesign16-R70 ['model_supported', 'model_supported']\ndesign17-R15 ['model_supported', 'model_supported']\ndesign17-R35 ['model_supported', 'model_supported']\ndesign17-R70 ['model_supported', 'model_supported']\ndesign18-R15 ['model_supported', 'model_supported']\ndesign18-R35 ['model_supported', 'model_supported']\ndesign18-R70 ['model_supported', 'model_supported']\ndesign19-R15 ['source_not_admitted', 'source_not_admitted']\ndesign19-R35 ['model_supported', 'model_supported']\ndesign19-R70 ['model_supported', 'model_supported']\ndesign20-R15 ['source_not_admitted', 'source_not_admitted']\ndesign20-R35 ['model_supported', 'model_supported']\ndesign20-R70 ['model_supported', 'model_supported']\ndesign21-R15 ['source_not_admitted', 'source_not_admitted']\ndesign21-R35 ['model_supported', 'model_supported']\ndesign21-R70 ['model_supported', 'model_supported']\ndesign22-R15 ['source_not_admitted', 'source_not_admitted']\ndesign22-R35 ['model_supported', 'model_supported']\ndesign22-R70 ['model_supported', 'model_supported']\ndesign23-R15 ['source_not_admitted', 'source_not_admitted']\ndesign23-R35 ['model_supported', 'model_supported']\ndesign23-R70 ['model_supported', 'model_supported']\ndesign24-R15 ['model_supported', 'model_supported']\ndesign24-R35 ['model_supported', 'model_supported']\ndesign24-R70 ['model_supported', 'model_supported']\ndesign25-R15 ['model_supported', 'model_supported']\ndesign25-R35 ['model_supported', 'model_supported']\ndesign25-R70 ['model_supported', 'model_supported']\ndesign26-R15 ['source_not_admitted', 'source_not_admitted']\ndesign26-R35 ['model_supported', 'model_supported']\ndesign26-R70 ['model_supported', 'model_supported']\ndesign27-R15 ['source_not_admitted', 'source_not_admitted']\ndesign27-R35 ['model_supported', 'model_supported']\ndesign27-R70 ['model_supported', 'model_supported']\ndesign28-R15 ['source_not_admitted', 'source_not_admitted']\ndesign28-R35 ['model_supported', 'model_supported']\ndesign28-R70 ['model_supported', 'model_supported']\ndesign29-R15 ['source_not_admitted', 'source_not_admitted']\ndesign29-R35 ['model_supported', 'model_supported']\ndesign29-R70 ['model_supported', 'model_supported']\ndesign30-R15 ['source_not_admitted', 'source_not_admitted']\ndesign30-R35 ['model_supported', 'model_supported']\ndesign30-R70 ['model_supported', 'model_supported']\ndesign31-R15 ['source_not_admitted', 'source_not_admitted']\ndesign31-R35 ['model_supported', 'model_supported']\ndesign31-R70 ['model_supported', 'model_supported']\ndesign32-R15 ['model_supported', 'model_supported']\ndesign32-R35 ['model_supported', 'model_supported']\ndesign32-R70 ['model_supported', 'model_supported']\ndesign33-R15 ['model_supported', 'model_supported']\ndesign33-R35 ['model_supported', 'model_supported']\ndesign33-R70 ['model_supported', 'model_supported']\ndesign34-R15 ['model_supported', 'model_supported']\ndesign34-R35 ['model_supported', 'model_supported']\ndesign34-R70 ['model_supported', 'model_supported']\ndesign35-R15 ['model_supported', 'model_supported']\ndesign35-R35 ['model_supported', 'model_supported']\ndesign35-R70 ['model_supported', 'model_supported']\ndesign36-R15 ['model_supported', 'model_supported']\ndesign36-R35 ['model_supported', 'model_supported']\ndesign36-R70 ['model_supported', 'model_supported']\ndesign37-R15 ['model_supported', 'model_supported']\ndesign37-R35 ['model_supported', 'model_supported']\ndesign37-R70 ['model_supported', 'model_supported']\ndesign38-R15 ['model_supported', 'model_supported']\ndesign38-R35 ['model_supported', 'model_supported']\ndesign38-R70 ['model_supported', 'model_supported']\ndesign39-R15 ['source_not_admitted', 'source_not_admitted']\ndesign39-R35 ['model_supported', 'model_supported']\ndesign39-R70 ['model_supported', 'model_supported']\ndesign40-R15 ['model_supported', 'model_supported']\ndesign40-R35 ['model_supported', 'model_supported']\ndesign40-R70 ['model_supported', 'model_supported']\ndesign41-R15 ['model_supported', 'model_supported']\ndesign41-R35 ['model_supported', 'model_supported']\ndesign41-R70 ['model_supported', 'model_supported']\ndesign42-R15 ['model_supported', 'model_supported']\ndesign42-R35 ['model_supported', 'model_supported']\ndesign42-R70 ['model_supported', 'model_supported']\ndesign43-R15 ['model_supported', 'model_supported']\ndesign43-R35 ['model_supported', 'model_supported']\ndesign43-R70 ['model_supported', 'model_supported']\ndesign44-R15 ['model_supported', 'model_supported']\ndesign44-R35 ['model_supported', 'model_supported']\ndesign44-R70 ['model_supported', 'model_supported']\ndesign45-R15 ['model_supported', 'model_supported']\ndesign45-R35 ['model_supported', 'model_supported']\ndesign45-R70 ['model_supported', 'model_supported']\ndesign46-R15 ['source_not_admitted', 'source_not_admitted']\ndesign46-R35 ['model_supported', 'model_supported']\ndesign46-R70 ['model_supported', 'model_supported']\ndesign47-R15 ['source_not_admitted', 'source_not_admitted']\ndesign47-R35 ['model_supported', 'model_supported']\ndesign47-R70 ['model_supported', 'model_supported']\n",
+          "stdout": "PASS exact replay 61133e8ff82ae9ff873135e58d901bc4428365ea2f7acc3fee327f5cf1648363\n"
+        },
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/sensing-aircraft/successors/smooth-bank-v1/study.py",
+            "audit-replay",
+            "--freeze-sha256",
+            "60f7537ee5cc01d57bd8f52fd4fc769c0b2056c41939acc14e8ff6c5a12c6112",
+            "--study-sha256",
+            "61133e8ff82ae9ff873135e58d901bc4428365ea2f7acc3fee327f5cf1648363",
+            "--audit-sha256",
+            "cbc4d0f736ad22eacada614ac152a6cafa145f43dafa398cf0649c976559b32d"
+          ],
+          "exit_code": 0,
+          "stderr": "",
+          "stdout": "PASS exact audit-replay cbc4d0f736ad22eacada614ac152a6cafa145f43dafa398cf0649c976559b32d\n"
+        }
+      ],
+      "exact_replays": 4,
+      "status": "PASS"
+    }
+  }
+]

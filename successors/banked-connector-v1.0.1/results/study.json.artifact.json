@@ -1,0 +1,36 @@
+{
+  "artifact_id": "ae01-banked-connector-corrective-study-v1.0.1",
+  "artifact_type": "BankRateLimitedAdjacentLaneConnectorStudy",
+  "evidence_class": "synthetic_fixture",
+  "limitations": [
+    "Corrective replay of exposed hypothetical cases; originalv1and32independent denials remain preserved.",
+    "Constructive still-air point-mass path and quasi-steady polar energy, not shortest route, qualified aircraft performance or independent measured confirmation.",
+    "No finite roll acceleration/torque, actuation power, geofence/obstacle clearance, wind-relative ground path or full mission optimization.",
+    "FND verifies envelope/raw payload integrity only, not trajectory closure, aerodynamics, physical uncertainty or operating authority."
+  ],
+  "payload_path": "results/study.json",
+  "payload_schema": "ae01/banked-connector-study/1.0.0",
+  "payload_sha256": "7c2b9f175595bfe5dc9c48050cfd7d27d000ac8dd0c03a1bb003c367e6e761a8",
+  "producer_version": "1.0.1",
+  "project_id": "AE-01",
+  "provenance": {
+    "created_at": "2026-11-17T09:25:53.441285+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "sha256:8099df1a85972c22e5fa9d19c809d8432c728a81d45653d0fb3a546f3a3a4609",
+    "source_refs": [
+      "urn:sha256:76d64eb0e54604306e004b4c3e40d9e4ec38d22250dbcabb830b24cf87435d1d",
+      "urn:sha256:09414e7b2e3834c8f41f52a80ba7769be5c660498f7b0d4cd9945e8973edc1a1",
+      "urn:sha256:291f401d52a6339120fa0a0bc9c862cf5faec816c5aba65148421788ba18942b"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "bank_heading": "rad",
+    "bank_rate": "rad/s",
+    "energy": "Wh",
+    "position_radius_spacing": "m",
+    "power": "W",
+    "speed": "m/s",
+    "time": "s"
+  }
+}

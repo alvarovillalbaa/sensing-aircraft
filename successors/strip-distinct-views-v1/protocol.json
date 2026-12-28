@@ -1,0 +1,12 @@
+{
+  "study": "ae01/strip-distinct-views/1.0.0",
+  "drift_loss_receipt_sha256": "7a4b37261a915860f8b5420b5f18db050fa655c5b61a19af377f4ea53c112740",
+  "primary_slope": "1/10",
+  "position_card": "large",
+  "drift_fraction": "1/4",
+  "loss_counts": [0, 1, 2],
+  "minimum_baseline_to_height": ["1/20", "1/10", "1/5"],
+  "position_grid_m": "1/20",
+  "scope": "All 36 inherited hypothetical environmental mapping layout-camera pairs. Require positive horizontal separation between any two consecutive surviving views in addition to the prior overlap and edge conditions.",
+  "acceptance": "Compute continuum lower bounds by exact geometric exclusions and a conservative rounding relaxation. Compute sufficient counts with exact checks on a positional grid, leaving a count interval wherever the two bounds differ."
+}

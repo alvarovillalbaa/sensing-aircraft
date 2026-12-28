@@ -1,0 +1,18 @@
+{
+  "version": "ae01/lift-aligned-attitude/1.0.0",
+  "stage": "preseal artificial composition controls only",
+  "unit_controls_per_runtime": 24,
+  "runtimes": ["Python3.12.14", "Python3.11.16"],
+  "unit_failures_observed": 0,
+  "registered_576_row_study_evaluated_before_seal": false,
+  "preseal_changes": [
+    "Declared forward-left-up axes,+body-z lift and a negative source-bank active roll angle.",
+    "Bound parent scalar packets by hash rather than duplicating or reintegrating old work.",
+    "Added exact rational composition/covariance controls and independent full-rotation force/momentum checks.",
+    "Separated covariance residuals by physical quantity and unit before seal;all24 controls passed again on both runtimes."
+  ],
+  "old_scientific_sources_or_outcomes_changed": false,
+  "new_observations_or_holdout": false,
+  "new_dependencies_or_environments": 0,
+  "current_source_export_or_fresh_install": "not executed; Storage Guard fails"
+}

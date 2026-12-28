@@ -1,1 +1,10 @@
 docs/sources/*.md -whitespace
+# Historical CSV files have byte-bound CRLF digests.
+/docs/results/2026/11-18/attitude-inertia-cases.csv -text
+/docs/results/2026/11-18/attitude-inertia-phases.csv -text
+/docs/results/2026/11-18/continuous-moment-cases.csv -text
+/docs/results/2026/11-18/continuous-moment-jobs.csv -text
+/docs/results/2026/11-18/lift-alignment-cases.csv -text
+/docs/results/2026/11-18/lift-alignment-phases.csv -text
+/docs/results/2026/11-18/smooth-bank-cases.csv -text
+/docs/results/2026/11-18/smooth-bank-segments.csv -text
