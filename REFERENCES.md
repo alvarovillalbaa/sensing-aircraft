@@ -1,6 +1,6 @@
 # Civilian mapping tradeoffs references
 
-- [Study definition](docs/provenance/AE-01-sensing-aircraft.md)
+- [Study definition](docs/sources/AE-01-sensing-aircraft.md)
 - [Research questions](docs/research/sensing-aircraft/README.md)
 - [docs/references/acceptance.md](docs/references/acceptance.md)
 - [docs/references/model.md](docs/references/model.md)

@@ -2,7 +2,7 @@
 
 Last updated: 2026-11-04
 
-Implement AE-01 only. Read README.md, docs/provenance/AE-01-sensing-aircraft.md,
+Implement AE-01 only. Read README.md, docs/sources/AE-01-sensing-aircraft.md,
 docs/references/model.md and the selected experiments/*protocol.json first.
 Keep the SDK offline and standard-library only. Preserve freezes and original
 outcomes; behavior changes after a freeze require a new protocol/version.

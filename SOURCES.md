@@ -2,7 +2,7 @@
 
 ## Study inputs
 
-The [original specification](docs/provenance/AE-01-sensing-aircraft.md) records the proposed scope. Use the [current research unit](docs/research/sensing-aircraft/README.md) to distinguish proposed questions from measured outcomes.
+The [original specification](docs/sources/AE-01-sensing-aircraft.md) records the proposed scope. Use the [current research unit](docs/research/sensing-aircraft/README.md) to distinguish proposed questions from measured outcomes.
 
 - [01-research-method.md](docs/provenance/01-research-method.md)
 - [03-execution-plan.md](docs/provenance/03-execution-plan.md)
