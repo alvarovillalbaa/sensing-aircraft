@@ -4,6 +4,8 @@
 > **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Aerospace
 <!-- project-family:end -->
 
+For commands that read frozen paths, use the [archived replay procedure](docs/runbooks/frozen-replay.md). The [source register](SOURCES.md) locates the same inputs in the current layout.
+
 Last updated: 2026-12-03
 
 AE-01: an offline sizing laboratory for civilian environmental mapping and
@@ -153,7 +155,7 @@ parameter units, unsupported regimes and baseline definitions. Custom catalogs
 must retain version 1's required units/provenance fields; the grid is capped at
 1000 designs. CLI never calls a service or controls equipment.
 
-The [source spec](docs/sources/AE-01-sensing-aircraft.md), frozen protocols in
+The [source spec](docs/provenance/AE-01-sensing-aircraft.md), frozen protocols in
 `experiments/`, full ledgers in `results/`, [thesis](reports/thesis.md) and
 [acceptance map](docs/references/acceptance.md) own scope and evidence. Source
 records identify method references separately from invented physical values.

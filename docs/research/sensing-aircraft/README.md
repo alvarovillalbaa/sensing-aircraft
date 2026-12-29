@@ -7,7 +7,7 @@
 
 ## Hypotheses
 
-Working interpretation of the [study scope](../../../docs/sources/AE-01-sensing-aircraft.md). The longest-duration candidate may fail a measurement requirement.
+Working interpretation of the [study scope](../../../docs/provenance/AE-01-sensing-aircraft.md). The longest-duration candidate may fail a measurement requirement.
 
 ## Reasoning
 
