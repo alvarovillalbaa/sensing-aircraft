@@ -166,3 +166,5 @@ already installed Python interpreter; it is not fresh-install or independent
 physical validation. Human scientific review is deferred by the user's explicit
 instruction. No data/code redistribution license is assigned in this private
 research delivery. No inference of flight permission or product qualification.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)
