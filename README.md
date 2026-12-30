@@ -4,7 +4,7 @@
 > **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Aerospace
 <!-- project-family:end -->
 
-Use the [source register](SOURCES.md) for new work. The [replay guide](docs/runbooks/frozen-replay.md) identifies immutable inputs and explains how to recover the original publication.
+Use the [source register](SOURCES.md) for new work. Run `python3 -B successors/source-layout-v2/study.py replay` to check the [version 2 study](successors/source-layout-v2/README.md). Before running historical commands below, [stage the published layout](docs/runbooks/frozen-replay.md). Commands that need Git use the pinned revision in the guide.
 
 Last updated: 2026-12-03
 
@@ -155,7 +155,7 @@ parameter units, unsupported regimes and baseline definitions. Custom catalogs
 must retain version 1's required units/provenance fields; the grid is capped at
 1000 designs. CLI never calls a service or controls equipment.
 
-The [source spec](docs/sources/AE-01-sensing-aircraft.md), frozen protocols in
+The [source spec](docs/provenance/AE-01-sensing-aircraft.md), frozen protocols in
 `experiments/`, full ledgers in `results/`, [thesis](reports/thesis.md) and
 [acceptance map](docs/references/acceptance.md) own scope and evidence. Source
 records identify method references separately from invented physical values.
