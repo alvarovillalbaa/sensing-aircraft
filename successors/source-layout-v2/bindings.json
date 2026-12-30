@@ -1,0 +1,21 @@
+{
+  "consumers": {
+    "docs/sources/AE-01-sensing-aircraft.md": [
+      "successors/continuous-moment-v1/source-contract.json"
+    ]
+  },
+  "locations": {
+    "AGENTS.md": "successors/source-layout-v2/originals/AGENTS.md.snapshot",
+    "README.md": "successors/source-layout-v2/originals/README.md.snapshot",
+    "docs/research/2026/2026-12-14/portable/11-17.json": "docs/results/2026/12-14/portable/11-17.json",
+    "docs/research/2026/2026-12-14/portable/11-18.json": "docs/results/2026/12-14/portable/11-18.json",
+    "docs/research/2026/2026-12-14/portable/README.md": "docs/results/2026/12-14/portable/README.md",
+    "docs/research/2026/2026-12-14/portable/other.json": "docs/results/2026/12-14/portable/other.json",
+    "docs/research/2026/2026-12-14/publication.json": "docs/results/2026/12-14/publication.json",
+    "docs/sources/01-research-method.md": "docs/provenance/01-research-method.md",
+    "docs/sources/03-execution-plan.md": "docs/provenance/03-execution-plan.md",
+    "docs/sources/AE-01-sensing-aircraft.md": "docs/provenance/AE-01-sensing-aircraft.md",
+    "docs/sources/provenance.json": "docs/provenance/provenance.json"
+  },
+  "symlinks": {}
+}
